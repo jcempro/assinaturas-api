@@ -267,6 +267,24 @@
     },
     {
       "artifacts": [
+        "src/dominio/cambio.ts",
+        "src/worker/http/mutacoes.ts",
+        "src/worker/http/operacao.ts",
+        "src/worker/ptax.ts",
+        "testes/cambio.test.ts",
+        "testes/worker.test.ts"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "fce772c629030672f00a2166",
+      "line": 32,
+      "rcf": "_RCF/consumo.md",
+      "sentenceSha256": "7c8bbad5fbf6c9749576ba1e73b00e75b5dfff61f32e2edc7f601ac9c8ee6309",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "package.json"
       ],
       "commit": "",
