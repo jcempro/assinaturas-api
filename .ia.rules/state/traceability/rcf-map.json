@@ -274,13 +274,13 @@
         "testes/cambio.test.ts",
         "testes/worker.test.ts"
       ],
-      "commit": "",
+      "commit": "0041f282b6897d4d857f7c2a603d93798520b19c",
       "ft": "FT-002",
       "id": "fce772c629030672f00a2166",
       "line": 32,
       "rcf": "_RCF/consumo.md",
       "sentenceSha256": "7c8bbad5fbf6c9749576ba1e73b00e75b5dfff61f32e2edc7f601ac9c8ee6309",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
