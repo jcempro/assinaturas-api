@@ -1,11 +1,19 @@
 <!-- Gestor de assinaturas e benefícios multiproduto | RCF autônomo | Origem FT-011, 20/12/2026 | Licença não definida -->
 # RCF do gestor de assinaturas e benefícios multiproduto
 
-**Versão inicial para adoção · 20/12/2026 · Contrato de consumo v1**
+**Especificação em revisão · 20/12/2026 · Consumo v1 · FT-001 / FT-002**
 
-Uma pessoa pode pagar a anuidade de um produto, usar outro gratuitamente e receber um benefício temporário em um terceiro. O gestor responde, para o produto e a pessoa autenticada, **qual acesso está confirmado, por qual motivo e até quando**. O portal reúne a gestão dessas relações. Cada aplicativo conserva seus dados de negócio, sua interface e a execução de suas funções.
+Uma pessoa paga, por exemplo, a anuidade de um produto, usa outro gratuitamente e recebe um benefício temporário em um terceiro. O gestor responde, para o produto e a pessoa autenticada, **qual acesso está confirmado, por qual motivo e até quando**. O portal reúne a gestão dessas relações. Cada aplicativo conserva seus dados de negócio, sua interface e a execução de suas funções.
 
-Este documento é autônomo e está pronto para uso como `RCF.md` na raiz do futuro repositório. Especifica o produto sem presumir conta, domínio, fornecedor financeiro, código, operação ou homologação. O marcador de pendência identifica requisitos a implementar e comprovar.
+Este repositório contém a especificação do gestor. O marcador `[PENDENTE-CODIGO]` identifica obrigação sem implementação comprovada. Este texto não atesta operação, contratação ou homologação. As referências comerciais e os dados das telas são exemplos.
+
+### Módulos normativos
+
+- Para desenho técnico, persistência, arquivos e leitores, aplicar [Arquitetura](_RCF/arquitetura.md) com §§1–7 e 10.
+- Para integrar um aplicativo, aplicar [Consumo](_RCF/consumo.md) e [OpenAPI v1](contratos/http/v1/openapi.json) com §§3, 7 e o perfil selecionado.
+- Para lançamentos e conteúdo, aplicar [Distribuição](_RCF/distribuicao.md) com §§9–11.
+
+Regras de negócio residem nesta raiz. Módulos especializam por cenário. Contratos de máquina fixam estrutura e tipos. Divergência bloqueia a operação afetada até conciliação. Exemplos não criam políticas.
 
 ## 1. Escopo e decisões
 
@@ -109,7 +117,7 @@ Exemplo hipotético, sem representar tarifa real. A taxa fixa de R$ 2 sobre R$ 1
 
 **D2.** O esquema DEVE impedir referências cruzadas entre produtos. Usar chaves compostas, restrições e índices para consulta por titular e produto, vencimentos, identificadores externos e pendências. Medir linhas lidas e escritas com dados representativos, inclusive manutenção de índices. Migrar por versão com validação de integridade, cópia protegida, ensaio de restauração e reversão compatível. Isolar teste e produção. Dados persistidos não são arquivos públicos. [PENDENTE-CODIGO]
 
-**D3.** Dados de negócio DEVEM ser consumidos por API versionada e, quando útil, SDK TypeScript com tipos derivados do mesmo contrato. Proibir SQL, credenciais de banco ou armazenamento genérico expostos ao navegador. Cada produto acessa apenas seus recursos e os direitos do titular autorizado. Listagens usam cursor estável, limites e seleção mínima de campos. A API administrativa tem autenticação, permissões e trilha próprias. [PENDENTE-CODIGO]
+**D3.** Dados de negócio DEVEM ser consumidos por API versionada e, para integração web, SDK TypeScript com tipos derivados do mesmo contrato. Proibir SQL, credenciais de banco ou armazenamento genérico expostos ao navegador. Cada produto acessa apenas seus recursos e os direitos do titular autorizado. Listagens usam cursor estável, limites e seleção mínima de campos. A API administrativa tem autenticação, permissões e trilha próprias. [PENDENTE-CODIGO]
 
 ### Contrato HTTP v1
 
@@ -139,7 +147,7 @@ Exemplo hipotético, sem representar tarifa real. A taxa fixa de R$ 2 sobre R$ 1
 
 **L3.** O contrato de `GET /v1/produtos/livrame/direitos` DEVE retornar versão, produto, requisição, revisão monotônica por titular e produto, tempo de verificação, limite de atualidade e estados independentes de assinatura e bônus. Cada estado pertence a `ativo`, `ausente`, `futuro`, `expirado`, `revogado` ou `nao_confirmado`. Exigir intervalo para direito ativo, plano `mensal` ou `anual` para assinatura ativa e recibo para bônus ativo. As rotas de reciprocidade deste perfil são `POST /v1/produtos/livrame/desafios` e `POST /v1/produtos/livrame/provas`. A revisão aumenta a cada alteração relevante. A passagem do tempo também exige recalcular vigência. [PENDENTE-CODIGO]
 
-Exemplo sintético de resposta para uma assinatura anual, sem bônus. Os instantes ilustram o formato e não fixam o prazo operacional de atualização.
+Exemplo sintético da resposta atual para uma assinatura anual, sem bônus. A forma inicial, sem `recursos`, permanece coberta por HTTP6. Os instantes ilustram o formato e não fixam o prazo operacional de atualização.
 
 ```json
 {
@@ -149,6 +157,20 @@ Exemplo sintético de resposta para uma assinatura anual, sem bônus. Os instant
   "revisao": 7,
   "verificadoEm": "2026-12-20T16:00:00Z",
   "validoAte": "2026-12-20T16:01:00Z",
+  "recursos": [
+    {
+      "recurso": "calculos",
+      "estado": "ativo",
+      "origens": [
+        {
+          "tipo": "assinatura",
+          "referencia": "origem_7",
+          "inicio": "2026-12-01T12:00:00Z",
+          "fim": "2027-12-01T12:00:00Z"
+        }
+      ]
+    }
+  ],
   "assinatura": {
     "estado": "ativo",
     "plano": "anual",
