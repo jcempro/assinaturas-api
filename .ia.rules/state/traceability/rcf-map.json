@@ -181,13 +181,13 @@
         ".github/workflows/auditoria-mensal.yml",
         "constructor/auditoria"
       ],
-      "commit": "",
+      "commit": "4c28a25e5e06ef959eba51ea78dee63883c3d082",
       "ft": "FT-005",
       "id": "87610b2c3528c99b2bcaefa6",
       "line": 14,
       "rcf": "_RCF/auditoria.md",
       "sentenceSha256": "a3e48b517d40d7e9a6875eeebfb40ad9092f598d47d46291e2bb162ab2be3889",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -195,13 +195,13 @@
         ".github/workflows/auditoria-mensal.yml",
         "constructor/auditoria"
       ],
-      "commit": "",
+      "commit": "4c28a25e5e06ef959eba51ea78dee63883c3d082",
       "ft": "FT-005",
       "id": "9ff91e91da7ed759a1525640",
       "line": 16,
       "rcf": "_RCF/auditoria.md",
       "sentenceSha256": "87fe5c10188a768dfaffb445893fa124b23afadc37fa4bca9096efe673f6d48d",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -209,13 +209,13 @@
         ".github/workflows/auditoria-mensal.yml",
         "constructor/auditoria"
       ],
-      "commit": "",
+      "commit": "4c28a25e5e06ef959eba51ea78dee63883c3d082",
       "ft": "FT-005",
       "id": "e757a1fe75bd511816d878d6",
       "line": 18,
       "rcf": "_RCF/auditoria.md",
       "sentenceSha256": "276ef4e6e33969c2843c31aa7e2ca6461d1ea56a75d82fab89537ad3e265af78",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -223,13 +223,13 @@
         ".github/workflows/auditoria-mensal.yml",
         "constructor/auditoria"
       ],
-      "commit": "",
+      "commit": "4c28a25e5e06ef959eba51ea78dee63883c3d082",
       "ft": "FT-005",
       "id": "e5a120f89626e5a2795298bb",
       "line": 20,
       "rcf": "_RCF/auditoria.md",
       "sentenceSha256": "d39de473d0309a20ab6bdcedbe1ac613e5891d3a155b4933266ac8ed6e33aac6",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -237,13 +237,13 @@
         ".github/workflows/auditoria-mensal.yml",
         "constructor/auditoria"
       ],
-      "commit": "",
+      "commit": "4c28a25e5e06ef959eba51ea78dee63883c3d082",
       "ft": "FT-005",
       "id": "e263ba4368e5f05ed66eee1a",
       "line": 24,
       "rcf": "_RCF/auditoria.md",
       "sentenceSha256": "83b285e13c69667b3641e24278bfc45a42de06928892c5307a682d56b84657a9",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -251,13 +251,13 @@
         ".github/workflows/auditoria-mensal.yml",
         "constructor/auditoria"
       ],
-      "commit": "",
+      "commit": "4c28a25e5e06ef959eba51ea78dee63883c3d082",
       "ft": "FT-005",
       "id": "a68f9ff00f5aab3de68fca44",
       "line": 26,
       "rcf": "_RCF/auditoria.md",
       "sentenceSha256": "162753dd87c97accf96977bf7a872fd09946b4a47814ce4cbd6903ae53599843",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -265,13 +265,13 @@
         ".github/workflows/auditoria-mensal.yml",
         "constructor/auditoria"
       ],
-      "commit": "",
+      "commit": "4c28a25e5e06ef959eba51ea78dee63883c3d082",
       "ft": "FT-005",
       "id": "610bedcd8f2ef31ab4b918be",
       "line": 28,
       "rcf": "_RCF/auditoria.md",
       "sentenceSha256": "f0461e9f57c6d047076675e9b62f2e43980abe832df99b95a6a7e8d5ca353575",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {

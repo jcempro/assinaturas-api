@@ -1,5 +1,13 @@
 # Auditoria mensal · FT-004 e FT-005
 
+## Validação técnica
+
+Em 20/12/2026, [operação](../../../../constructor/auditoria/operacao.md) e implementação em 4c28a25. Node 24.24.0, YAML lido, hashes conferidos, 13 testes do auditor e 53 do produto aprovados. Geração do SDK e TypeScript sem emissão sobre cópia temporária de 7c708a4. O sandbox bloqueou Git Bash e o loopback do Miniflare. Reexecução autorizada fora do sandbox passou. npm ci com scripts inativos, cache e instalação isolados, 173 pacotes. Sem alteração das dependências compartilhadas.
+
+Coleta real sem publicação, com os resultados locais das etapas. Sem grupos acionáveis. Quatro diferenças de versão e descontinuação transitiva de desenvolvimento. A validação excluiu alertas de SDKs e serviços sem uso. Incluída a confirmação de conta Mercado Livre encontrada em 7c708a4. Simulação de gravação, deduplicação e erro ambíguo apenas com dados de teste. Finalização do mapa restrita à FT-005 para preservar as pendências alheias.
+
+Acompanhar o retorno do job de leitura já registrado. Ativação e validação remota aguardam o fluxo normal de integração do projeto na branch padrão. Não promover dev nem disparar publicação de teste.
+
 FT-005 autorizada em 20/12/2026 após 5012ba5 pelo [adendo 1](../../requests/FT-004/adendo-01.md) (SHA-256 6b1716b7667a45b992e93e82d8c060f2d84093e381ece3f5f39f1c9b530225f5). [Adendo 2](../../requests/FT-004/adendo-02.md) (SHA-256 a2d260769d24190ec3744bf98dcb75e9a23e933c0caebae21201826735a9f0ef) confirma Node 24+ de AUD7. Acervo de recusas vazio. Executar conforme etapas 1 e 2 da FT-005 sem promover dev.
 
 Origem em 20/12/2026, usuário do Codex, [solicitação integral](../../requests/FT-004/request.md), SHA-256 d8c3bc7a6bfceed651c4bdda25b4ca86ae6f405268bb47947007829bf78aaf99. Triagem sem acervo de recusas. Escopo técnico, prioridade preventiva. LocalWorker em leitura para inventário de provedores. Preservar FT-002, seus testes, arquivos e publicação.
