@@ -4,12 +4,15 @@
 
 O gestor reúne assinaturas de produtos diferentes. **Pagamento** é o registro de que um valor foi recebido. **Direito** é a permissão de usar um recurso em certo período. Às vezes o direito vem de um bônus e não envolve dinheiro.
 
-Estes guias descrevem o funcionamento previsto para a primeira versão. Os exemplos usam dados inventados e não realizam transações.
+Os exemplos usam dados inventados e não realizam transações. Só a leitura de uma oferta de teste está disponível na homologação online. O fluxo de pagamento ilustrado abaixo descreve a integração prevista.
 
 | Para entender | Começar por |
 |---|---|
 | O que está ativo e como cancelar | [Planos, recibos e benefícios](titular/assinaturas.md) |
-| Como um aplicativo pede uma decisão | [Integração HTTP e SDK planejado](integracao/consumo.md) |
+| Quais empresas e ferramentas participam | [Mapa dos serviços e dos dados](integracao/terceiros.md) |
+| Onde ficam os tokens e como revogar acesso | [Credenciais e incidentes](operacao/seguranca.md) |
+| Como testar sem afetar clientes | [Ambientes e verificação](operacao/ambientes.md) |
+| Como um aplicativo pede uma decisão | [Integração HTTP e SDK](integracao/consumo.md) |
 | Como evitar crédito duplicado e recuperar pendências | [Operação e conciliação](operacao/conciliacao.md) |
 | Quais campos e respostas cada chamada admite | [OpenAPI v1](../contratos/http/v1/openapi.json) e [regras de leitura](../_RCF/consumo.md) |
 

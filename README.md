@@ -4,7 +4,15 @@
 
 **Qual acesso está confirmado, por qual motivo e até quando?** Essa é a pergunta que o gestor responde para cada produto. Uma pessoa pode manter um plano pago, usar um segundo aplicativo de graça e ganhar acesso temporário a um recurso. Cada aplicativo conserva os próprios dados.
 
-**Estágio atual** — especificação e protótipo. Não há serviço financeiro conectado, pacote do gestor publicado ou implantação web confirmada. O manifesto da raiz ainda identifica a governança recebida. O número de versão desse manifesto não é uma versão comercial do gestor.
+**Em desenvolvimento.** O SDK TypeScript, a API e as interfaces têm ensaios locais. A homologação online expõe apenas a consulta de uma oferta gratuita fictícia com Worker e D1 isolados. Identidade real, cobrança, comprovação externa e distribuição em registro permanecem desligadas.
+
+## Por onde começar
+
+- [Quem recebe o quê?](docs/integracao/terceiros.md) acompanha cada serviço, os dados recebidos e os limites de acesso.
+- [Onde ficam as credenciais?](docs/operacao/seguranca.md) explica as chaves, a sessão do operador e a resposta a incidentes.
+- [Preparar e verificar](docs/operacao/ambientes.md) mostra como executar os testes e distinguir a demonstração local da amostra online.
+
+Com Node.js 24, execute `npm ci --ignore-scripts`, `npm run build`, `npm test` e `npm run test:lib`. Use `npm run dev-live` para explorar o site. A versão do manifesto identifica o desenvolvimento.
 
 ## Explorar
 

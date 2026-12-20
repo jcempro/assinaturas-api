@@ -56,6 +56,50 @@ test("leitura sem JavaScript", async ({ browser }) => {
   ).toBeVisible();
   await page.close();
 });
+test("mapas de serviços e segurança funcionam sem scripts ou consultas externas", async ({
+  browser,
+  browserName,
+}) => {
+  const page = await browser.newPage({
+    javaScriptEnabled: false,
+    viewport: { width: 320, height: 800 },
+  });
+  const externos: string[] = [];
+  await page.route("**/*", async (rota) => {
+    if (new URL(rota.request().url()).hostname === "127.0.0.1")
+      return rota.continue();
+    externos.push(rota.request().resourceType());
+    await rota.abort();
+  });
+  await page.goto("/docs/");
+  for (const [nome, quantidade] of [
+    ["Serviços e limites", 5],
+    ["Credenciais e segurança", 3],
+    ["Preparar o serviço", 0],
+  ] as const) {
+    await page.getByRole("link", { name: nome, exact: true }).first().click();
+    await expect(page.locator("main h1")).toBeVisible();
+    await expect(page.locator("ol.fluxo")).toHaveCount(quantidade);
+    for (const width of [320, 390, 768, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      expect(
+        await page.evaluate(() => document.documentElement.scrollWidth),
+      ).toBeLessThanOrEqual(width);
+      if (
+        browserName === "chromium" &&
+        quantidade === 5 &&
+        [390, 1440].includes(width)
+      ) {
+        await page.locator("ol.fluxo").first().scrollIntoViewIfNeeded();
+        await page.screenshot({
+          path: "dist/capturas/servicos-" + width + ".png",
+        });
+      }
+    }
+  }
+  expect(externos).toEqual([]);
+  await page.close();
+});
 test("preferência indisponível não impede a navegação", async ({ page }) => {
   await page.addInitScript(() =>
     Object.defineProperty(window, "localStorage", {

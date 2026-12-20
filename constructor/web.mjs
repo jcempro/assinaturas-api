@@ -7,7 +7,25 @@ const require = createRequire(import.meta.url);
 const {
   generatePortal,
 } = require("../.ia.rules/scenarios/content-publication/scripts/documentation-portal.js");
-// Em dev a prévia é explicitamente vinculada ao commit. Publicação usa o inventário confirmado.
+/** Transforma apenas linhas de texto já escapadas em etapas acessíveis, sem carregar scripts externos. */
+function fluxo(bloco, texto) {
+  const linhas = texto
+    .trim()
+    .split("\n")
+    .map((s) => s.split(" | "));
+  if (
+    /[<>]/.test(texto) ||
+    linhas.some((l) => l.length !== 2 || l.some((x) => !x.trim()))
+  )
+    return bloco;
+  const etapas = linhas
+    .map(
+      ([quem, acao]) => `<li><strong>${quem}</strong><span>${acao}</span></li>`,
+    )
+    .join("");
+  return `<ol class="fluxo" aria-label="Etapas em ordem">${etapas}</ol>`;
+}
+/** Gera prévia do HEAD em dev ou converte o inventário confirmado em páginas estáticas. */
 export async function construir(inventario) {
   await build();
   const rotulo = "Prévia de desenvolvimento";
@@ -35,6 +53,8 @@ export async function construir(inventario) {
     "_RCF/experiencia.md": "Design",
     "docs/README.md": "Guia por tarefa",
     "docs/integracao/consumo.md": "Integração",
+    "docs/integracao/terceiros.md": "Serviços e limites",
+    "docs/operacao/seguranca.md": "Credenciais e segurança",
     "docs/titular/assinaturas.md": "Assinaturas",
     "docs/operacao/conciliacao.md": "Conciliação",
     "docs/operacao/ambientes.md": "Preparar o serviço",
@@ -61,7 +81,11 @@ export async function construir(inventario) {
       )
       .replace(/<li>.*?href="[^"]+handoff\.md".*?<\/li>/g, "")
       .replace(
-        /<pre><code[^>]*>mermaid\n([\s\S]*?)<\/code><\/pre>/g,
+        /<pre><code class="language-fluxo">([\s\S]*?)<\/code><\/pre>/g,
+        fluxo,
+      )
+      .replace(
+        /<pre><code class="language-mermaid">([\s\S]*?)<\/code><\/pre>/g,
         "<details><summary>Diagrama em Mermaid</summary><pre>$1</pre></details>",
       );
     const sumario = [...conteudo.matchAll(/<h2 id="([^"]+)">([^<]+)<\/h2>/g)]

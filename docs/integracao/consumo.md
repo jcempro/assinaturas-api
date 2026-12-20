@@ -8,7 +8,7 @@ O aplicativo faz a consulta pelo titular com sessão válida. O servidor decide 
 
 ## Primeira consulta
 
-Exemplo de mensagem, sem credencial utilizável. O domínio reservado ilustra a montagem da URL. O serviço ainda não está publicado.
+Exemplo sem credencial utilizável para o serviço completo em desenvolvimento. O domínio reservado ilustra a URL. A [amostra de homologação](../operacao/ambientes.md) não aceita tokens. Consulte [quem recebe os dados](terceiros.md) e [como proteger a sessão](../operacao/seguranca.md).
 
 ```http
 GET /v1/produtos/livrame/direitos HTTP/1.1
@@ -25,6 +25,8 @@ A [resposta completa em L3–L4](../../RCF.md#8-perfil-inicial-do-livrame) ilust
 | baseUrl | origem HTTPS aprovada por ambiente, obrigatória | rejeitar outra origem antes de obter o token |
 | produto | ID de catálogo, obrigatório | seleciona o contexto. Conferir coincidência na resposta |
 | obterToken | função assíncrona da sessão corrente | erro de autenticação interrompe operação privada |
+| perfil | aplicativo por padrão ou portal | envia X-Contexto. Usar portal para listar assinaturas, contratar e cancelar. O servidor verifica a identidade própria do portal |
+| origensCheckout | lista de origens HTTPS homologadas, vazia por padrão | sem uma origem confiável o SDK recusa a URL de pagamento |
 | prazoMs | inteiro de 1 a 10000, padrão 10000 | orçamento total, incluindo eventual repetição |
 | sinal | cancelamento opcional da chamada | ignorar entrega tardia. Encerrar o cliente na troca de conta |
 | Idempotency-Key | UUID novo por intenção de escrita | conservar quando o resultado se perde. Trocar X-Request-Id em cada tentativa |
@@ -48,7 +50,7 @@ sequenceDiagram
   S-->>A: Decisão ou motivo de indisponibilidade
 ```
 
-A união do SDK proposto separa sucesso, pendência e erro. Um sucesso de transporte não indica que o recurso está ativo. Em estado futuro, aguardar o início e consultar de novo. Em expirado, revogado ou ausente, mostrar as opções elegíveis. Em nao_confirmado, permitir tentar novamente ou escolher o gratuito sem débito silencioso.
+A união do SDK separa sucesso, pendência e erro. Um sucesso de transporte não indica que o recurso está ativo. Em estado futuro, aguardar o início e consultar de novo. Em expirado, revogado ou ausente, mostrar as opções elegíveis. Em nao_confirmado, permitir tentar novamente ou escolher o gratuito sem débito silencioso.
 
 ## Exemplo de contratação
 

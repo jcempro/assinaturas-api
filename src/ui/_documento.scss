@@ -69,6 +69,47 @@
     li {
       margin-block: 0.6rem;
     }
+    .fluxo {
+      counter-reset: etapa;
+      list-style: none;
+      display: grid;
+      padding: 0;
+      border-block: 1px solid var(--linha);
+      li {
+        display: grid;
+        grid-template-columns: 2.6rem 1fr;
+        align-items: baseline;
+        position: relative;
+        margin: 0;
+        padding-block: 0.9rem;
+        max-width: none;
+        counter-increment: etapa;
+        &::before {
+          content: counter(etapa, decimal-leading-zero);
+          color: var(--acento);
+          font: 1.2rem var(--serif);
+        }
+        &:not(:last-child)::after {
+          content: "";
+          position: absolute;
+          top: 2.7rem;
+          bottom: -0.6rem;
+          left: 0.6rem;
+          border-left: 1px solid var(--acento);
+        }
+        span {
+          grid-column: 2;
+          color: var(--leve);
+        }
+        @media (min-width: 44rem) {
+          grid-template-columns: 2.6rem minmax(9rem, 1fr) 2fr;
+          column-gap: 1rem;
+          span {
+            grid-column: 3;
+          }
+        }
+      }
+    }
   }
   @media (min-width: 56rem) {
     grid-template-columns: 16rem minmax(0, 1fr);
