@@ -1,7 +1,7 @@
 <!-- jcempro/assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · autoria e licença do produto não declaradas -->
 # FT-001 · implementação normativa · técnica · prioridade alta
 
-Criada em 2026-12-20T15:21:34-03:00. Entregue para validação humana. [Origem, precedência e base](mestre.md). Entrada RCF.md e acervo local. Sem dependência de código. Objetivo de tornar verificáveis os contratos, o design e a adoção multiproduto sem incorporar regras particulares no núcleo.
+Criada em 2026-12-20T15:21:34-03:00. Validada pelo titular em aed75aa. [Aceite](../../requests/FT-001/adendo-03.md). [Origem, precedência e base](mestre.md). Entrada RCF.md e acervo local. Sem dependência de código. Objetivo de tornar verificáveis os contratos, o design e a adoção multiproduto sem incorporar regras particulares no núcleo.
 
 1/2 Auditoria e especificação concluídas no incremento c4323d5 após registro ebbd891. Tarefa 1/2 de inspeção antes da edição registrada em constructor/auditoria.md. Tarefa 2/2 de revisão de regras antes do SDK materializada em RCF.md, _RCF/ e contratos/http/v1/openapi.json. Itens 1 e 3 do pedido. A separação do pacote e o consumo real dependem da FT-002.
 
@@ -26,4 +26,4 @@ Mesma medição de custo, bytes/tokens antes e depois. OpenAPI 43.878/9.999 → 
 
 ## Retomada
 
-Aguardar validação humana da norma e autorização expressa posterior conforme AGENTS.md §§4–6 e roles/constructor.md §2. O consentimento de publicação em dev foi registrado em separado. Preservar main até funcionalidade global demonstrada. Revisar com o titular o nome provisório Compasso e os destinos. A fase de código segue [produto](produto.md) e o plano. Não executar release ou publish do manifesto herdado. Nenhuma conclusão global nesta entrega.
+Aceite registrado. FT-002 autorizada. O consentimento de publicação em dev foi registrado em separado. Preservar main até funcionalidade global demonstrada. Revisar com o titular o nome provisório Compasso e os destinos. A fase de código segue [produto](produto.md) e o plano. Não executar release ou publish do manifesto herdado. Nenhuma conclusão global nesta entrega.

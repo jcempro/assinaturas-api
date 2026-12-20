@@ -1,8 +1,5 @@
 # Gestor de assinaturas | https://github.com/jcempro/assinaturas-api | RCF.md | licença não definida
-FT-001|tipo=implementacao_normativa|criado_em=2026-12-20T15:21:34-03:00|status=aguardando validação humana|nome=Contratos, experiência e validação|objetivo=Validar a especificação e o protótipo entregues. Aceite humano pendente.|detalhe=.ia.rules/state/contexts/FT-001/norma.md
-1/2 Auditoria e especificação | concluído
-2/2 Protótipo, documentação e conferência | concluído
-FT-002|tipo=implementacao_codigo|criado_em=2026-12-20T15:21:35-03:00|status=pendente|nome=Construção e integração|objetivo=Implementar SDK, Worker e portais após aceite e autorização da fase de código. Pendente.|depende=FT-001|detalhe=.ia.rules/state/contexts/FT-001/produto.md
-1/3 Contratos executáveis e SDK | pendente
+FT-002|tipo=implementacao_codigo|criado_em=2026-12-20T15:21:35-03:00|status=em andamento|nome=Construção e integração|objetivo=Implementar SDK, Worker e portais conforme o RCF aprovado. Em andamento.|depende=FT-001|detalhe=.ia.rules/state/contexts/FT-001/produto.md
+1/3 Contratos executáveis e SDK | em andamento
 2/3 Worker, site e portais | pendente
 3/3 Homologação e entrega | pendente
