@@ -1,0 +1,130 @@
+# assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-005 · licença pendente
+name: Auditoria preventiva mensal
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+      timezone: America/Sao_Paulo
+    - cron: '37 4 * * 1'
+      timezone: America/Sao_Paulo
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: auditoria-mensal-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  calendario:
+    if: github.repository == 'jcempro/assinaturas-api'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      actions: read
+    outputs:
+      executar: ${{ steps.data.outputs.executar }}
+    steps:
+      - id: data
+        env:
+          TZ: America/Sao_Paulo
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            read -r dia semana data <<< "$(date '+%-d %u %F')"
+            if (( dia > 7 || semana != 1 )); then exit 0; fi
+            rota="repos/$GITHUB_REPOSITORY/actions/workflows/auditoria-mensal.yml/runs"
+            sucessos=$(gh api "$rota?event=schedule&status=success&created=$data&per_page=1" --jq .total_count)
+            [[ "$sucessos" == 0 ]] || exit 0
+          fi
+          echo 'executar=true' >> "$GITHUB_OUTPUT"
+
+  analisar:
+    needs: calendario
+    if: needs.calendario.outputs.executar == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    outputs:
+      dados: ${{ steps.coleta.outputs.dados }}
+      parcial: ${{ steps.coleta.outputs.parcial }}
+    steps:
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Validar o auditor
+        run: node --test constructor/auditoria/testes.mjs
+      - id: rcf
+        continue-on-error: true
+        run: npm run agent:rcf:trace -- validate
+      - id: instalar
+        continue-on-error: true
+        run: npm ci --ignore-scripts --no-audit --no-fund --fetch-retries=1
+      - id: check
+        if: steps.instalar.outcome == 'success'
+        continue-on-error: true
+        run: npm run check
+      - id: testes
+        if: steps.check.outcome == 'success'
+        continue-on-error: true
+        run: npm test
+      - id: coleta
+        env:
+          INSTALACAO: ${{ steps.instalar.outcome }}
+          ETAPA_RCF: ${{ steps.rcf.outcome }}
+          ETAPA_CHECK: ${{ steps.check.outcome }}
+          ETAPA_TEST: ${{ steps.testes.outcome }}
+        run: node constructor/auditoria/coletar.mjs
+
+  simular:
+    if: github.event_name == 'workflow_dispatch'
+    needs: analisar
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: read
+    steps:
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: constructor/auditoria
+      - env:
+          DADOS: ${{ needs.analisar.outputs.dados }}
+          GH_TOKEN: ${{ github.token }}
+        run: node constructor/auditoria/publicar.mjs
+      - if: needs.analisar.outputs.parcial != 'false'
+        run: exit 1
+
+  publicar:
+    if: github.event_name == 'schedule'
+    needs: analisar
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: constructor/auditoria
+      - env:
+          DADOS: ${{ needs.analisar.outputs.dados }}
+          GH_TOKEN: ${{ github.token }}
+        run: node constructor/auditoria/publicar.mjs
+      - if: needs.analisar.outputs.parcial != 'false'
+        run: exit 1
