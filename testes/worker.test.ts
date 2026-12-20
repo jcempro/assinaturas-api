@@ -83,9 +83,25 @@ const retorno = vi.fn(async (req: Request) =>
 let mf: Miniflare, e: Ambiente;
 beforeAll(async () => {
   mf = new Miniflare({
-    workers:[{config:{name:'gestor', compatibilityDate:'2026-01-01',
-      manifest:{mainModule:'index.mjs',modulesRoot:process.cwd(),modules:{'index.mjs':{type:'esm',contents:'export default {fetch(){return new Response()}}'}}},
-      env:{DB:{type:'d1',id:'d1-teste'}}}}],
+    workers: [
+      {
+        config: {
+          name: "gestor",
+          compatibilityDate: "2026-01-01",
+          manifest: {
+            mainModule: "index.mjs",
+            modulesRoot: process.cwd(),
+            modules: {
+              "index.mjs": {
+                type: "esm",
+                contents: "export default {fetch(){return new Response()}}",
+              },
+            },
+          },
+          env: { DB: { type: "d1", id: "d1-teste" } },
+        },
+      },
+    ],
   });
   const DB = (await mf.getD1Database("DB")) as unknown as Ambiente["DB"];
   e = {

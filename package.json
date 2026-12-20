@@ -17,7 +17,13 @@
     ]
   },
   "scripts": {
-    "build": "npm run check && node constructor/build.mjs",
+    "build": "npm run check && node constructor/build.mjs && npm run build:web",
+    "build:web": "node constructor/web.mjs",
+    "build:lib": "npm run check && node constructor/build.mjs",
+    "build:docs": "npm run build:web",
+    "build:prod": "npm run build",
+    "predev-live": "npm run generate && npm run build:web",
+    "prerelease": "node constructor/preflight.mjs",
     "clean": "npm run agent:clean",
     "check": "npm run generate && tsc --noEmit",
     "lint": "npm run check",

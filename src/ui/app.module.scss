@@ -1,0 +1,92 @@
+/* assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente */
+.pagina {
+  min-height: 60vh;
+  h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin: 0.5rem 0 1rem;
+  }
+  h2 {
+    font-size: clamp(1.8rem, 3vw, 2.75rem);
+  }
+}
+.dupla {
+  display: grid;
+  gap: 1rem;
+  align-items: start;
+  margin-top: 2rem;
+}
+.resumo {
+  border-top: 2px solid var(--acento);
+  padding: 1.5rem 0;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  &:before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -9rem;
+    top: -3rem;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 50%;
+    background: repeating-radial-gradient(
+      transparent 0 8px,
+      var(--linha) 9px 10px
+    );
+    opacity: 0.6;
+  }
+  h2 {
+    margin: 0.65rem 0;
+  }
+  p {
+    max-width: 75%;
+  }
+}
+.lista {
+  border-top: 1px solid var(--linha);
+  padding: 1.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  h3,
+  p {
+    margin: 0;
+  }
+  div {
+    flex: 1 1 10rem;
+    min-width: 0;
+  }
+  strong {
+    display: block;
+    color: var(--ok);
+  }
+}
+.painel {
+  background: var(--papel);
+  border: 1px solid var(--linha);
+  padding: clamp(1rem, 3vw, 2.5rem);
+  border-radius: 1rem;
+  animation: surge var(--painel);
+  h2 {
+    margin: 0.75rem 0;
+  }
+}
+.nota {
+  padding: 0.875rem 0;
+  color: var(--aviso);
+  border-bottom: 1px solid var(--linha);
+  margin-bottom: 1.5rem;
+}
+.erro {
+  color: var(--erro);
+  font-weight: 600;
+}
+@media (min-width: 48rem) {
+  .dupla {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: clamp(2rem, 6vw, 5rem);
+  }
+}

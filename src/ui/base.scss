@@ -1,0 +1,368 @@
+/* assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente */
+@use "documento";
+:root {
+  color-scheme: light;
+  --fundo: #f8f5ee;
+  --papel: #fff;
+  --texto: #281f24;
+  --leve: #6e6163;
+  --acao: #501e34;
+  --sobre: white;
+  --acento: #9d3926;
+  --ok: #1a6755;
+  --aviso: #80520e;
+  --erro: #962c35;
+  --linha: #d9cec5;
+  --serif: Georgia, serif;
+  --raio: 0.5rem;
+  --rapido: 160ms;
+  --entrada: 220ms;
+  --painel: 280ms;
+}
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --fundo: #241921;
+  --papel: #33252c;
+  --texto: #fff2e4;
+  --leve: #d5c3bd;
+  --acao: #fff2e4;
+  --sobre: #241921;
+  --acento: #ffa78c;
+  --ok: #a8e8ce;
+  --aviso: #ffd186;
+  --erro: #ffacb6;
+  --linha: #594650;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: var(--texto);
+  background: var(--fundo);
+  font:
+    1rem/1.5 "Segoe UI",
+    system-ui,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  transition: background-color var(--rapido);
+  overflow-wrap: anywhere;
+}
+.largura {
+  width: min(76rem, 100% - clamp(2rem, 10vw, 8rem));
+  margin: auto;
+}
+p {
+  max-width: 54ch;
+  color: var(--leve);
+}
+a {
+  color: var(--acao);
+  text-underline-offset: 0.25em;
+}
+a:hover {
+  color: var(--acento);
+}
+:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 4px;
+}
+.pular {
+  position: fixed;
+  z-index: 3;
+  top: -10rem;
+  left: 1rem;
+  background: var(--papel);
+  padding: 1rem;
+}
+.pular:focus {
+  top: 1rem;
+}
+button,
+.botao,
+input,
+select {
+  min-height: 2.875rem;
+  font: inherit;
+  line-height: 1.25;
+  border: 1px solid var(--leve);
+  color: inherit;
+  border-radius: var(--raio);
+  padding: 0.75rem 1rem;
+  background: transparent;
+  max-width: 100%;
+}
+button,
+.botao,
+.editorial,
+.marca,
+nav a,
+footer a {
+  display: inline-flex;
+  gap: 0.6rem;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color var(--rapido),
+    color var(--rapido),
+    transform var(--rapido);
+}
+button:hover {
+  background: var(--papel);
+}
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+button:active,
+.botao:active {
+  transform: translateY(2px);
+}
+.botao {
+  background: var(--acao);
+  border-color: var(--acao);
+  color: var(--sobre);
+  padding-inline: 1.35rem;
+  min-height: 3.25rem;
+}
+.botao:hover {
+  color: var(--sobre);
+  background: var(--acento);
+  border-color: var(--acento);
+}
+.botao:focus-visible {
+  outline-offset: 4px;
+}
+input,
+select {
+  background: var(--papel);
+  min-width: 0;
+}
+label {
+  display: grid;
+  gap: 0.5rem;
+  margin-block: 1rem;
+  font-weight: 600;
+}
+.topo,
+nav,
+.acoes,
+footer,
+.linha,
+.exemplo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.topo {
+  padding-block: 1rem;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--linha);
+}
+.marca {
+  font: 600 1.625rem/1 var(--serif);
+  letter-spacing: -0.045em;
+  margin-right: auto;
+  min-height: 44px;
+}
+.marca svg {
+  width: 2.25rem;
+}
+.topo nav {
+  order: 2;
+  width: 100%;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.925rem;
+}
+nav a,
+footer a,
+.editorial {
+  min-height: 44px;
+}
+#tema {
+  border: 0;
+  padding: 0.65rem;
+  width: 2.875rem;
+}
+#tema[hidden] {
+  display: none;
+}
+#tema svg {
+  width: 1.4rem;
+}
+#tema[aria-pressed="true"] svg {
+  fill: var(--acao);
+}
+h1,
+h2,
+h3 {
+  font: 400 clamp(2.25rem, 6vw, 4.8rem)/1.1 var(--serif);
+  letter-spacing: -0.045em;
+  color: var(--acao);
+  margin: 1.5rem 0;
+}
+h2 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+h3 {
+  font-size: 1.6rem;
+  letter-spacing: -0.025em;
+  margin: 0.7rem 0;
+}
+.rotulo,
+.status {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  color: var(--acento);
+  text-transform: uppercase;
+  margin: 0;
+}
+.abertura,
+.bloco,
+#app {
+  padding-block: clamp(2rem, 6vw, 5.5rem);
+  animation: surge var(--entrada) ease-out;
+}
+.abertura {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+.abertura p:not(.rotulo) {
+  font-size: clamp(1.07rem, 1.6vw, 1.375rem);
+  max-width: 40ch;
+  margin-bottom: 2rem;
+}
+.acoes {
+  gap: 0.875rem 1.5rem;
+  margin-top: 1.5rem;
+}
+.editorial {
+  text-decoration: underline;
+  text-decoration-color: var(--acento);
+  text-decoration-thickness: 2px;
+}
+.ciclo {
+  stroke: var(--acao);
+  stroke-width: 1.05;
+  fill: none;
+  width: min(88%, 33rem);
+  justify-self: center;
+  max-height: 31rem;
+  overflow: visible;
+}
+.ciclo circle {
+  transform-origin: 78px -67px;
+  animation: pulso 2s ease-in-out 2;
+}
+@keyframes pulso {
+  50% {
+    transform: scale(1.15);
+  }
+}
+@keyframes surge {
+  from {
+    opacity: 0;
+    transform: translateY(0.4rem);
+  }
+}
+.exemplo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding-block: 1.6rem;
+  border-block: 1px solid var(--linha);
+  font-size: 1.125rem;
+}
+.exemplo .rotulo,
+.exemplo strong:first-of-type {
+  grid-column: 1/-1;
+}
+.exemplo small,
+small {
+  color: var(--leve);
+  font-weight: 400;
+}
+.passos {
+  list-style: none;
+  display: grid;
+  gap: 2rem;
+  padding: 0;
+  counter-reset: passo;
+  margin: 3rem 0 1rem;
+}
+.passos li {
+  counter-increment: passo;
+  border-top: 1px solid var(--linha);
+  padding-top: 1.25rem;
+}
+.passos li:before {
+  content: "0" counter(passo);
+  color: var(--acento);
+  font-weight: bold;
+}
+footer.largura {
+  border-top: 1px solid var(--linha);
+  padding-block: 1.25rem;
+  color: var(--leve);
+  font-size: 0.9375rem;
+  gap: 0.5rem 1.25rem;
+}
+footer span {
+  margin-right: auto;
+}
+@media (max-width: 26rem) {
+  .topo nav .botao {
+    width: 100%;
+    min-height: 44px;
+  }
+  .abertura .acoes {
+    gap: 0.4rem 1rem;
+  }
+  .abertura h1 {
+    font-size: clamp(2rem, 10.7vw, 3rem);
+  }
+}
+@media (min-width: 48rem) {
+  .topo {
+    padding-block: 1.5rem;
+    gap: 1.25rem;
+  }
+  .topo nav {
+    order: 0;
+    width: auto;
+    gap: clamp(1rem, 3vw, 3rem);
+    font-size: 1rem;
+  }
+  .abertura {
+    grid-template-columns: 1.1fr 1fr;
+    min-height: min(73vh, 46rem);
+  }
+  .ciclo {
+    width: 100%;
+  }
+  .passos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .exemplo {
+    grid-template-columns: 1.5fr 1fr 1fr auto;
+  }
+  .exemplo .rotulo,
+  .exemplo strong:first-of-type {
+    grid-column: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

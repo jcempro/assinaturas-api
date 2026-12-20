@@ -1,0 +1,169 @@
+<!-- assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente -->
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Compasso · Assinaturas e benefícios</title>
+    <meta
+      name="description"
+      content="Veja como acompanhar acessos, benefícios, cobranças e renovações por produto."
+    />
+    <link rel="icon" href="/marca.svg" />
+    <script>
+      try {
+        if (localStorage.getItem("compasso.tema") === "escuro")
+          document.documentElement.dataset.tema = "escuro";
+      } catch {}
+    </script>
+    <script type="module" src="/principal.ts"></script>
+  </head>
+  <body>
+    <a href="#conteudo" tabindex="0" class="pular">Ir ao conteúdo</a>
+    <header class="topo largura">
+      <a class="marca" href="/"
+        ><svg aria-hidden="true" viewBox="0 0 36 36">
+          <path
+            d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21"
+            stroke="currentColor"
+            stroke-width="2.8"
+            stroke-linecap="round"
+            fill="none"
+          />
+          <circle cx="29" cy="10" r="4" fill="var(--acento)" /></svg
+        >Compasso</a
+      >
+      <nav aria-label="Principal">
+        <a href="#como">Como funciona</a><a href="/docs/">Documentação</a
+        ><a class="botao" href="/portal/">Acessar portal</a>
+      </nav>
+      <button
+        type="button"
+        id="tema"
+        hidden
+        aria-label="Tema escuro"
+        aria-pressed="false"
+      >
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path
+            d="M21 14a9 9 0 0 1-11-11 9.1 9.1 0 1 0 11 11Z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+          />
+        </svg>
+      </button>
+    </header>
+    <main id="conteudo" class="largura">
+      <section class="abertura">
+        <div>
+          <p class="rotulo">Assinaturas e benefícios</p>
+          <h1>O que está ativo<br /><em>e até quando?</em></h1>
+          <p>
+            Consulte cada plano, confira a próxima cobrança e escolha o que
+            continua no próximo ciclo.
+          </p>
+          <div class="acoes">
+            <a class="botao" href="/portal/"
+              >Ver meus acessos <span aria-hidden="true">→</span></a
+            ><a class="editorial" href="/docs/">Guia de integração</a>
+          </div>
+        </div>
+        <svg viewBox="-125 -135 250 245" class="ciclo" aria-hidden="true">
+          <ellipse cy="0.00" rx="100.00" ry="42.00" transform="rotate(-32.0)" />
+          <ellipse cy="-1.65" rx="98.35" ry="43.30" transform="rotate(-26.2)" />
+          <ellipse cy="-3.30" rx="96.70" ry="44.60" transform="rotate(-20.4)" />
+          <ellipse cy="-4.95" rx="95.05" ry="45.90" transform="rotate(-14.6)" />
+          <ellipse cy="-6.60" rx="93.40" ry="47.20" transform="rotate(-8.8)" />
+          <ellipse cy="-8.25" rx="91.75" ry="48.50" transform="rotate(-3.0)" />
+          <ellipse cy="-9.90" rx="90.10" ry="49.80" transform="rotate(2.8)" />
+          <ellipse cy="-11.55" rx="88.45" ry="51.10" transform="rotate(8.6)" />
+          <ellipse cy="-13.20" rx="86.80" ry="52.40" transform="rotate(14.4)" />
+          <ellipse cy="-14.85" rx="85.15" ry="53.70" transform="rotate(20.2)" />
+          <ellipse cy="-16.50" rx="83.50" ry="55.00" transform="rotate(26.0)" />
+          <ellipse cy="-18.15" rx="81.85" ry="56.30" transform="rotate(31.8)" />
+          <ellipse cy="-19.80" rx="80.20" ry="57.60" transform="rotate(37.6)" />
+          <ellipse cy="-21.45" rx="78.55" ry="58.90" transform="rotate(43.4)" />
+          <ellipse cy="-23.10" rx="76.90" ry="60.20" transform="rotate(49.2)" />
+          <ellipse cy="-24.75" rx="75.25" ry="61.50" transform="rotate(55.0)" />
+          <ellipse cy="-26.40" rx="73.60" ry="62.80" transform="rotate(60.8)" />
+          <ellipse cy="-28.05" rx="71.95" ry="64.10" transform="rotate(66.6)" />
+          <ellipse cy="-29.70" rx="70.30" ry="65.40" transform="rotate(72.4)" />
+          <ellipse cy="-31.35" rx="68.65" ry="66.70" transform="rotate(78.2)" />
+          <ellipse cy="-33.00" rx="67.00" ry="68.00" transform="rotate(84.0)" />
+          <ellipse cy="-34.65" rx="65.35" ry="69.30" transform="rotate(89.8)" />
+          <ellipse cy="-36.30" rx="63.70" ry="70.60" transform="rotate(95.6)" />
+          <ellipse
+            cy="-37.95"
+            rx="62.05"
+            ry="71.90"
+            transform="rotate(101.4)"
+          />
+          <ellipse
+            cy="-39.60"
+            rx="60.40"
+            ry="73.20"
+            transform="rotate(107.2)"
+          />
+          <ellipse
+            cy="-41.25"
+            rx="58.75"
+            ry="74.50"
+            transform="rotate(113.0)"
+          />
+          <ellipse
+            cy="-42.90"
+            rx="57.10"
+            ry="75.80"
+            transform="rotate(118.8)"
+          />
+          <ellipse
+            cy="-44.55"
+            rx="55.45"
+            ry="77.10"
+            transform="rotate(124.6)"
+          />
+          <circle cx="78" cy="-67" r="10" fill="var(--acento)" stroke="none" />
+        </svg>
+      </section>
+      <div class="exemplo">
+        <span class="rotulo">Exemplo de renovação</span
+        ><strong>Ateliê <small> / Mensal</small></strong
+        ><span>14 jan 2027</span><strong>R$ 24,90</strong>
+      </div>
+      <section class="bloco" id="como">
+        <p class="rotulo">Como funciona</p>
+        <h2>Do pagamento ao acesso</h2>
+        <ol class="passos">
+          <li>
+            <h3>Escolha um plano</h3>
+            <p>
+              Cada produto define seus preços e condições. Revise a oferta antes
+              de ir ao pagamento.
+            </p>
+          </li>
+          <li>
+            <h3>Confira a confirmação</h3>
+            <p>
+              O gestor confere os dados do provedor. Enquanto a cobrança estiver
+              em análise, o acesso anterior permanece.
+            </p>
+          </li>
+          <li>
+            <h3>Decida o próximo ciclo</h3>
+            <p>
+              Veja a validade do que já foi pago. Ao encerrar a renovação, o
+              período confirmado é preservado.
+            </p>
+          </li>
+        </ol>
+        <a class="editorial" href="/portal/">Explorar com dados de exemplo →</a>
+      </section>
+    </main>
+    <footer class="largura">
+      <span>Compasso · Prévia</span><a href="/docs/">Guia</a
+      ><a href="/admin/">Operação</a
+      ><a href="https://github.com/jcempro/assinaturas-api">GitHub ↗</a>
+    </footer>
+  </body>
+</html>

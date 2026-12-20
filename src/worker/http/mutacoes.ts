@@ -13,7 +13,7 @@ export async function alterar(
 ) {
   const { e, p, s, produto, agora } = ctx;
   if (rota === "contratacoes" || rota.startsWith("assinaturas/"))
-    exige(s.perfil === "portal",403,"portal");
+    exige(s.perfil === "portal", 403, "portal");
   const db = e.DB,
     titular = s.titular,
     data = iso(agora);
