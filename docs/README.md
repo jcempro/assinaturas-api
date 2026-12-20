@@ -9,6 +9,7 @@ Os exemplos usam dados inventados e não realizam transações. Só a leitura de
 | Para entender | Começar por |
 |---|---|
 | O que está ativo e como cancelar | [Planos, recibos e benefícios](titular/assinaturas.md) |
+| Como receber por Pix e cartão sem débito automático | [Mercado Pago em teste](operacao/mercadopago.md) |
 | Quais empresas e ferramentas participam | [Mapa dos serviços e dos dados](integracao/terceiros.md) |
 | Onde ficam os tokens e como revogar acesso | [Credenciais e incidentes](operacao/seguranca.md) |
 | Como testar sem afetar clientes | [Ambientes e verificação](operacao/ambientes.md) |

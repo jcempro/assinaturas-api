@@ -26,6 +26,8 @@ O identificador do evento evita processar o mesmo aviso duas vezes. A chave do e
 
 ## Recuperação
 
+Para [Checkout Pro](mercadopago.md), a busca por intenção substitui as janelas sobrepostas do perfil genérico. Conferir separadamente a fila de consultas financeiras e a de aplicação dos eventos recebidos.
+
 No painel de administração, confira **produto e ambiente**. Se houver eventos em revisão, descreva o motivo sem dados pessoais e selecione **Reagendar verificação**. O servidor exige papel administrativo, autenticação forte e confirmação do ambiente. Até dez entregas já registradas voltam à fila. A ação registra o motivo e informa a quantidade. Uma pendência em processamento ainda precisa ser conferida. Na demonstração o efeito é local e desaparece ao recarregar.
 
 - **Timeout de criação** — localizar a intenção pelo protocolo antes de iniciar outra chamada externa. Sem resposta conclusiva, manter pendência e registrar revisão.

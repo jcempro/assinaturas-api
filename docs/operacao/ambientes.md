@@ -13,6 +13,8 @@
 
 ## Reproduzir localmente
 
+O [ensaio do Mercado Pago](mercadopago.md) usa a migração 0003 em D1 local efêmero e o adaptador privado com respostas externas fictícias. A amostra online continua independente.
+
 Use Node.js 24 e npm em uma cópia limpa. Revise o lock antes de instalar. O primeiro comando baixa dependências sem executar seus scripts de instalação. A geração explícita é necessária. Os binários de navegador são um download separado.
 
 ```sh

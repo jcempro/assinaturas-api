@@ -62,9 +62,9 @@ Provedor | Comunica evento assinado
 Gestor | Confere e registra antes de conceder
 ```
 
-**Provedor financeiro, ainda sem seleção.** Um checkout é a página onde a pessoa paga. O provedor deverá coletar os dados financeiros. O gestor envia pelo binding `PAGAMENTOS` ambiente, conta, produto, referência de contratação, oferta e meio. Apenas a origem autorizada seguida de `/checkout/{contratacao}` é aceita no perfil atual. A referência sozinha não deve permitir entrar ou pagar. URL assinada, com senha, parâmetro ou fragmento, deixa a intenção pendente para revisão. Um integrador com outro formato precisa de adaptação privada e novos testes.
+**Mercado Pago Checkout Pro.** A página de pagamento pertence ao Mercado Pago. O gestor escolhe a oferta e confere a confirmação do valor em reais. Os dados financeiros ficam com o provedor. O primeiro perfil usa uma conta de pessoa física para produtos próprios. O serviço privado recebe pelo binding `PAGAMENTOS` ambiente, conta, produto, referência, oferta e meio. A consulta por ID e a assinatura do aviso são verificadas em ensaio local. [Fluxo, dados, chaves e homologação externa pendente](../operacao/mercadopago.md).
 
-**Notificação e recuperação.** A operação `webhook` recebe o corpo original e apenas `Content-Type`, `Webhook-Id`, `Webhook-Timestamp` e `Webhook-Signature`. A presença desses campos não prova autenticidade. Cabe ao adaptador verificar assinatura, tempo, repetição e conta antes de normalizar o evento. O gestor verifica escopo e dados comerciais, separa entrega de crédito e preserva o registro do efeito. `cancelar` solicita o fim da renovação. `conciliar` consulta até dez eventos por página com conta, ambiente, produto, cursor e janela sobreposta de cinco minutos. Nenhum agendamento financeiro está ativo online. [Como investigar duplicidade](../operacao/conciliacao.md).
+**Compatibilidade.** O perfil genérico de ensaio conserva `/checkout/{contratacao}`, `Webhook-Id`, `Webhook-Timestamp`, `Webhook-Signature`, envio do corpo original, cancelamento remoto e conciliação paginada. O perfil Mercado Pago restringe o parâmetro do checkout a `pref_id`, valida os cabeçalhos próprios do provedor e consulta cobranças esperadas por referência. Nenhum agendamento financeiro está ativo online. [Como investigar duplicidade](../operacao/conciliacao.md).
 
 ## Local · comprovar um benefício
 

@@ -96,6 +96,7 @@ test("mapas de serviços e segurança funcionam sem scripts ou consultas externa
   for (const [nome, quantidade] of [
     ["Serviços e limites", 6],
     ["Preço e câmbio", 0],
+    ["Mercado Pago", 1],
     ["Credenciais e segurança", 3],
     ["Preparar o serviço", 0],
   ] as const) {
