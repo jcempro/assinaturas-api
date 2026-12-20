@@ -9,6 +9,7 @@ import { criarCliente } from "../src/sdk";
 import { type Ambiente, type Politica, digest } from "../src/worker/ambiente";
 import {
   registrar,
+  receber,
   processar,
   reconciliar,
 } from "../src/worker/pagamentos/eventos";
@@ -80,7 +81,13 @@ const retorno = vi.fn(async (req: Request) =>
   Response.json(
     req.url.endsWith("cancelar")
       ? { cancelado: true }
-      : { checkout: p.checkout + "/1", expiraEm: fim },
+      : {
+          checkout:
+            p.checkout +
+            "/checkout/" +
+            ((await req.json()) as { contratacao: string }).contratacao,
+          expiraEm: fim,
+        },
   ),
 );
 let mf: Miniflare, e: Ambiente;
@@ -161,7 +168,7 @@ beforeAll(async () => {
     .trim()
     .split(/;\s*(?=INSERT )/))
     await DB.prepare(stmt).run();
-  for (const produto of ["alfa", "beta", "gama"]) {
+  for (const produto of ["alfa", "beta", "gama", "delta"]) {
     await DB.prepare("INSERT INTO produtos VALUES(?,1,?,1)")
       .bind(produto, JSON.stringify(p))
       .run();
@@ -192,6 +199,41 @@ beforeAll(async () => {
 afterAll(async () => {
   await mf?.dispose();
 });
+it("isola canal de notificações e só encaminha os cabeçalhos contratados", async () => {
+  const enviar = vi.fn(async (r: Request) => {
+    expect([...r.headers.keys()].sort()).toEqual([
+      "content-type",
+      "webhook-id",
+      "webhook-signature",
+      "webhook-timestamp",
+    ]);
+    expect(await r.text()).toBe("exemplo");
+    return new Response(null, { status: 403 });
+  });
+  const ambiente = { ...e, PAGAMENTOS: { fetch: enviar } };
+  const pedido = (extras: Record<string, string>) =>
+    new Request("https://teste.example/entrega", {
+      method: "POST",
+      body: "exemplo",
+      headers: {
+        "Webhook-Id": "1",
+        "Webhook-Timestamp": "1",
+        "Webhook-Signature": "exemplo",
+        "X-Ignorado": "x",
+        ...extras,
+      },
+    });
+  for (const cabecalho of ["Cookie", "Authorization"]) {
+    await expect(
+      receber(ambiente, "alfa", p, pedido({ [cabecalho]: "exemplo" })),
+    ).rejects.toMatchObject({ status: 403 });
+  }
+  expect(enviar).not.toHaveBeenCalled();
+  await expect(receber(ambiente, "alfa", p, pedido({}))).rejects.toMatchObject({
+    status: 403,
+  });
+  expect(enviar).toHaveBeenCalledOnce();
+});
 it("fronteira de homologação expõe apenas um catálogo fixo sem credencial ou escrita", async () => {
   const isolado: Ambiente = {
     DB: e.DB,
@@ -211,6 +253,7 @@ it("fronteira de homologação expõe apenas um catálogo fixo sem credencial ou
     new Request(url.replace("planos", "direitos")),
     new Request(url.replace("amostra", "alfa")),
     new Request(url, { headers: { Authorization: "Bearer x" } }),
+    new Request(url, { headers: { Cookie: "exemplo=x" } }),
   ]) {
     expect((await amostra(req, isolado)).status).toBe(404);
   }
@@ -250,9 +293,50 @@ it("I2 e I3 repetem pedido sem gerar duas solicitações", async () => {
   expect(a.status).toBe(200);
   expect(a.body.id).toBeTruthy();
   expect(a.body.id).toBe(b.body.id);
+  expect((await pedir("conta/historico")).body.pedidos).toEqual([
+    expect.objectContaining({
+      id: a.body.id,
+      estado: "pendente",
+      assunto: "copia",
+    }),
+  ]);
   expect(
     (await pedir("conta/exclusao", { confirmar: true }, chave)).status,
   ).toBe(409);
+});
+it("uma URL com credencial não sai do adaptador nem entra no resultado persistido", async () => {
+  const chave = crypto.randomUUID();
+  const simulador = {
+    ...e,
+    PAGAMENTOS: {
+      fetch: async () =>
+        Response.json({
+          checkout: p.checkout + "/checkout/x?token=exemplo",
+          expiraEm: fim,
+        }),
+    },
+  };
+  const resposta = await atender(
+    new Request(origem + "/v1/produtos/delta/contratacoes", {
+      method: "POST",
+      headers: {
+        "X-Contexto": "portal",
+        "Content-Type": "application/json",
+        "Idempotency-Key": chave,
+        "X-Request-Id": crypto.randomUUID(),
+        Authorization: "Bearer abc",
+      },
+      body: JSON.stringify(compra),
+    }),
+    simulador,
+  );
+  expect(resposta.status).toBe(202);
+  expect(await resposta.text()).not.toContain("token=");
+  expect(
+    await e.DB.prepare("SELECT resultado FROM intencoes WHERE chave=?")
+      .bind(chave)
+      .first(),
+  ).toEqual({ resultado: null });
 });
 async function pedir(
   rota: string,
@@ -335,6 +419,13 @@ it("separa intenção, entrega e crédito. Cancelar preserva acesso. Estorno nã
   const contrato = a.body.contratacao;
   const b = await pedir("contratacoes", compra, chave);
   expect(b.body.contratacao).toBe(contrato);
+  expect(b.body.checkout).toBe(p.checkout + "/checkout/" + contrato);
+  const gravado = await e.DB.prepare(
+    "SELECT resultado FROM intencoes WHERE id=?",
+  )
+    .bind(contrato)
+    .first<string>("resultado");
+  expect(JSON.parse(gravado!)).not.toHaveProperty("checkout");
   expect(b.body.requisicao).not.toBe(a.body.requisicao);
   expect(retorno).toHaveBeenCalledTimes(1);
   expect(

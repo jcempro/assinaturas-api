@@ -52,6 +52,23 @@ export async function alterar(
       409,
       "expirado",
     );
+    // A sessão de pagamento é do provedor. Reconstruir apenas a referência
+    // pública de uma contratação já autorizada e na mesma origem aprovada.
+    if (rota === "contratacoes" && anterior.status === 201) {
+      exige(
+        dados.origem === p.checkout && dados.contratacao === anterior.id,
+        409,
+        "reconciliar",
+      );
+      return {
+        status: 201,
+        dados: {
+          contratacao: anterior.id,
+          expiraEm: dados.expiraEm,
+          checkout: p.checkout + "/checkout/" + anterior.id,
+        },
+      };
+    }
     return { status: anterior.status, dados };
   }
   const salvar = (status: number, dados: object) =>
@@ -128,12 +145,13 @@ export async function alterar(
           meio,
         },
       );
-      const u = new URL(checkout.checkout);
+      // Um link assinado poderia conter um segredo inclusive no caminho.
+      // Apenas a referência opaca emitida aqui pode chegar ao navegador.
       exige(
-        u.origin === p.checkout &&
-          !u.username &&
-          !u.password &&
-          Date.parse(checkout.expiraEm) > agora,
+        checkout.checkout === p.checkout + "/checkout/" + id &&
+          typeof checkout.expiraEm === "string" &&
+          Date.parse(checkout.expiraEm) > Date.now() &&
+          iso(Date.parse(checkout.expiraEm)) === checkout.expiraEm,
         503,
         "checkout-invalido",
       );
@@ -142,7 +160,11 @@ export async function alterar(
         checkout: checkout.checkout,
         expiraEm: checkout.expiraEm,
       };
-      await salvar(201, dados).run();
+      await salvar(201, {
+        contratacao: id,
+        origem: p.checkout,
+        expiraEm: dados.expiraEm,
+      }).run();
       return { status: 201, dados };
     }
     if (rota.startsWith("assinaturas/") && validar("Cancelar", entrada)) {

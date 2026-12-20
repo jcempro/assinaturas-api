@@ -3,7 +3,7 @@
   "info": {
     "title": "Gestor de assinaturas · consumo",
     "version": "1.0.0",
-    "description": "Especificação de projeto. Base HTTPS autorizada por ambiente. Regras adicionais em _RCF/consumo.md. Sem servidor em operação."
+    "description": "Contrato completo de desenvolvimento. Base HTTPS por ambiente. A amostra pública cobre apenas leitura anônima da oferta fictícia. Ver _RCF/consumo.md."
   },
   "x-limites": {
     "entradaBytes": 16384,
@@ -60,6 +60,20 @@
               "type": "string",
               "minLength": 1,
               "maxLength": 512
+            }
+          },
+          {
+            "name": "X-Contexto",
+            "in": "header",
+            "required": false,
+            "description": "Seleciona a identidade a verificar. O servidor exige projeto e vínculo compatíveis.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "aplicativo",
+                "portal"
+              ],
+              "default": "aplicativo"
             }
           }
         ],
@@ -136,6 +150,20 @@
             "schema": {
               "type": "string",
               "format": "uuid"
+            }
+          },
+          {
+            "name": "X-Contexto",
+            "in": "header",
+            "required": false,
+            "description": "Seleciona a identidade a verificar. O servidor exige projeto e vínculo compatíveis.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "aplicativo",
+                "portal"
+              ],
+              "default": "aplicativo"
             }
           }
         ],
@@ -215,6 +243,20 @@
             "schema": {
               "type": "string",
               "format": "uuid"
+            }
+          },
+          {
+            "name": "X-Contexto",
+            "in": "header",
+            "required": false,
+            "description": "Seleciona a identidade a verificar. O servidor exige projeto e vínculo compatíveis.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "aplicativo",
+                "portal"
+              ],
+              "default": "aplicativo"
             }
           }
         ],
@@ -308,6 +350,20 @@
               "type": "string",
               "format": "uuid"
             }
+          },
+          {
+            "name": "X-Contexto",
+            "in": "header",
+            "required": false,
+            "description": "Seleciona a identidade a verificar. O servidor exige projeto e vínculo compatíveis.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "aplicativo",
+                "portal"
+              ],
+              "default": "aplicativo"
+            }
           }
         ],
         "requestBody": {
@@ -399,6 +455,18 @@
             "schema": {
               "type": "string",
               "format": "uuid"
+            }
+          },
+          {
+            "name": "X-Contexto",
+            "in": "header",
+            "required": true,
+            "description": "Seleciona a identidade a verificar. O servidor exige projeto e vínculo compatíveis.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "portal"
+              ]
             }
           }
         ],
@@ -504,6 +572,18 @@
               "minLength": 1,
               "maxLength": 512
             }
+          },
+          {
+            "name": "X-Contexto",
+            "in": "header",
+            "required": true,
+            "description": "Seleciona a identidade a verificar. O servidor exige projeto e vínculo compatíveis.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "portal"
+              ]
+            }
           }
         ],
         "responses": {
@@ -593,6 +673,18 @@
               "minLength": 1,
               "maxLength": 128,
               "pattern": "^[A-Za-z0-9_-]+$"
+            }
+          },
+          {
+            "name": "X-Contexto",
+            "in": "header",
+            "required": true,
+            "description": "Seleciona a identidade a verificar. O servidor exige projeto e vínculo compatíveis.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "portal"
+              ]
             }
           }
         ],

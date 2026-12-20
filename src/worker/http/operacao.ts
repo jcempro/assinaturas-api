@@ -263,8 +263,8 @@ export async function conta(c: Privado, acao: string, v: unknown) {
       "confirmar" in v &&
       v.confirmar === true,
   );
-  await e.DB.prepare(
-    "INSERT INTO solicitacoes VALUES(?,?,?,?,'pendente',?)",
-  ).bind(id, produto, s.titular, acao, iso(agora));
+  await e.DB.prepare("INSERT INTO solicitacoes VALUES(?,?,?,?,'pendente',?)")
+    .bind(id, produto, s.titular, acao, iso(agora))
+    .run();
   return { id, situacao: "pendente" };
 }

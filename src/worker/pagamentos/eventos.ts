@@ -20,8 +20,35 @@ export async function receber(
   req: Request,
 ) {
   exige(e.PAGAMENTOS, 503, "provedor-inativo");
+  // A entrega assinada tem canal próprio. Preservar o corpo original e
+  // excluir credenciais de sessão e metadados alheios ao perfil contratado.
+  exige(
+    !req.headers.has("Authorization") &&
+      !req.headers.has("Cookie") &&
+      !new URL(req.url).search,
+    403,
+    "origem",
+  );
+  const headers = new Headers();
+  for (const nome of [
+    "Content-Type",
+    "Webhook-Id",
+    "Webhook-Timestamp",
+    "Webhook-Signature",
+  ]) {
+    const valor = req.headers.get(nome);
+    exige(valor, 403, "assinatura");
+    headers.set(nome, valor);
+  }
   const resposta = await e.PAGAMENTOS.fetch(
-    new Request("https://interno/webhook/" + produto, req),
+    new Request("https://interno/webhook/" + produto, {
+      method: "POST",
+      headers,
+      body: req.body,
+      redirect: "error",
+      signal: AbortSignal.timeout(4500),
+      duplex: "half",
+    } as RequestInit),
   );
   exige(resposta.status === 200, 403, "origem");
   return registrar(e, p, produto, (await resposta.json()) as Evento);
