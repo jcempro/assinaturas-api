@@ -141,7 +141,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Titular vinculado. Aplicar perfil específico.",
+            "description": "O leitor v1 valida Direitos. O servidor atual valida DireitosAtuais antes do envio. Aplicar HTTP6–7 e o perfil do produto.",
             "headers": {
               "Cache-Control": {
                 "required": true,
@@ -912,6 +912,20 @@
           ]
         }
       },
+      "DireitosAtuais": {
+        "description": "Saída do escritor atual, inclusive para livrame. A compatibilidade de leitura permanece em Direitos.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/Direitos"
+          },
+          {
+            "type": "object",
+            "required": [
+              "recursos"
+            ]
+          }
+        ]
+      },
       "Oferta": {
         "type": "object",
         "properties": {
@@ -1216,6 +1230,7 @@
             "pattern": "^[a-z][a-z0-9-]{0,63}$"
           },
           "codigo": {
+            "description": "Código da publicação. No Livra.me, verificar a geração conforme L2. O formato por si só não comprova imprevisibilidade.",
             "type": "string",
             "minLength": 22,
             "maxLength": 128,

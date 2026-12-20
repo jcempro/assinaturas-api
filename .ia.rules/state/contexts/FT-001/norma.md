@@ -13,7 +13,16 @@ Criada em 2026-12-20T15:21:34-03:00. Entregue para validação humana. [Origem, 
 - Conferidas 74 referências internas, correlação e parâmetros das sete operações. Test-Json aceitou a amostra atual e a forma inicial, recusou assinatura ativa sem fim e outro produto sem recursos. Validação integral da especificação OpenAPI e dos leitores prevista no plano.
 - Conferidos 45 destinos relativos no Markdown. Portal gerado pelo mecanismo oficial sobre 1ca8bc0 com rótulo de prévia local, índice e dez páginas de conteúdo. 145 destinos internos, incluindo seletor e fragmentos, resolvidos. Não houve tag ou deploy. A prévia não aplica o desenho do site e diagramas em Mermaid dependem de suporte do leitor.
 - Quatro SVGs parseados, 30 estados alcançáveis e 84 pares de navegação. Testes de interação e revisão por região em constructor/prototipo/README.md. O rascunho Figma é estático. A inspeção local não substitui revisão independente ou homologação de acessibilidade.
-- Localworker acionado em leitura para revisão do RCF de origem. Última consulta em fila, sem parecer. Handoff registrado no provedor. Na retomada consultar a atribuição existente e comparar eventual retorno com o RCF revisado. Não aplicar automaticamente conclusões sobre a base antiga.
+
+## Conferência independente da etapa 2/2
+
+A primeira execução perdeu o processo após expirar o sinal de atividade. A recuperação em leitura examinou RCF.md e os módulos de consumo e arquitetura. O recibo indica zero commits e dev limpa, em acordo com o Git observado antes da revisão. Q8S registrado em 2/10. Os três conflitos alegados não se sustentam. E1, A2 e AR7 separam entrega, intenção e efeito. L3 e HTTP6 preservam a leitura inicial. L2 trata do código no corpo, enquanto HTTP4 já exige UUID aleatório no cabeçalho. Os marcadores de código pendente estão presentes.
+
+Conferência complementar antes do aceite, sobre d8f4f1a, sem versão homologada anterior. Tarefa 1/2 de reproduzir os casos de leitura e conferir o parecer concluída. Tarefa 2/2 concluída com a projeção de HTTP6 em DireitosAtuais, guia e cenários. Comparação estrutural com a base confirma preservação de todos os contratos anteriores, exceto textos explicativos. Sete operações, 75 referências resolvidas e quatro POST com chave obrigatória. Sem implementação ou mudança de negócio.
+
+Test-Json conferiu 16 resultados estruturais com a amostra L3 e variações. A forma inicial passa no leitor e falha no escritor. Omissão de bonus no Livra.me ou de recursos em outro produto falha em ambos. Lista vazia em conflito com assinatura ativa e texto previsível de tamanho válido mostram a necessidade de validação contextual na FT-002. A revisão independente de contratos não cobre a inspeção visual.
+
+Mesma medição de custo, bytes/tokens antes e depois. OpenAPI 43.878/9.999 → 44.501/10.135. O novo esquema referencia a definição existente sem duplicação. Guia de integração 4.120/1.034 → 5.670/1.395 para demonstrar chaves e migração. Plano 6.242/1.498 → 6.771/1.627 para vincular regressões aos exemplos. Mesmas rotas, sem aumento na leitura da entrada ou dos módulos do RCF. Compactação nativa da conversa indisponível no catálogo do cliente.
 
 ## Retomada
 

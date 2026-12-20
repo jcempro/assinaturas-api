@@ -60,8 +60,23 @@ Para uma oferta fictícia do Caderno, a chamada autenticada ao caminho `/v1/prod
 
 Com 201, conferir a URL e o prazo do checkout. Com 202, conservar a operação e consultar assinaturas. Em 409, comparar oferta e intenção antes de nova ação. Não repetir POST automaticamente. Um GET com 429 ou 503 só admite nova tentativa dentro do prazo e sob HTTP5.
 
+## Como distinguir as chaves
+
+Uma contratação pode gerar duas notificações, de confirmação e de liquidação. O cliente conserva a mesma `Idempotency-Key` para a intenção original. O provedor identifica cada evento. O gestor registra as duas entregas e aplica um único crédito à mesma cobrança, recurso e período. Se a confirmação chegar de novo, seu identificador permite reconhecer a entrega repetida. Após perda da resposta, consultar o estado antes de tentar criar outra cobrança.
+
+Em `POST /desafios`, o campo `codigo` faz parte da publicação a comprovar. Já o cabeçalho `Idempotency-Key` identifica a intenção de criar o desafio. Gerar valores independentes. Um UUID sequencial não atende a HTTP4. O comprimento do texto enviado em `codigo` tampouco comprova os 128 bits imprevisíveis exigidos por L2.
+
 ## Migração
 
 O leitor de Livra.me aceita a resposta inicial com assinatura e bônus sem a lista de recursos. A compatibilidade é restrita a esse perfil. Outros produtos exigem a lista. Ao receber valores contraditórios, versão desconhecida ou corpo incompleto, encerrar a decisão sem conceder acesso. Antes de alterar o leitor, testar os dois formatos e o caso de divergência.
+
+| Corpo recebido ou produzido | Leitor v1 (`Direitos`) | Saída atual (`DireitosAtuais`) |
+|---|---|---|
+| Exemplo completo de L3 | Aceitar a estrutura | Aceitar a estrutura |
+| Mesmo exemplo sem `recursos` | Derivar apenas `calculos` | Recusar antes do envio |
+| Outro produto sem `recursos` | Recusar | Recusar |
+| Livra.me sem `bonus`, mesmo com `recursos` | Recusar | Recusar |
+
+Depois da validação estrutural, conferir os dados entre si e com a sessão. Por exemplo, uma assinatura ativa para cálculos com `recursos: []` passa na verificação de tipos. HTTP6 exige bloquear essa inconsistência. Uma prova que atinge `validoAte` durante a operação também precisa de nova consulta antes da entrega paga.
 
 [Contrato das sete operações](../../contratos/http/v1/openapi.json) · [Transporte e SDK](../../_RCF/consumo.md) · [Arquivos e leitores](../../_RCF/arquitetura.md)
