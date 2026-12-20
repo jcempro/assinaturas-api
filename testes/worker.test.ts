@@ -3,6 +3,8 @@ import { Miniflare } from "miniflare";
 import { it, expect, beforeAll, afterAll, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { atender } from "../src/worker";
+import type { Oferta } from "../src/sdk/tipos";
+import { amostra } from "../src/worker/teste";
 import { criarCliente } from "../src/sdk";
 import { type Ambiente, type Politica, digest } from "../src/worker/ambiente";
 import {
@@ -189,6 +191,34 @@ beforeAll(async () => {
 }, 30000);
 afterAll(async () => {
   await mf?.dispose();
+});
+it("fronteira de homologação expõe apenas um catálogo fixo sem credencial ou escrita", async () => {
+  const isolado: Ambiente = {
+    DB: e.DB,
+    LIMITE: e.LIMITE,
+    AMBIENTE: "teste",
+    ORIGENS: origem,
+  };
+  const url = "https://teste.example/v1/produtos/amostra/planos";
+  const r = await amostra(new Request(url), isolado);
+  expect(r.status).toBe(200);
+  expect(
+    ((await r.json()) as { ofertas: Oferta[] }).ofertas[0].valorMenor,
+  ).toBe(0);
+  for (const req of [
+    new Request(url, { method: "POST" }),
+    new Request(url + "?cursor=x"),
+    new Request(url.replace("planos", "direitos")),
+    new Request(url.replace("amostra", "alfa")),
+    new Request(url, { headers: { Authorization: "Bearer x" } }),
+  ]) {
+    expect((await amostra(req, isolado)).status).toBe(404);
+  }
+  expect((await amostra(new Request(url), e)).status).toBe(503);
+  expect(
+    (await amostra(new Request(url), { ...isolado, AMBIENTE: "producao" }))
+      .status,
+  ).toBe(503);
 });
 it("o SDK lê o catálogo público de teste no Worker e bloqueia acesso privado", async () => {
   vi.stubGlobal("fetch", (u: URL, init: RequestInit) =>

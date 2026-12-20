@@ -4,6 +4,7 @@ import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 const sdk = "dist/sdk";
+await build({entryPoints:['src/worker/teste.ts'],bundle:true,platform:'browser',format:'esm',minify:true,outfile:'dist/worker/teste.mjs',target:'es2022'})
 await build({
   entryPoints: ["src/worker/index.ts"],
   bundle: true,

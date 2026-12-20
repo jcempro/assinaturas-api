@@ -11,3 +11,4 @@ src/sdk/gerado/
 playwright-report/
 test-results/
 *.tsbuildinfo
+/wrangler.teste.local.json
