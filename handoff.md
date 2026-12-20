@@ -4,4 +4,4 @@
 Resumo operacional gerado de `.ia.rules/continue.ia`.
 
 - **FT-002** — Construção e integração. Integrar SDK, Worker e portais. Catálogo fictício em homologação. Identidade, pagamentos, provas e distribuição aguardam validação.
-- **FT-005** — Automação da auditoria mensal. Código 4c28a25 validado localmente. Aguardar inventário LocalWorker e simulação após integração em main.
+- **FT-005** — Automação da auditoria mensal. Inventário conferido e auditoria validada localmente. Aguardar integração em main para simular no GitHub.

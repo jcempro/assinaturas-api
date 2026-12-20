@@ -37,7 +37,13 @@ export function notas(tipo, doc) {
     registros.set(dia + texto, {
       dia,
       url,
-      texto: texto.replace(/https?:\/\/\S+/g, ""),
+      // Mantém o identificador do contrato público, sem parâmetros nem links externos.
+      texto: texto
+        .replace(
+          /https:\/\/api\.mercadopago\.com(\/(?:checkout\/preferences|v1\/(?:payment_methods|payments)))\b\S*/gi,
+          "$1",
+        )
+        .replace(/https?:\/\/\S+/g, ""),
     });
   }
   if (!registros.size) throw Error("formato de comunicados");
@@ -46,9 +52,9 @@ export function notas(tipo, doc) {
 
 const assuntos = {
   cloudflare: [
-    ["Workers", /\bworkers\b/i],
     ["D1", /\bD1\b/],
     ["Rate Limiting", /rate limit/i],
+    ["Workers", /\bworkers\b/i],
   ],
   firebase: [
     [
@@ -57,9 +63,10 @@ const assuntos = {
     ],
   ],
   mercado: [
+    ["Meios de pagamento", /\/v1\/payment_methods\b/i],
+    ["Payments", /\/v1\/payments\b/i],
     ["Checkout Pro", /checkout pro\b|\/checkout\/preferences/i],
     ["Webhooks", /webhooks?/i],
-    ["Payments", /\/v1\/payments/i],
   ],
 };
 const mudancas = [
@@ -130,7 +137,8 @@ export async function provedores({
   };
   const limite = new Date(hoje - 62 * 86400000).toISOString().slice(0, 10);
   for (const [tipo, caminho] of Object.entries(destinos)) {
-    if (!arquivo(caminho)) continue;
+    const codigo = arquivo(caminho);
+    if (!codigo) continue;
     await verificar(tipo, async () => {
       for (let pag = 1; pag <= 8; pag++) {
         const url = fontes[tipo] + (tipo === "mercado" ? pag : "");
@@ -143,6 +151,9 @@ export async function provedores({
           const alvo = classificar(tipo, nota);
           if (
             !alvo ||
+            (alvo.assunto === "Meios de pagamento" &&
+              !codigo.includes("/v1/payment_methods")) ||
+            (alvo.assunto === "Payments" && !codigo.includes("/v1/payments")) ||
             (alvo.assunto === "D1" && !conf.includes("d1_databases")) ||
             (alvo.assunto === "Rate Limiting" && !conf.includes("ratelimits"))
           )
@@ -161,7 +172,11 @@ export async function provedores({
               ? "compatibility_date " + versao
               : tipo === "firebase"
                 ? "verificação de tokens do Google"
-                : "preferências e notificações de pagamento";
+                : assunto === "Meios de pagamento"
+                  ? "/v1/payment_methods"
+                  : assunto === "Payments"
+                    ? "/v1/payments"
+                    : "preferências e notificações de pagamento";
           registrar({
             id: tipo + "-" + chave(nota.dia + nota.texto),
             titulo: assunto + " · " + risco + " em " + nota.dia,

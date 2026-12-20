@@ -6,7 +6,15 @@ Em 20/12/2026, [operação](../../../../constructor/auditoria/operacao.md) e imp
 
 Coleta real sem publicação, com os resultados locais das etapas. Sem grupos acionáveis. Quatro diferenças de versão e descontinuação transitiva de desenvolvimento. A validação excluiu alertas de SDKs e serviços sem uso. Incluída a confirmação de conta Mercado Livre encontrada em 7c708a4. Simulação de gravação, deduplicação e erro ambíguo apenas com dados de teste. Finalização do mapa restrita à FT-005 para preservar as pendências alheias.
 
-Acompanhar o retorno do job de leitura já registrado. Ativação e validação remota aguardam o fluxo normal de integração do projeto na branch padrão. Não promover dev nem disparar publicação de teste.
+## Retomada da FT-005
+
+Inventário conferido diretamente em 0637a7f. A amostra online usa Workers, D1 e Rate Limiting. As configurações wrangler.jsonc e wrangler.pagamentos.jsonc usam compatibility_date 2026-01-01. Os adaptadores locais em src/worker incluem Firebase Auth e chaves Google (identidade/sessao.ts), PTAX v1 (ptax.ts), conta Mercado Livre e Checkout Pro (pagamentos/mercadopago.ts e perfil.ts). Os bindings internos e os exemplos não comprovam operação financeira em produção. Conferir [limites e ambientes](../../../../docs/integracao/terceiros.md).
+
+Filtros corrigidos para priorizar D1 e Rate Limiting e identificar métodos e consultas de pagamento em caminhos ou URLs oficiais sem reter parâmetros. Node 24.24.0, 15 testes do auditor aprovados, incluindo retirada simulada de contratos, links de terceiros e classificação dos casos omitidos. Sete fontes públicas consultadas com sucesso, sem achados acionáveis ou escrita externa. Mapa com 91 unidades validado. Somente a simulação na branch padrão permanece pendente.
+
+Em 20/12/2026 a revisão do job de leitura citado abaixo confirmou WORKER_INCOMPLETE, fase tool_result, etapa 15 de 15 ações (418.243 ms). Após ler o workflow e externas.mjs nas etapas 8 e 10, o Worker repetiu a consulta ao workflow nas etapas 12 e 15, intercalada com listagens de .github e .github/workflows. Quatro ações sem progresso dispararam o bloqueio. Não há evidência de WORKER_INFRA_ERROR. Git determinístico e conferência independente em 0637a7f apontaram dev limpa e sincronizada. Sem inventário entregue. Q8S 2/10 registrada na revisão 1. Resultado consultado uma vez, sem reinício.
+
+Encaminhamento no consumidor com Norma 0.1.23. Preservar a exploração e confrontar diretamente URLs e versões dos adaptadores com o coletor. Sem mudança no provedor. Os controles de AUD3 e AUD4 reproduziram omissão de /v1/payment_methods e classificação de Rate Limiting como Workers. Corrigir os filtros e testar sinais aplicáveis e irrelevantes. Ativação e validação remota aguardam integração normal na branch padrão. Não promover dev nem disparar publicação de teste.
 
 FT-005 autorizada em 20/12/2026 após 5012ba5 pelo [adendo 1](../../requests/FT-004/adendo-01.md) (SHA-256 6b1716b7667a45b992e93e82d8c060f2d84093e381ece3f5f39f1c9b530225f5). [Adendo 2](../../requests/FT-004/adendo-02.md) (SHA-256 a2d260769d24190ec3744bf98dcb75e9a23e933c0caebae21201826735a9f0ef) confirma Node 24+ de AUD7. Acervo de recusas vazio. Executar conforme etapas 1 e 2 da FT-005 sem promover dev.
 

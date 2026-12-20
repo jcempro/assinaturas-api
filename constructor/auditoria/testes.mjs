@@ -6,7 +6,7 @@ import { spawnSync } from "node:child_process";
 import { classificar, notas, provedores } from "./externas.mjs";
 import { vulnerabilidades, pacotes } from "./pacotes.mjs";
 import { comparar, publicar, validar } from "./publicar.mjs";
-import { ler } from "./comum.mjs";
+import { fontes, ler } from "./comum.mjs";
 
 // As Issues fictícias dos testes não integram o resumo da execução real.
 delete process.env.GITHUB_STEP_SUMMARY;
@@ -288,4 +288,81 @@ test("mudança de contrato no feed gera evidência válida sem transportar HTML"
   });
   assert.equal(itens.length, 1);
   assert.doesNotMatch(JSON.stringify(validar(lote(itens[0]))), /spam/);
+});
+
+test("inventário real seleciona os contratos e exige um vínculo para cada aviso", async () => {
+  const respostas = new Map([
+    [
+      fontes.cloudflare,
+      "<item><title>Workers - Rate Limiting API breaking change</title><pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate></item>",
+    ],
+    [
+      fontes.firebase,
+      '<h2 data-text="December 08, 2026">Firebase Auth</h2>Correções menores',
+    ],
+    [
+      fontes.mercado + "1",
+      '<article class="changelog-entry"><time datetime="2026-12-08"></time>Mudança obrigatória em https://api.mercadopago.com/v1/payment_methods?chave=descartar</article>',
+    ],
+    [
+      fontes.ptax,
+      "<EntityType>CotacaoMoedaPeriodo cotacaoVenda dataHoraCotacao tipoBoletim</EntityType>",
+    ],
+    [fontes.conta, "api.mercadolibre.com/users/me site_id tags"],
+    [fontes.tokens, "Firebase Authentication securetoken.google.com RS256"],
+    [
+      fontes.node,
+      JSON.stringify({
+        ["v" + process.versions.node.split(".")[0]]: { end: "2030-01-01" },
+      }),
+    ],
+  ]);
+  for (const ativo of [true, false]) {
+    const acessos = new Set();
+    const grupos = [];
+    await provedores({
+      arquivo(caminho) {
+        const real = readFileSync(
+          new URL("../../" + caminho, import.meta.url),
+          "utf8",
+        );
+        return ativo
+          ? real
+          : real
+              .replaceAll("/v1/payment_methods", "")
+              .replaceAll("ratelimits", "removido");
+      },
+      registrar: (a) => grupos.push(validar(lote(a))[0]),
+      verificar: (_, fn) => fn(),
+      hoje: Date.parse("2026-12-10"),
+      obter: async (url) => {
+        acessos.add(url);
+        return respostas.get(url);
+      },
+    });
+    assert.deepEqual(acessos, new Set(respostas.keys()));
+    assert.equal(grupos.length, ativo ? 2 : 0);
+    if (ativo) {
+      assert.match(grupos[0].titulo, /Rate Limiting/);
+      assert.match(grupos[1].evidencia, /\/v1\/payment_methods/);
+      assert.doesNotMatch(JSON.stringify(grupos), /descartar/);
+    }
+  }
+});
+
+test("reconhece os caminhos da API sem acionar alertas por URLs de terceiros", () => {
+  for (const [entrada, assunto] of [
+    ["/v1/payment_methods", "Meios de pagamento"],
+    ["https://api.mercadopago.com/v1/payments/search", "Payments"],
+    ["https://api.mercadopago.com/checkout/preferences", "Checkout Pro"],
+    ["https://outro.example/v1/payment_methods", undefined],
+  ]) {
+    const [nota] = notas(
+      "mercado",
+      '<article class="changelog-entry"><time datetime="2026-12-08"></time>' +
+        entrada +
+        " descontinuado</article>",
+    );
+    assert.equal(classificar("mercado", nota)?.assunto, assunto);
+  }
 });

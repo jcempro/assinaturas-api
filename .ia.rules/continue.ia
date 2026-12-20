@@ -3,7 +3,8 @@ FT-002|tipo=implementacao_codigo|criado_em=2026-12-20T15:21:35-03:00|status=em a
 1/3 Contratos executáveis e SDK | concluído
 2/3 Worker, site e portais | em andamento
 3/3 Homologação e entrega | em andamento
-FT-005|tipo=implementacao_codigo|criado_em=2026-12-20T19:22:01-03:00|status=pendente|nome=Automação da auditoria mensal|objetivo=Código 4c28a25 validado localmente. Aguardar inventário LocalWorker e simulação após integração em main.|depende=FT-004|detalhe=.ia.rules/state/contexts/FT-004/mestre.md
-1/3 Implementar coleta, análise e agenda | concluído
-2/3 Verificar isolamento, duplicações e falhas | concluído
-3/3 Conferir inventário e execução no GitHub | pendente
+FT-005|tipo=implementacao_codigo|criado_em=2026-12-20T19:22:01-03:00|status=pendente|nome=Automação da auditoria mensal|objetivo=Inventário conferido e auditoria validada localmente. Aguardar integração em main para simular no GitHub.|depende=FT-004|detalhe=.ia.rules/state/contexts/FT-004/mestre.md
+1/4 Implementar coleta, análise e agenda | concluído
+2/4 Verificar isolamento, duplicações e falhas | concluído
+3/4 Conferir inventário e corrigir classificação dos avisos | concluído
+4/4 Simular no GitHub após integração em main | pendente
