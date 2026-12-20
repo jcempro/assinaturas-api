@@ -1,0 +1,16 @@
+Release v0.1.21
+
+- ce2ef51 chore: aciona release v0.1.21
+- 662ef40 chore: gera artefato v0.1.21
+- 5814729 chore: prepara release v0.1.21
+- 6db59cd fix: preserva o upstream e valida as lições por modo (#21)
+- 49d0c68 docs: vincula as duas cláusulas do §25.1 à FT-132
+- 4d0f59d docs: orienta o Supervisor a consultar lições por modo (#21)
+- 3b97cb6 docs: especifica consulta seletiva de lições pelo Supervisor (#21)
+- 056fb2f chore: correlaciona as FTs 132 e 133 à issue 21
+- 53c8188 ajuste: migra comando agent:autoupdate
+- e749263 ajuste: sincroniza governanca v0.1.20
+
+Issues corrigidas:
+- FT-132: github:Axiotrel/agents.md#21
+- FT-133: github:Axiotrel/agents.md#21
