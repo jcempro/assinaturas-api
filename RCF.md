@@ -36,7 +36,7 @@ Regras de negócio residem nesta raiz. Módulos especializam por cenário. Contr
 
 **C3.** Cada concessão DEVE identificar produto, titular pseudonimizado, recurso, origem, evento efetivador, regra aplicada, início e fim exclusivo em UTC. Início efetivo exige confirmação da origem. Fim aberto só para licença expressamente permanente, se o contrato do produto a admitir. Usar o período confirmado pelo provedor ou o calendário contratado com fuso e regra de fim de mês. Nunca converter mensalidade em 30 dias ou anuidade em 365. [PENDENTE-CODIGO]
 
-**C4.** O gestor DEVE decidir por recurso. Considerar somente concessões efetivadas e vigentes em `inicio ≤ agora < fim`, sem revogação efetiva. Concessões independentes coexistem. Remover uma origem preserva as demais. A combinação padrão de permissões explícitas é a união, sem somar prazos ou quotas. Exigir política versionada para qualquer limite, acúmulo ou precedência diferente. Um pacote multiproduto exige lista explícita de recursos por produto e vínculo comprovado em cada um. [PENDENTE-CODIGO]
+**C4.** O gestor DEVE decidir por recurso. Considerar somente concessões efetivadas e vigentes em `inicio ≤ agora < fim`, sem revogação efetiva. Concessões independentes coexistem. Remover uma origem preserva as demais. A combinação padrão de permissões explícitas é a união, sem somar prazos ou quotas. Exigir política versionada para qualquer limite, acúmulo ou precedência diferente. Um pacote multiproduto exige lista explícita de recursos por produto e vínculo comprovado em cada um. [6f999f1]
 
 | Ocorrência | Efeito exigido |
 |---|---|
@@ -105,7 +105,7 @@ Exemplo hipotético, sem representar tarifa real. A taxa fixa de R$ 2 sobre R$ 1
 
 ## 7. Dados privados e API
 
-**D1.** O Cloudflare D1 DEVE persistir o catálogo, os vínculos, as assinaturas, os eventos e os direitos. O acesso ocorre pelo Worker com vínculo de recurso limitado ao ambiente. O esquema lógico abaixo admite outras divisões físicas que comprovem invariantes equivalentes. [PENDENTE-CODIGO]
+**D1.** O Cloudflare D1 DEVE persistir o catálogo, os vínculos, as assinaturas, os eventos e os direitos. O acesso ocorre pelo Worker com vínculo de recurso limitado ao ambiente. O esquema lógico abaixo admite outras divisões físicas que comprovem invariantes equivalentes. [6f999f1]
 
 | Conjunto | Identidade e relação obrigatória |
 |---|---|
@@ -122,7 +122,7 @@ Exemplo hipotético, sem representar tarifa real. A taxa fixa de R$ 2 sobre R$ 1
 
 ### Contrato HTTP v1
 
-**A1.** A API DEVE publicar um contrato legível por máquina, preferencialmente OpenAPI, com esquemas de entrada, saída, autenticação, erros, tamanhos, duração, paginação e compatibilidade. A base de produto é `/v1/produtos/{produto}`. O identificador de rota apenas seleciona o contexto. A autorização decorre da sessão e do vínculo permitido pelo servidor. [PENDENTE-CODIGO]
+**A1.** A API DEVE publicar um contrato legível por máquina, preferencialmente OpenAPI, com esquemas de entrada, saída, autenticação, erros, tamanhos, duração, paginação e compatibilidade. A base de produto é `/v1/produtos/{produto}`. O identificador de rota apenas seleciona o contexto. A autorização decorre da sessão e do vínculo permitido pelo servidor. [dec5b5a]
 
 | Método e caminho relativo à base | Entrada e resultado |
 |---|---|

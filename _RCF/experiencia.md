@@ -3,9 +3,9 @@
 
 ## Identidade
 
-**UX1.** A experiência DEVE responder primeiro qual produto está em uso, o que está ativo e até quando. A marca de trabalho Compasso usa dois arcos abertos e um ponto para representar o ciclo e a próxima ocorrência. A ilustração de linhas concêntricas acompanha a abertura e o resumo. O símbolo é decorativo quando acompanhado do nome. Não usar o desenho como medidor de progresso. A identidade do consumidor ocupa apenas o identificador do produto. Nenhuma cor, fonte ou marca de terceiro redefine a interface global. [PENDENTE-CODIGO]
+**UX1.** A experiência DEVE responder primeiro qual produto está em uso, o que está ativo e até quando. A marca de trabalho Compasso usa dois arcos abertos e um ponto para representar o ciclo e a próxima ocorrência. A ilustração de linhas concêntricas acompanha a abertura e o resumo. O símbolo é decorativo quando acompanhado do nome. Não usar o desenho como medidor de progresso. A identidade do consumidor ocupa apenas o identificador do produto. Nenhuma cor, fonte ou marca de terceiro redefine a interface global. [a5dc2b4]
 
-**UX2.** Os componentes DEVEM consumir os papéis semânticos abaixo por propriedades CSS compartilhadas. Tema claro inicial conforme U4. Aplicar preferência escura explícita antes de apresentar conteúdo privado. Sem armazenamento permitido, manter só a sessão. O tema escuro usa ameixa profundo e texto quente. Não inverter ilustrações ou imagens automaticamente. [PENDENTE-CODIGO]
+**UX2.** Os componentes DEVEM consumir os papéis semânticos abaixo por propriedades CSS compartilhadas. Tema claro inicial conforme U4. Aplicar preferência escura explícita antes de apresentar conteúdo privado. Sem armazenamento permitido, manter só a sessão. O tema escuro usa ameixa profundo e texto quente. Não inverter ilustrações ou imagens automaticamente. [a5dc2b4]
 
 | Papel | Claro | Escuro |
 |---|---|---|
