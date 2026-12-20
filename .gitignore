@@ -249,3 +249,15 @@ test-results/
 /.ia.rules/agents-update.lock.json
 /agents-governance-backups/
 # END agents-governance managed
+
+# Auditoria mensal · somente a fonte e os registros dessas frentes
+!/.ia.rules/state/
+!/.ia.rules/state/requests/
+!/.ia.rules/state/requests/FT-004/
+!/.ia.rules/state/requests/FT-004/request.md
+!/.ia.rules/state/contexts/
+!/.ia.rules/state/contexts/FT-004/
+!/.ia.rules/state/contexts/FT-004/mestre.md
+!/.ia.rules/state/fronts/
+!/.ia.rules/state/fronts/FT-004.ia
+!/.ia.rules/state/fronts/FT-005.ia

@@ -3,3 +3,9 @@ FT-002|tipo=implementacao_codigo|criado_em=2026-12-20T15:21:35-03:00|status=em a
 1/3 Contratos executáveis e SDK | concluído
 2/3 Worker, site e portais | em andamento
 3/3 Homologação e entrega | em andamento
+FT-004|tipo=implementacao_normativa|criado_em=2026-12-20T19:22:00-03:00|status=em andamento|nome=Auditoria preventiva mensal|objetivo=Definir cobertura, custo, agenda e Issues.|depende=FT-001|detalhe=.ia.rules/state/contexts/FT-004/mestre.md
+1/2 Avaliar mecanismos e riscos | em andamento
+2/2 Registrar e validar contrato no RCF | pendente
+FT-005|tipo=implementacao_codigo|criado_em=2026-12-20T19:22:01-03:00|status=pendente|nome=Automação da auditoria mensal|objetivo=Implementar e testar auditoria e publicação de Issues após autorização.|depende=FT-004|detalhe=.ia.rules/state/contexts/FT-004/mestre.md
+1/2 Implementar coleta, análise e agenda | pendente
+2/2 Verificar isolamento, duplicações e falhas | pendente
