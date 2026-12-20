@@ -1,0 +1,3 @@
+FT-003|tipo=implementacao_normativa|criado_em=2026-12-20T19:04:07-03:00|status=em andamento|nome=Primeiro meio de recebimento|objetivo=Especializar P1 e P4 para Checkout Pro sem acoplar o domínio.|depende=FT-001|detalhe=.ia.rules/state/contexts/FT-001/produto.md
+1/2 Conciliar opção 7 e autorização de FT-002 | concluído
+2/2 Validar contrato, riscos e critérios de homologação | em andamento

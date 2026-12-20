@@ -19,6 +19,13 @@ O titular autorizou API e D1 de teste, pediu isolamento e documentação dos ter
 - 0041f28 cobre cotação, aceite e preço BRL por versão. Ensaio de 37 testes locais, pacote instalado offline com NodeNext e Bundler, 21 jornadas em Chromium 161.0.8219.4, Firefox 162.0.1 e WebKit 27.2. Windows x64, Node 24.24.0, npm 10.9.4, dependências no lock. Os nove fluxos HTML funcionam sem scripts. Os testes automáticos não certificam WCAG. O pacote permanece privado.
 - [Mapa e alcance](../../../../docs/integracao/terceiros.md), [cofre e resposta a incidentes](../../../../docs/operacao/seguranca.md), [PTAX](../../../../docs/operacao/cambio.md) e [ambientes](../../../../docs/operacao/ambientes.md) registram hipóteses, fatos e procedimentos sem dados de implantação.
 
+## FT-003 → FT-002 · Checkout Pro
+
+Base aprovada FT-001, estado b961e14. Solicitação do titular no chat em 2026-12-20, [FT-003](../../requests/FT-003/request.md) SHA-256 1b488dd65fdf0f2f559e2f77f4674eddb6f9b7df8289687b8706b84a69088da2 e [opção 7](../../requests/FT-003/decisao.md) 3581569f28dda114aeda6bae96ca70c1ab53f0a812ba6c8c6b4894acdc92ac01. Autoriza norma, implementação e homologação em teste. Preserva restrição de operação real. Nenhuma recusa aplicável.
+
+1/2 FT-003, antes do código. 1/2 fechar seleção em P1, preservar P2.1 e meios futuros. 2/2 concentrar perfil em _RCF para integradores e operação, conferir referências, mapa e estados.
+2/2 FT-002 etapas 2 e 3, após norma. 1/3 adaptador privado PF único, Pix e crédito em BRL, pagamento avulso por período. 2/3 verificar origem, pagamento, efeito único, estorno, reconciliação, vencimento, regressão de outros adaptadores e build. 3/3 homologar só com vendedor fictício e serviços isolados. Registrar impeditivos e evidências. Sem produção, débito automático ou segundo conector.
+
 ## Próximas unidades
 
 1. Obter alvos efetivos de Firebase para aplicativo, portal e administração. A referência de Livra.me consultada documenta configuração pendente. Integrar servidor de sessão e serviço privado de identidade, testar posse, revogação e acessos indevidos sem reutilizar credenciais. Validar separadamente o provedor financeiro, a conta de teste, tarifas e o calendário autorizado de publicação da PTAX. O BCB fornece cotação, não processa cobranças.
