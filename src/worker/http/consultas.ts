@@ -1,6 +1,7 @@
 /* assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente */
 import { custo, decidir, type Concessao } from "../../dominio/vigencia";
 import { projetar } from "../../dominio/perfis/livrame";
+import { conversaoValida } from "../ptax";
 import { validar } from "../../sdk/validacao";
 import type { Direitos, Oferta } from "../../sdk/tipos";
 import { type Ambiente, type Politica, digest, exige, iso } from "../ambiente";
@@ -14,6 +15,7 @@ export interface Contexto {
   revisao: number;
 }
 export type Privado = Contexto & { s: Sessao };
+/** Verifica condições financeiras na leitura, na publicação e antes de contratar. */
 export function ofertaAtiva(o: Oferta, p: Politica, t: number) {
   exige(
     validar("Oferta", o) &&
@@ -22,6 +24,7 @@ export function ofertaAtiva(o: Oferta, p: Politica, t: number) {
     503,
     "oferta-invalida",
   );
+  if (!conversaoValida(o, p, t)) return { ...o, meios: [], elegivel: false };
   const meios = o.meios.filter(
     (m) => custo(o.valorMenor, o.moeda, p.tarifas[m], t)?.permitido,
   );

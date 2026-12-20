@@ -58,6 +58,7 @@ export async function construir(inventario) {
     "docs/titular/assinaturas.md": "Assinaturas",
     "docs/operacao/conciliacao.md": "Conciliação",
     "docs/operacao/ambientes.md": "Preparar o serviço",
+    "docs/operacao/cambio.md": "Preço e câmbio",
   };
   fs.mkdirSync(destino, { recursive: true });
   fs.copyFileSync(portal.output + "/history.json", destino + "/history.json");

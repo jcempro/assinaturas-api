@@ -191,7 +191,7 @@ beforeAll(async () => {
     .trim()
     .split(/;\s*(?=INSERT )/))
     await DB.prepare(stmt).run();
-  for (const produto of ["alfa", "beta", "gama", "delta"]) {
+  for (const produto of ["alfa", "beta", "gama", "delta", "cambio"]) {
     await DB.prepare("INSERT INTO produtos VALUES(?,1,?,1)")
       .bind(produto, JSON.stringify(p))
       .run();
@@ -387,6 +387,78 @@ async function pedir(
   );
   return { status: r.status, body: (await r.json()) as Record<string, any> };
 }
+it("a administração fixa USD em BRL, rejeita taxa forjada e preserva o total no aceite", async () => {
+  const dia = "2026-12-18";
+  const { moeda: _moeda, ...config } = p;
+  const ptax = { dia, competencia: "2026-12-17", calendario: "ensaio-2026" };
+  await e.DB.prepare(
+    "UPDATE produtos SET configuracao=? WHERE produto='cambio'",
+  )
+    .bind(JSON.stringify({ ...config, ptax }))
+    .run();
+  vi.useFakeTimers({ toFake: ["Date"] });
+  vi.setSystemTime(new Date(dia + "T13:00:00Z"));
+  const consulta = vi.fn(async () =>
+    Response.json({
+      value: [
+        {
+          tipoBoletim: "Fechamento",
+          dataHoraCotacao: "2026-12-17 13:00:00.000",
+          cotacaoVenda: 5.652,
+        },
+      ],
+    }),
+  );
+  vi.stubGlobal("fetch", consulta);
+  try {
+    const post = (rota: string, dados: unknown) =>
+      pedir(rota, dados, undefined, "cambio");
+    const inicio = { oferta: { ...oferta, versaoOferta: 2 }, baseUSD: 200 };
+    const previa = await post("admin/simular", inicio);
+    expect(previa.body.valorMenor).toBe(1130);
+    const corpo = {
+      oferta: previa.body,
+      ambiente: "teste",
+      confirmar: true,
+      motivo: "Conferir câmbio",
+    };
+    const adulterada = {
+      ...previa.body,
+      valorMenor: 1000,
+      referenciaUSD: { ...previa.body.referenciaUSD, venda: "5" },
+    };
+    expect(
+      (await post("admin/rascunho", { ...corpo, oferta: adulterada })).status,
+    ).toBe(409);
+    expect((await post("admin/rascunho", corpo)).status).toBe(200);
+    expect((await post("admin/publicar", corpo)).status).toBe(200);
+    const total = consulta.mock.calls.length;
+    const checar = vi.fn(async (req: Request) => {
+      const v = (await req.json()) as { oferta: Oferta; contratacao: string };
+      expect(v.oferta.valorMenor).toBe(1130);
+      expect(v.oferta.moeda).toBe("BRL");
+      expect(v.oferta.referenciaUSD).toBeUndefined();
+      return Response.json({
+        checkout: p.checkout + "/checkout/" + v.contratacao,
+        expiraEm: fim,
+      });
+    });
+    retorno.mockImplementationOnce(checar);
+    expect(
+      (await post("contratacoes", { ...compra, versaoOferta: 2 })).status,
+    ).toBe(201);
+    expect(checar).toHaveBeenCalledOnce();
+    vi.setSystemTime(new Date("2026-12-19T03:00:00Z"));
+    expect(
+      (await post("contratacoes", { ...compra, versaoOferta: 2 })).status,
+    ).toBe(409);
+    expect(consulta).toHaveBeenCalledTimes(total);
+  } finally {
+    vi.useRealTimers();
+    vi.unstubAllGlobals();
+    retorno.mockClear();
+  }
+});
 it("C3 e P2 calculam calendário e custo sem misturar moedas", () => {
   expect(aniversario("2024-01-31T12:00:00Z", 2, "UTC")).toBe(
     "2024-03-31T12:00:00.000Z",

@@ -1018,6 +1018,20 @@
           }
         ]
       },
+      "ReferenciaUSD": {
+        "type": "object",
+        "description": "PTAX de venda, Fechamento, BRL por USD. Total em centavos de real na oferta. Empate para o par. Válida apenas no dia civil indicado em America/Sao_Paulo.",
+        "additionalProperties": false,
+        "properties": {
+          "centavos": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+          "venda": { "type": "string", "pattern": "^(0|[1-9][0-9]{0,5})([.][0-9]{1,10})?$" },
+          "dia": { "type": "string", "format": "date" },
+          "competencia": { "type": "string", "format": "date" },
+          "calendario": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,64}$" },
+          "consultadaEm": { "type": "string", "format": "date-time" }
+        },
+        "required": ["centavos", "venda", "dia", "competencia", "calendario", "consultadaEm"]
+      },
       "Oferta": {
         "type": "object",
         "properties": {
@@ -1125,6 +1139,7 @@
           "elegivel": {
             "type": "boolean"
           },
+          "referenciaUSD": { "$ref": "#/components/schemas/ReferenciaUSD" },
           "condicoes": {
             "type": "string",
             "minLength": 1,

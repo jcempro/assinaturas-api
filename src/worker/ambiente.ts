@@ -13,6 +13,7 @@ export interface Ambiente {
   PROVAS?: Servico;
   LIMITE?: { limit: (op: { key: string }) => Promise<{ success: boolean }> };
 }
+/** Configuração aprovada por produto. A competência PTAX é informada pela operação, nunca pelo comprador. */
 export type Politica = {
   ambiente: string;
   origens: string[];
@@ -26,6 +27,7 @@ export type Politica = {
   conta: string;
   checkout: string;
   moeda: string;
+  ptax?: { dia: string; competencia: string; calendario: string };
   pais: string;
   canal: string;
   tarifas: Partial<Record<Oferta["meios"][number], Tarifa>>;
@@ -57,9 +59,11 @@ export function exige(
 ): asserts ok {
   if (!ok) throw new Falha(status, codigo);
 }
+/** Normaliza a moeda padrão sem substituir uma moeda informada. Recusa política incompleta ou de outro ambiente. */
 export function politica(p: Politica, ambiente: string) {
+  if (p && p.moeda === undefined) p = { ...p, moeda: "BRL" };
   const campos =
-    "ambiente origens projeto portal admin fuso responsavel recursos provedor conta checkout moeda pais canal tarifas homologado validadeSegundos bonus".split(
+    "ambiente origens projeto portal admin fuso responsavel recursos provedor conta checkout moeda pais canal tarifas homologado validadeSegundos bonus ptax".split(
       " ",
     );
   exige(
@@ -75,7 +79,8 @@ export function politica(p: Politica, ambiente: string) {
       new Set([p.portal, p.admin, p.projeto]).size === 3 &&
       p.provedor &&
       p.conta &&
-      p.moeda &&
+      typeof p.moeda === "string" &&
+      /^[A-Z]{3}$/.test(p.moeda) &&
       p.pais &&
       p.canal &&
       p.fuso &&

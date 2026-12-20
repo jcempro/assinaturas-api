@@ -1,6 +1,13 @@
 /* assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente */
 import { useEffect, useState, useMemo } from "preact/hooks";
-import { css, dinheiro, data, Mensagem, usarPagina } from "../ui/componentes";
+import {
+  css,
+  dinheiro,
+  data,
+  Mensagem,
+  usarPagina,
+  Referencia,
+} from "../ui/componentes";
 import { privado, type SessaoWeb } from "../ui/sessao";
 import { criarCliente, type Oferta, type Modelos } from "../sdk";
 const exemplos = [
@@ -349,6 +356,7 @@ export function Portal({ sessao: s }: { sessao?: SessaoWeb }) {
                   <p>
                     {preco(o)} · {o.condicoes}
                   </p>
+                  <Referencia oferta={o} />
                   <button
                     class="botao"
                     onClick={() => {
@@ -373,6 +381,7 @@ export function Portal({ sessao: s }: { sessao?: SessaoWeb }) {
           <h2>
             {preco(oferta)} · {oferta.periodo}
           </h2>
+          <Referencia oferta={oferta} />
           <p>
             {oferta.condicoes} Renovação {oferta.renovacao}.
           </p>

@@ -1,6 +1,7 @@
 /* assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente */
 import { useEffect, useState } from "preact/hooks";
-import { css, dinheiro, Mensagem } from "../ui/componentes";
+import { css, dinheiro, Mensagem, Referencia } from "../ui/componentes";
+import { centavosBRL } from "../dominio/cambio";
 import type { Oferta } from "../sdk/tipos";
 import { privado, type SessaoWeb } from "../ui/sessao";
 /** Dados restritos ao produto, ambiente e papel devolvidos pela consulta administrativa. */
@@ -50,6 +51,7 @@ const demo: Painel = {
 /** Separa a demonstração do painel autenticado. Mudanças exigem confirmação e motivo. */
 export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
   const [produto, escolher] = useState(s?.produtos[0].id ?? demo.produto);
+  const [baseUSD, definirBase] = useState<number | undefined>();
   const [painel, atualizar] = useState<Painel | undefined>(
     s ? undefined : demo,
   );
@@ -101,9 +103,30 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
   /** Submete a oferta sem persistir alterações no catálogo. */
   async function simular() {
     if (!oferta) return;
+    mostrar(undefined);
+    if (!s && baseUSD !== undefined) {
+      // Exemplo histórico rotulado e restrito à demonstração. Nunca é fonte para o modo integrado.
+      const venda = "5.65200";
+      mostrar({
+        ...oferta,
+        valorMenor: centavosBRL(baseUSD, venda),
+        referenciaUSD: {
+          centavos: baseUSD,
+          venda,
+          dia: "2025-05-06",
+          competencia: "2025-05-05",
+          calendario: "exemplo",
+          consultadaEm: "2025-05-06T12:00:00.000Z",
+        },
+      });
+      return;
+    }
     mostrar(
       s
-        ? await privado<Oferta>(s, produto, "admin", "simular", { oferta })
+        ? await privado<Oferta>(s, produto, "admin", "simular", {
+            oferta,
+            baseUSD,
+          })
         : oferta,
     );
   }
@@ -291,7 +314,9 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
                       <button
                         disabled={ocupado}
                         onClick={() => {
-                          editar({ ...o, versaoOferta: o.versaoOferta + 1 });
+                          definirBase(o.referenciaUSD?.centavos);
+                          const { referenciaUSD: _referencia, ...fixa } = o;
+                          editar({ ...fixa, versaoOferta: o.versaoOferta + 1 });
                           mostrar(undefined);
                         }}
                       >
@@ -323,23 +348,57 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
                 <h3>
                   Versão {oferta.versaoOferta} · {produto}
                 </h3>
+                {oferta.moeda === "BRL" &&
+                  oferta.casas === 2 &&
+                  oferta.renovacao !== "automatica" && (
+                    <label>
+                      Moeda de referência
+                      <select
+                        disabled={ocupado}
+                        value={baseUSD === undefined ? "BRL" : "USD"}
+                        onChange={(e) => {
+                          definirBase(
+                            e.currentTarget.value === "USD" ? 0 : undefined,
+                          );
+                          mostrar(undefined);
+                        }}
+                      >
+                        <option value="BRL">BRL · Preço fixo em reais</option>
+                        <option value="USD">
+                          USD · Cobrar em reais pela PTAX
+                        </option>
+                      </select>
+                    </label>
+                  )}
                 <label>
-                  Valor em unidades menores · {oferta.moeda}
+                  {baseUSD === undefined
+                    ? "Valor em unidades menores · " + oferta.moeda
+                    : "Centavos de dólar · 200 equivale a US$ 2,00"}
                   <input
+                    disabled={ocupado}
                     type="number"
                     min="1"
                     step="1"
                     required
-                    value={oferta.valorMenor}
+                    value={baseUSD ?? oferta.valorMenor}
                     onInput={(e) => {
-                      editar({
-                        ...oferta,
-                        valorMenor: e.currentTarget.valueAsNumber,
-                      });
+                      if (baseUSD !== undefined)
+                        definirBase(e.currentTarget.valueAsNumber);
+                      else
+                        editar({
+                          ...oferta,
+                          valorMenor: e.currentTarget.valueAsNumber,
+                        });
                       mostrar(undefined);
                     }}
                   />
                 </label>
+                {!s && baseUSD !== undefined && (
+                  <p>
+                    Exemplo histórico de maio de 2025. Nenhuma cobrança será
+                    feita.
+                  </p>
+                )}
                 <button disabled={ocupado}>Simular oferta</button>
                 {previa && (
                   <div>
@@ -347,11 +406,12 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
                       {dinheiro(previa.valorMenor, previa.casas, previa.moeda)}{" "}
                       · {previa.meios.join(", ") || "Sem meio elegível"}
                     </p>
+                    <Referencia oferta={previa} />
                     <button
                       type="button"
                       class="botao"
                       disabled={!pode || !previa.elegivel}
-                      onClick={() => void aplicar("rascunho", oferta)}
+                      onClick={() => void aplicar("rascunho", previa)}
                     >
                       Salvar rascunho
                     </button>

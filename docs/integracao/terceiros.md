@@ -38,6 +38,20 @@ Worker completo | Entrega apenas o resultado autorizado
 
 **Servidor de sessão do portal, previsto.** Com `VITE_INTEGRADO=sim`, o navegador pede `/sessao/portal` ou `/sessao/admin` na mesma origem HTTPS. O servidor deve autenticar a pessoa e entregar credencial curta, ambiente, expiração em milissegundos e produtos permitidos. Os dois projetos e o do aplicativo precisam ser diferentes. A versão de exemplo não faz login. Falha do serviço não habilita modo de demonstração em sessão real.
 
+## Local · calcular o total em reais
+
+```fluxo
+Operador | Define o preço-base em centavos de dólar
+Worker completo | Consulta a data aprovada no calendário
+Banco Central | Fornece o fechamento de venda da PTAX
+Gestor | Calcula e fixa o total em reais por versão
+Titular | Confere a base, o câmbio e o total antes do aceite
+```
+
+**Banco Central do Brasil (BCB).** A PTAX é a referência de câmbio usada para converter uma oferta em dólar. O adaptador consulta o [serviço público de boletins](https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios) em `olinda.bcb.gov.br`. Envia uma consulta HTTPS com USD, o dia e os campos desejados, sem token de cliente, cookie, valor da compra, produto ou identificador de titular. O serviço pode observar a origem de rede. O BCB não recebe o pagamento, não define a tarifa e não concede acesso.
+
+O servidor exige uma única linha `Fechamento` e usa `cotacaoVenda` em reais por dólar. Recusa resposta parcial, dia diferente, mais de um fechamento ou valor inválido. Validação local com dados de teste e uma leitura histórica pública. O calendário oficial, inclusive feriados e suspensões, ainda exige homologação. Não há consulta cambial no Worker público de amostra. [Exemplo e configuração da cotação](../operacao/cambio.md).
+
 ## Local · pagar e confirmar
 
 ```fluxo

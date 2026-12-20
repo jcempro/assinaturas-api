@@ -12,6 +12,7 @@ Os exemplos usam dados inventados e não realizam transações. Só a leitura de
 | Quais empresas e ferramentas participam | [Mapa dos serviços e dos dados](integracao/terceiros.md) |
 | Onde ficam os tokens e como revogar acesso | [Credenciais e incidentes](operacao/seguranca.md) |
 | Como testar sem afetar clientes | [Ambientes e verificação](operacao/ambientes.md) |
+| Como um preço em dólares vira uma cobrança em reais | [Preço, cotação e aceite](operacao/cambio.md) |
 | Como um aplicativo pede uma decisão | [Integração HTTP e SDK](integracao/consumo.md) |
 | Como evitar crédito duplicado e recuperar pendências | [Operação e conciliação](operacao/conciliacao.md) |
 | Quais campos e respostas cada chamada admite | [OpenAPI v1](../contratos/http/v1/openapi.json) e [regras de leitura](../_RCF/consumo.md) |

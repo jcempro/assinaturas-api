@@ -52,6 +52,18 @@ test("administração isolada", async ({ page }) => {
     page.getByRole("button", { name: "Reagendar verificação" }),
   ).toHaveCount(0);
 });
+test("preço em USD mostra total em reais, fonte e dia na demonstração isolada", async ({
+  page,
+}) => {
+  await page.goto("/admin/");
+  await page.getByText("Nova versão").click();
+  await page.getByLabel("Moeda de referência").selectOption("USD");
+  await page.getByLabel(/Centavos de dólar/).fill("200");
+  await page.getByText("Simular oferta").click();
+  await expect(page.getByText(/11,30/)).toBeVisible();
+  await expect(page.getByText(/PTAX de venda/)).toContainText("5,65200");
+  await expect(page.getByText(/Exemplo histórico/)).toBeVisible();
+});
 test("leitura sem JavaScript", async ({ browser }) => {
   const page = await browser.newPage({ javaScriptEnabled: false });
   await page.goto("/");
@@ -82,7 +94,8 @@ test("mapas de serviços e segurança funcionam sem scripts ou consultas externa
   });
   await page.goto("/docs/");
   for (const [nome, quantidade] of [
-    ["Serviços e limites", 5],
+    ["Serviços e limites", 6],
+    ["Preço e câmbio", 0],
     ["Credenciais e segurança", 3],
     ["Preparar o serviço", 0],
   ] as const) {
@@ -96,7 +109,7 @@ test("mapas de serviços e segurança funcionam sem scripts ou consultas externa
       ).toBeLessThanOrEqual(width);
       if (
         browserName === "chromium" &&
-        quantidade === 5 &&
+        quantidade === 6 &&
         [390, 1440].includes(width)
       ) {
         await page.locator("ol.fluxo").first().scrollIntoViewIfNeeded();

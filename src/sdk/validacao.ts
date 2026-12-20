@@ -37,6 +37,10 @@ export function lerJson(texto: string): unknown {
 }
 /** Limita bytes descomprimidos, mesmo quando o servidor omite Content-Length. */
 export async function lerCorpo(msg: Request | Response, maximo: number) {
+  return lerJson(await lerTextoJson(msg, maximo));
+}
+/** Preserva os caracteres decimais recebidos quando uma integração precisa do valor exato. */
+export async function lerTextoJson(msg: Request | Response, maximo: number) {
   if (
     !/^application\/json(?:\s*;|$)/i.test(msg.headers.get("content-type") ?? "")
   )
@@ -55,10 +59,8 @@ export async function lerCorpo(msg: Request | Response, maximo: number) {
     bytes.set(value, tamanho);
     tamanho += value.length;
   }
-  return lerJson(
-    new TextDecoder("utf-8", { fatal: true }).decode(
-      bytes.subarray(0, tamanho),
-    ),
+  return new TextDecoder("utf-8", { fatal: true }).decode(
+    bytes.subarray(0, tamanho),
   );
 }
 /** Validade exclusiva. A sessão deve fornecer um relógio confiável. */

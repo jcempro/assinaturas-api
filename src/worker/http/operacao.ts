@@ -2,6 +2,8 @@
 import { type Privado, ofertaAtiva } from "./consultas";
 import { chamar, exige, iso, digest } from "../ambiente";
 import { validar } from "../../sdk/validacao";
+import { centavosBRL } from "../../dominio/cambio";
+import { cotar, conversaoValida } from "../ptax";
 /** Administração em audiência própria, por produto, sem acesso implícito a outros ambientes. */
 export async function operar(c: Privado, acao: string, url: URL, v: unknown) {
   const { e, s, produto, p, agora } = c,
@@ -87,13 +89,29 @@ export async function operar(c: Privado, acao: string, url: URL, v: unknown) {
   exige(
     v && typeof v === "object" && "oferta" in v && validar("Oferta", v.oferta),
   );
-  const o = v.oferta;
+  let o = v.oferta;
+  // A escolha da base é administrativa. Só a API consulta a taxa e fixa o preço.
+  if (acao === "simular" && "baseUSD" in v) {
+    exige(
+      s.papel === "admin" &&
+        typeof v.baseUSD === "number" &&
+        o.renovacao !== "automatica",
+    );
+    const referenciaUSD = await cotar(p, v.baseUSD, agora);
+    o = {
+      ...o,
+      moeda: "BRL",
+      casas: 2,
+      valorMenor: centavosBRL(referenciaUSD.centavos, referenciaUSD.venda),
+      referenciaUSD,
+    };
+  }
   exige(
     o.recursos.length > 0 &&
       new Set(o.recursos).size === o.recursos.length &&
       new Set(o.meios).size === o.meios.length,
   );
-  const previa = ofertaAtiva(o, p, agora);
+  const previa = ofertaAtiva(o, p, Date.now());
   if (acao === "simular") return previa;
   exige(s.papel === "admin" && s.forte, 403, "permissao");
   exige(
@@ -124,6 +142,13 @@ export async function operar(c: Privado, acao: string, url: URL, v: unknown) {
     .bind(produto);
   if (acao === "rascunho") {
     exige(!atual, 409, "versao-existente");
+    if (o.referenciaUSD) {
+      exige(conversaoValida(o, p, agora), 409, "preco-expirado");
+      const oficial = await cotar(p, o.referenciaUSD.centavos, agora);
+      exige(oficial.venda === o.referenciaUSD.venda, 409, "cotacao-divergente");
+      // Registrar o instante observado pelo servidor, sem aceitar o do navegador.
+      o = { ...o, referenciaUSD: oficial };
+    }
     await db.batch([
       db
         .prepare("INSERT INTO ofertas VALUES(?,?,?,?,?,NULL,NULL)")
@@ -149,6 +174,7 @@ export async function operar(c: Privado, acao: string, url: URL, v: unknown) {
           ? iso(Date.parse(v.inicio))
           : momento;
       exige(inicio >= momento);
+      exige(conversaoValida(o, p, Date.parse(inicio)), 409, "preco-expirado");
       await db.batch([
         db
           .prepare(

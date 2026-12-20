@@ -3,6 +3,7 @@ import { type Privado, ofertaAtiva } from "./consultas";
 import { comprovar, type Evidencia } from "../../dominio/beneficios/prova";
 import { chamar, exige, iso, digest } from "../ambiente";
 import { uuid, validar } from "../../sdk/validacao";
+import { conversaoValida } from "../ptax";
 
 /** Persiste intenção antes de qualquer chamada externa e conserva resposta sem credenciais. */
 export async function alterar(
@@ -97,6 +98,7 @@ export async function alterar(
         .first<string>("dados");
       exige(linha, 409, "oferta-indisponivel");
       const oferta = ofertaAtiva(JSON.parse(linha), p, agora);
+      exige(conversaoValida(oferta, p, Date.now()), 409, "preco-expirado");
       const meio =
         entrada.meio ??
         (oferta.meios.length === 1 ? oferta.meios[0] : undefined);
@@ -133,6 +135,8 @@ export async function alterar(
         .run();
       exige(insercao.meta.changes, 409, "contrato-existente");
       externo = true;
+      // O provedor recebe o total BRL aceito. A taxa e o calendário ficam no gestor.
+      const { referenciaUSD: _referencia, ...ofertaCobrada } = oferta;
       const checkout = await chamar<{ checkout: string; expiraEm: string }>(
         e.PAGAMENTOS,
         "checkout",
@@ -141,7 +145,7 @@ export async function alterar(
           conta: p.conta,
           produto,
           contratacao: id,
-          oferta,
+          oferta: ofertaCobrada,
           meio,
         },
       );

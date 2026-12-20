@@ -48,6 +48,8 @@ Este fluxo exige serviços ainda desligados. A amostra recusa credenciais. Não 
 
 ## O que o serviço armazena
 
+O serviço de câmbio do Banco Central é público e dispensa chave. A configuração `ptax` é controlada pela operação. A oferta mantém `referenciaUSD`, taxa, data e versão de calendário. Esses dados de preço não dão permissão de acesso. O contrato referencia a versão aceita. [Ver exemplo](cambio.md).
+
 | Nome ou dado | Local e escopo | Limite |
 |---|---|---|
 | `DB` e `LIMITE` | Vínculos do Worker com D1 e limitador | Não são senhas de banco. Não expor SQL ao navegador. No serviço completo a chave de limite deriva de produto, rota e IP, depois de produto, titular e rota. Na amostra a chave é fixa |

@@ -3,11 +3,29 @@ import { useEffect, useState, useRef } from "preact/hooks";
 import type { ComponentChildren } from "preact";
 import { integrado, sessao, type SessaoWeb } from "./sessao";
 import css from "./app.module.scss";
+import type { Oferta } from "../sdk/tipos";
 export { css };
 export const dinheiro = (valor: number, casas: number, moeda: string) =>
   new Intl.NumberFormat("pt-BR", { style: "currency", currency: moeda }).format(
     valor / 10 ** casas,
   );
+/** Mantém o total BRL em destaque no componente pai e contextualiza a referência da oferta. */
+export function Referencia({ oferta }: { oferta: Oferta }) {
+  const r = oferta.referenciaUSD;
+  if (!r) return null;
+  return (
+    <p>
+      Base de {dinheiro(r.centavos, 2, "USD")} · PTAX de venda do Banco Central
+      de {r.competencia.split("-").reverse().join("/")} a R${" "}
+      {r.venda.replace(".", ",")} por dólar. Consulta em{" "}
+      {new Date(r.consultadaEm).toLocaleString("pt-BR", {
+        timeZone: "America/Sao_Paulo",
+      })}{" "}
+      (São Paulo). Aceite até o fim de {r.dia.split("-").reverse().join("/")} em
+      São Paulo.
+    </p>
+  );
+}
 export const data = (v: string) =>
   new Intl.DateTimeFormat("pt-BR", {
     dateStyle: "medium",
