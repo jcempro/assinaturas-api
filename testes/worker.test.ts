@@ -3,6 +3,7 @@ import { Miniflare } from "miniflare";
 import { it, expect, beforeAll, afterAll, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { atender } from "../src/worker";
+import { criarCliente } from "../src/sdk";
 import { type Ambiente, type Politica, digest } from "../src/worker/ambiente";
 import {
   registrar,
@@ -147,10 +148,17 @@ beforeAll(async () => {
       },
     },
   };
-  const sql = readFileSync("migracoes/d1/0001-gestor.sql", "utf8")
+  const sql = ["0001-gestor", "0002-controle"]
+    .map((nome) => readFileSync("migracoes/d1/" + nome + ".sql", "utf8"))
+    .join("\n")
     .replace(/^--.*$/gm, "")
     .trim();
   for (const stmt of sql.split(/;\s*(?=CREATE )/)) await DB.prepare(stmt).run();
+  for (const stmt of readFileSync("testes/fixtures/publico.sql", "utf8")
+    .replace(/^--.*$/gm, "")
+    .trim()
+    .split(/;\s*(?=INSERT )/))
+    await DB.prepare(stmt).run();
   for (const produto of ["alfa", "beta", "gama"]) {
     await DB.prepare("INSERT INTO produtos VALUES(?,1,?,1)")
       .bind(produto, JSON.stringify(p))
@@ -181,6 +189,40 @@ beforeAll(async () => {
 }, 30000);
 afterAll(async () => {
   await mf?.dispose();
+});
+it("o SDK lê o catálogo público de teste no Worker e bloqueia acesso privado", async () => {
+  vi.stubGlobal("fetch", (u: URL, init: RequestInit) =>
+    atender(new Request(u, init), e),
+  );
+  const c = criarCliente({
+    produto: "amostra",
+    baseUrl: "https://teste.example",
+    obterToken: async () => null,
+  });
+  try {
+    expect(await c.listarPlanos()).toMatchObject({
+      tipo: "sucesso",
+      dados: { produto: "amostra", ofertas: [{ valorMenor: 0, meios: [] }] },
+    });
+    expect(await c.consultarDireitos()).toMatchObject({
+      tipo: "erro",
+      codigo: "sessao-ausente",
+    });
+  } finally {
+    c.encerrar();
+    vi.unstubAllGlobals();
+  }
+});
+it("I2 e I3 repetem pedido sem gerar duas solicitações", async () => {
+  const chave = crypto.randomUUID();
+  const a = await pedir("conta/copia", { confirmar: true }, chave);
+  const b = await pedir("conta/copia", { confirmar: true }, chave);
+  expect(a.status).toBe(200);
+  expect(a.body.id).toBeTruthy();
+  expect(a.body.id).toBe(b.body.id);
+  expect(
+    (await pedir("conta/exclusao", { confirmar: true }, chave)).status,
+  ).toBe(409);
 });
 async function pedir(
   rota: string,

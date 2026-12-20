@@ -94,7 +94,7 @@ export async function alterar(
       exige(e.PAGAMENTOS, 503, "provedor-inativo");
       const insercao = await db
         .prepare(
-          `INSERT OR IGNORE INTO contratos SELECT ?,?,?,?,?,?,?,?,'pendente',NULL,NULL,? WHERE EXISTS(SELECT 1 FROM ofertas WHERE produto=? AND plano=? AND oferta=? AND versao=? AND retirada IS NULL)`,
+          `INSERT OR IGNORE INTO contratos SELECT ?,?,?,?,?,?,?,?,'pendente',NULL,NULL,? WHERE EXISTS(SELECT 1 FROM ofertas WHERE produto=? AND plano=? AND oferta=? AND versao=? AND inicio<=? AND (retirada IS NULL OR retirada>?))`,
         )
         .bind(
           produto,
@@ -110,6 +110,8 @@ export async function alterar(
           oferta.plano,
           oferta.oferta,
           oferta.versaoOferta,
+          data,
+          data,
         )
         .run();
       exige(insercao.meta.changes, 409, "contrato-existente");

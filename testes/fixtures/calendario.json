@@ -1,0 +1,38 @@
+[
+  {
+    "inicio": "2024-01-31T12:00:00.000Z",
+    "meses": 1,
+    "fuso": "UTC",
+    "esperado": "2024-02-29T12:00:00.000Z"
+  },
+  {
+    "inicio": "2024-01-31T12:00:00.000Z",
+    "meses": 2,
+    "fuso": "UTC",
+    "esperado": "2024-03-31T12:00:00.000Z"
+  },
+  {
+    "inicio": "2025-01-31T12:00:00.000Z",
+    "meses": 1,
+    "fuso": "UTC",
+    "esperado": "2025-02-28T12:00:00.000Z"
+  },
+  {
+    "inicio": "2024-02-29T12:00:00.000Z",
+    "meses": 12,
+    "fuso": "UTC",
+    "esperado": "2025-02-28T12:00:00.000Z"
+  },
+  {
+    "inicio": "2021-12-31T15:30:00.000Z",
+    "meses": 3,
+    "fuso": "America/Sao_Paulo",
+    "esperado": "2022-03-31T15:30:00.000Z"
+  },
+  {
+    "inicio": "2023-11-30T15:15:00.000Z",
+    "meses": 13,
+    "fuso": "America/Sao_Paulo",
+    "esperado": "2024-12-30T15:15:00.000Z"
+  }
+]

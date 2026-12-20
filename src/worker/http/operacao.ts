@@ -45,6 +45,45 @@ export async function operar(c: Privado, acao: string, url: URL, v: unknown) {
       ),
     };
   }
+  if (acao === "reconciliar") {
+    exige(s.forte && s.papel === "admin", 403, "permissao");
+    exige(
+      v &&
+        typeof v === "object" &&
+        "confirmar" in v &&
+        v.confirmar === true &&
+        "ambiente" in v &&
+        v.ambiente === e.AMBIENTE &&
+        "motivo" in v &&
+        typeof v.motivo === "string" &&
+        v.motivo.trim().length >= 5 &&
+        v.motivo.length <= 120,
+    );
+    const instante = iso(agora);
+    // A revisão só recoloca registros já autenticados na fila. A concessão segue a rotina comum.
+    const [r] = await db.batch([
+      db
+        .prepare(
+          "UPDATE eventos SET estado='pendente',tentativas=0,proxima_tentativa=? WHERE ambiente=? AND provedor=? AND conta=? AND evento IN (SELECT evento FROM eventos WHERE ambiente=? AND provedor=? AND conta=? AND json_extract(dados,'$.produto')=? AND estado='revisao' ORDER BY recebido LIMIT 10) AND estado='revisao'",
+        )
+        .bind(
+          instante,
+          e.AMBIENTE,
+          p.provedor,
+          p.conta,
+          e.AMBIENTE,
+          p.provedor,
+          p.conta,
+          produto,
+        ),
+      db
+        .prepare(
+          "INSERT INTO auditoria(produto,ator,acao,motivo,instante) VALUES(?,?,?,?,?)",
+        )
+        .bind(produto, s.titular, acao, v.motivo, instante),
+    ]);
+    return { reagendados: r.meta.changes };
+  }
   exige(
     v && typeof v === "object" && "oferta" in v && validar("Oferta", v.oferta),
   );
@@ -113,9 +152,9 @@ export async function operar(c: Privado, acao: string, url: URL, v: unknown) {
       await db.batch([
         db
           .prepare(
-            "UPDATE ofertas SET retirada=? WHERE produto=? AND plano=? AND oferta=? AND inicio IS NOT NULL AND retirada IS NULL",
+            "UPDATE ofertas SET retirada=? WHERE produto=? AND plano=? AND oferta=? AND inicio IS NOT NULL AND retirada IS NULL AND versao<>?",
           )
-          .bind(inicio, produto, o.plano, o.oferta),
+          .bind(inicio, produto, o.plano, o.oferta, o.versaoOferta),
         db
           .prepare(
             "UPDATE ofertas SET inicio=? WHERE produto=? AND plano=? AND oferta=? AND versao=? AND inicio IS NULL",

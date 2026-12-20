@@ -1,6 +1,7 @@
 /* assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente */
 import { type Ambiente, exige, Falha, politica, iso, digest } from "./ambiente";
 import { autenticar } from "./identidade/sessao";
+import { comando } from "./http/comandos";
 import { receber, reconciliar } from "./pagamentos/eventos";
 import { direitos, listar } from "./http/consultas";
 import { alterar } from "./http/mutacoes";
@@ -120,12 +121,21 @@ export async function atender(req: Request, e: Ambiente): Promise<Response> {
     if (s && partes.length === 2 && ["admin", "conta"].includes(partes[0])) {
       const leitura = ["historico", "painel"].includes(partes[1]);
       exige(req.method === (leitura ? "GET" : "POST"), 404, "rota");
-      return resposta(
-        200,
+      const executar = () =>
         partes[0] === "admin"
-          ? await operar({ ...ctx, s }, partes[1], url, entrada)
-          : await conta({ ...ctx, s }, partes[1], entrada),
-      );
+          ? operar({ ...ctx, s }, partes[1], url, entrada)
+          : conta({ ...ctx, s }, partes[1], entrada);
+      const dados =
+        leitura || rota === "admin/simular"
+          ? await executar()
+          : await comando(
+              { ...ctx, s },
+              rota,
+              req.headers.get("Idempotency-Key")!,
+              entrada,
+              executar,
+            );
+      return resposta(200, dados);
     }
     const regra = Object.values(rotas).find(
       (r) =>

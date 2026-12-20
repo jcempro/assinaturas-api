@@ -90,7 +90,7 @@ export async function listar(
   const rev = planos
     ? ctx.revisao
     : await e.DB.prepare(
-        "SELECT valor FROM revisoes WHERE produto=? AND titular=?",
+        "SELECT valor FROM revisoes_contratos WHERE produto=? AND titular=?",
       )
         .bind(produto, s!.titular)
         .first("valor");
