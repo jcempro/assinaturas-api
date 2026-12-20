@@ -1,0 +1,1 @@
+Sim, autorizo publicar o histórico completo nesse destino público
