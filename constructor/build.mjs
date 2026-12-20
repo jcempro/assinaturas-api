@@ -4,6 +4,15 @@ import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 const sdk = "dist/sdk";
+await build({
+  entryPoints: ["src/worker/index.ts"],
+  bundle: true,
+  platform: "browser",
+  format: "esm",
+  minify: true,
+  outfile: "dist/worker/index.mjs",
+  target: "es2022",
+});
 const pkg = JSON.parse(fs.readFileSync("package.json", "utf8"));
 if (
   !pkg.private ||

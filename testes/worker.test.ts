@@ -1,0 +1,352 @@
+/* assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente */
+import { Miniflare } from "miniflare";
+import { it, expect, beforeAll, afterAll, vi } from "vitest";
+import { readFileSync } from "node:fs";
+import { atender } from "../src/worker";
+import { type Ambiente, type Politica, digest } from "../src/worker/ambiente";
+import {
+  registrar,
+  processar,
+  reconciliar,
+} from "../src/worker/pagamentos/eventos";
+import type { Evento } from "../src/aplicacao/eventos/efeitos";
+import { aniversario, custo } from "../src/dominio/vigencia";
+import { comprovar } from "../src/dominio/beneficios/prova";
+
+const inicio = "2026-01-01T00:00:00.000Z",
+  fim = "2099-01-01T00:00:00.000Z";
+const origem = "https://app.example";
+const tarifa = {
+  moeda: "BRL",
+  fixo: 100,
+  pontosBase: 250,
+  minimo: 0,
+  extras: 0,
+  maximo: 400,
+  fonte: "teste",
+  inicio,
+  fim,
+  arredondamento: "proximo" as const,
+};
+const p: Politica = {
+  ambiente: "teste",
+  responsavel: "operacao",
+  origens: [origem],
+  fuso: "UTC",
+  projeto: "aplicativo",
+  portal: "portal",
+  admin: "admin",
+  provedor: "teste",
+  conta: "t",
+  checkout: "https://checkout.example",
+  recursos: ["caderno"],
+  moeda: "BRL",
+  canal: "web",
+  pais: "BR",
+  tarifas: { pix: tarifa },
+  homologado: true,
+  validadeSegundos: 30,
+  bonus: {
+    rede: "teste",
+    formato: "texto",
+    plano: "pro",
+    versao: "1",
+    recurso: "caderno",
+    duracaoHoras: 2,
+    bloqueioHoras: 240,
+    destino: origem,
+  },
+};
+const oferta = {
+  plano: "pro",
+  oferta: "anual",
+  versaoOferta: 1,
+  moeda: "BRL",
+  valorMenor: 5000,
+  casas: 2,
+  periodo: "anual",
+  renovacao: "manual",
+  recursos: ["caderno"],
+  limites: [],
+  meios: ["pix"],
+  elegivel: true,
+  condicoes: "acesso anual",
+};
+const compra = { plano: "pro", oferta: "anual", versaoOferta: 1, meio: "pix" };
+const retorno = vi.fn(async (req: Request) =>
+  Response.json(
+    req.url.endsWith("cancelar")
+      ? { cancelado: true }
+      : { checkout: p.checkout + "/1", expiraEm: fim },
+  ),
+);
+let mf: Miniflare, e: Ambiente;
+beforeAll(async () => {
+  mf = new Miniflare({
+    workers:[{config:{name:'gestor', compatibilityDate:'2026-01-01',
+      manifest:{mainModule:'index.mjs',modulesRoot:process.cwd(),modules:{'index.mjs':{type:'esm',contents:'export default {fetch(){return new Response()}}'}}},
+      env:{DB:{type:'d1',id:'d1-teste'}}}}],
+  });
+  const DB = (await mf.getD1Database("DB")) as unknown as Ambiente["DB"];
+  e = {
+    DB,
+    AMBIENTE: "teste",
+    ORIGENS: origem,
+    LIMITE: { limit: async () => ({ success: true }) },
+    IDENTIDADE: {
+      async fetch(req) {
+        const v = (await req.json()) as {
+          token: string;
+          projeto: string;
+          emissor: string;
+        };
+        return Response.json({
+          valido: v.token === "abc",
+          ambiente: "teste",
+          projeto: v.projeto,
+          emissor: v.emissor,
+          sub: "usuario",
+          expira: Date.now() + 600000,
+          verificado: Date.now(),
+          forte: true,
+        });
+      },
+    },
+    PAGAMENTOS: { fetch: retorno },
+    PROVAS: {
+      async fetch(req) {
+        const v = (await req.json()) as {
+          desafio: { id: string; inicio: string };
+        };
+        return Response.json({
+          objeto: "publicacao",
+          autor: "titular",
+          desafio: v.desafio.id,
+          publico: true,
+          midia: true,
+          codigoIsolado: true,
+          destino: origem,
+          publicadoEm: v.desafio.inicio,
+        });
+      },
+    },
+  };
+  const sql = readFileSync("migracoes/d1/0001-gestor.sql", "utf8")
+    .replace(/^--.*$/gm, "")
+    .trim();
+  for (const stmt of sql.split(/;\s*(?=CREATE )/)) await DB.prepare(stmt).run();
+  for (const produto of ["alfa", "beta", "gama"]) {
+    await DB.prepare("INSERT INTO produtos VALUES(?,1,?,1)")
+      .bind(produto, JSON.stringify(p))
+      .run();
+    await DB.prepare("INSERT INTO ofertas VALUES(?,'pro','anual',1,?,?,NULL)")
+      .bind(
+        produto,
+        JSON.stringify({
+          ...oferta,
+          valorMenor: produto === "beta" ? 6000 : 5000,
+        }),
+        inicio,
+      )
+      .run();
+    if (produto === "beta") continue;
+    for (const projeto of ["portal", "aplicativo", "admin"]) {
+      const emissor = "https://securetoken.google.com/" + projeto;
+      await DB.prepare("INSERT INTO vinculos VALUES(?,?,?,'titular',?)")
+        .bind(
+          produto,
+          emissor,
+          await digest(JSON.stringify(["teste", emissor, projeto, "usuario"])),
+          projeto === "admin" ? "admin" : "titular",
+        )
+        .run();
+    }
+  }
+}, 30000);
+afterAll(async () => {
+  await mf?.dispose();
+});
+async function pedir(
+  rota: string,
+  dados?: unknown,
+  chave: string = crypto.randomUUID(),
+  produto = "alfa",
+  token = "abc",
+  extra: Record<string, string> = {},
+) {
+  const r = await atender(
+    new Request("https://gestor.example/v1/produtos/" + produto + "/" + rota, {
+      method: dados ? "POST" : "GET",
+      headers: {
+        Origin: origem,
+        "X-Contexto": "portal",
+        "Content-Type": "application/json",
+        Authorization: "Bearer " + token,
+        "X-Request-Id": crypto.randomUUID(),
+        "Idempotency-Key": chave,
+        ...extra,
+      },
+      body: dados ? JSON.stringify(dados) : undefined,
+    }),
+    e,
+  );
+  return { status: r.status, body: (await r.json()) as Record<string, any> };
+}
+it("C3 e P2 calculam calendário e custo sem misturar moedas", () => {
+  expect(aniversario("2024-01-31T12:00:00Z", 2, "UTC")).toBe(
+    "2024-03-31T12:00:00.000Z",
+  );
+  expect(custo(5000, "BRL", tarifa, Date.now())?.cobrado).toBe(225);
+  expect(custo(5000, "USD", tarifa, Date.now())).toBeNull();
+});
+it("rejeita prova na fronteira exata", () => {
+  expect(
+    comprovar(
+      {
+        objeto: "1",
+        autor: "a",
+        desafio: "d",
+        publicadoEm: inicio,
+        publico: true,
+        midia: true,
+        codigoIsolado: true,
+        destino: "x",
+      },
+      { id: "d", autor: "a", destino: "x", inicio, fim },
+      Date.parse(fim),
+    ),
+  ).toBe(false);
+});
+it("recusa acesso cruzado, credencial indevida e origem errada", async () => {
+  expect((await pedir("direitos", undefined, undefined, "beta")).status).toBe(
+    403,
+  );
+  expect(
+    (await pedir("direitos", undefined, undefined, "alfa", "xyz")).status,
+  ).toBe(401);
+  expect(
+    (
+      await pedir("planos", undefined, undefined, "alfa", "abc", {
+        Origin: "https://outra.example",
+      })
+    ).status,
+  ).toBe(403);
+  expect((await pedir("planos")).body.ofertas[0].valorMenor).toBe(5000);
+  expect(
+    (
+      await pedir("assinaturas", undefined, undefined, "alfa", "abc", {
+        "X-Contexto": "aplicativo",
+      })
+    ).status,
+  ).toBe(403);
+});
+it("separa intenção, entrega e crédito. Cancelar preserva acesso. Estorno não ressuscita", async () => {
+  const chave = crypto.randomUUID();
+  const a = await pedir("contratacoes", compra, chave);
+  expect(a.status, JSON.stringify(a)).toBe(201);
+  const contrato = a.body.contratacao;
+  const b = await pedir("contratacoes", compra, chave);
+  expect(b.body.contratacao).toBe(contrato);
+  expect(b.body.requisicao).not.toBe(a.body.requisicao);
+  expect(retorno).toHaveBeenCalledTimes(1);
+  expect(
+    (await pedir("contratacoes", { ...compra, versaoOferta: 2 }, chave)).status,
+  ).toBe(409);
+  expect((await pedir("direitos")).body.recursos[0].estado).toBe("ausente");
+  const v: Evento = {
+    contrato,
+    produto: "alfa",
+    ambiente: "teste",
+    conta: "t",
+    provedor: "teste",
+    evento: "evt",
+    cobranca: "c1",
+    tipo: "confirmado",
+    moeda: "BRL",
+    valorMenor: 5000,
+    inicio,
+    fim,
+  };
+  await expect(
+    registrar(e, p, "alfa", { ...v, conta: "outra" }),
+  ).rejects.toThrow();
+  await registrar(e, p, "alfa", v);
+  await Promise.all(
+    Array.from({ length: 50 }, () => registrar(e, p, "alfa", v)),
+  );
+  await registrar(e, p, "alfa", { ...v, tipo: "liquidado", evento: "segundo" });
+  await Promise.all([processar(e), processar(e)]);
+  const d = await pedir("direitos");
+  expect(d.body.revisao, JSON.stringify(d)).toBe(1);
+  expect(d.body.recursos[0].origens).toHaveLength(1);
+  expect(
+    (
+      await pedir("assinaturas/" + contrato + "/cancelamento", {
+        confirmar: true,
+      })
+    ).body.situacao,
+  ).toBe("agendado");
+  expect((await pedir("direitos")).body.recursos[0].estado).toBe("ativo");
+  await registrar(e, p, "alfa", { ...v, tipo: "estornado", evento: "estorno" });
+  await registrar(e, p, "alfa", { ...v, evento: "tardio" });
+  await processar(e);
+  expect((await pedir("direitos")).body.recursos[0].estado).toBe("revogado");
+  expect((await pedir("direitos")).body.revisao).toBe(2);
+}, 30000);
+it("concilia sem segunda compra e guarda cursor apenas depois do registro", async () => {
+  const servico = {
+    fetch: async () => Response.json({ eventos: [], proximo: "pagina2" }),
+  };
+  await reconciliar({ ...e, PAGAMENTOS: servico });
+  expect(
+    await e.DB.prepare(
+      "SELECT cursor FROM conciliacao WHERE produto='alfa'",
+    ).first("cursor"),
+  ).toBe("pagina2");
+});
+it("B3 duas tentativas simultâneas, um recibo e resposta estável", async () => {
+  const d = await pedir(
+    "desafios",
+    {
+      rede: "teste",
+      formato: "texto",
+      codigo: "exemplo-ficticio-com-mais-de-22",
+    },
+    undefined,
+    "gama",
+  );
+  expect(d.status).toBe(201);
+  const enviar = (k: string) =>
+    pedir(
+      "provas",
+      { desafio: d.body.desafio, referencia: "objeto" },
+      k,
+      "gama",
+    );
+  const ids = [crypto.randomUUID(), crypto.randomUUID()];
+  const resultados = await Promise.all(ids.map(enviar));
+  const i = resultados.findIndex((x) => x.body.resultado === "concedido");
+  expect(
+    resultados.filter((x) => x.body.resultado === "concedido"),
+  ).toHaveLength(1);
+  expect((await enviar(ids[i])).body.recibo).toBe(resultados[i].body.recibo);
+  expect(
+    (await pedir("direitos", undefined, undefined, "gama")).body.revisao,
+  ).toBe(1);
+});
+it("publica rascunho sob audiência administrativa e preserva versões", async () => {
+  const corpo = {
+    oferta: { ...oferta, versaoOferta: 2 },
+    confirmar: true,
+    ambiente: "teste",
+    motivo: "Novo ciclo",
+  };
+  expect((await pedir("admin/rascunho", corpo)).status).toBe(200);
+  expect((await pedir("admin/publicar", corpo)).status).toBe(200);
+  expect(
+    (await pedir("planos")).body.ofertas.map(
+      (o: { versaoOferta: number }) => o.versaoOferta,
+    ),
+  ).toEqual([2]);
+  expect((await pedir("admin/painel")).body.auditoria).toHaveLength(2);
+});

@@ -30,24 +30,42 @@ const schemas = JSON.parse(
 const refs = {};
 for (const [name, s] of Object.entries(schemas))
   ajv.addSchema(s, (refs[name] = "urn:gestor:" + name));
-const code = standalone(ajv, refs);
-await build({
-  stdin: { contents: code, resolveDir: process.cwd() },
-  platform: "browser",
-  format: "esm",
-  bundle: true,
-  outfile: out + "validar.js",
-  minify: true,
-  banner: { js: header },
-});
-fs.writeFileSync(
-  out + "validar.d.ts",
-  header +
-    Object.keys(refs)
-      .map((k) => `export declare function ${k}(v: unknown): boolean;`)
-      .join("\n") +
-    "\n",
-);
+const arquivos = {};
+for (const tipo of ["catalogo", "configuracao"])
+  for (const versao of ["1.0", "1.1"]) {
+    const s = JSON.parse(
+      fs.readFileSync(
+        "contratos/arquivos/" + tipo + "-" + versao + ".json",
+        "utf8",
+      ),
+    );
+    ajv.addSchema(s);
+    arquivos[tipo[0].toUpperCase() + tipo.slice(1) + versao.replace(".", "")] =
+      s.$id;
+  }
+for (const [alvo, modelos] of [
+  ["validar", refs],
+  ["arquivos", arquivos],
+]) {
+  const code = standalone(ajv, modelos);
+  await build({
+    stdin: { contents: code, resolveDir: process.cwd() },
+    platform: "browser",
+    format: "esm",
+    bundle: true,
+    outfile: out + alvo + ".js",
+    minify: true,
+    banner: { js: header },
+  });
+  fs.writeFileSync(
+    out + alvo + ".d.ts",
+    header +
+      Object.keys(modelos)
+        .map((k) => `export declare function ${k}(v: unknown): boolean;`)
+        .join("\n") +
+      "\n",
+  );
+}
 const rotas = {};
 for (const [path, methods] of Object.entries(api.paths)) {
   for (const [method, op] of Object.entries(methods)) {

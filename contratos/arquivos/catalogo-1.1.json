@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gestor:catalogo:1.1",
+  "type": "object",
+  "properties": {
+    "tipo": {
+      "const": "catalogo"
+    },
+    "formato": {
+      "const": "1.1"
+    },
+    "produto": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,63}$"
+    },
+    "ambiente": {
+      "enum": [
+        "teste",
+        "producao"
+      ]
+    },
+    "revisao": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "geradoEm": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "requer": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "dados": {
+      "type": "object",
+      "properties": {
+        "ofertas": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "maxItems": 1000
+        },
+        "extensoes": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "ofertas"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "tipo",
+    "formato",
+    "produto",
+    "ambiente",
+    "revisao",
+    "geradoEm",
+    "requer",
+    "dados"
+  ],
+  "additionalProperties": false
+}

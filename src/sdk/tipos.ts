@@ -11,6 +11,7 @@ export type Resultado<T> =
   | ({ tipo: "erro"; status?: number } & Modelos["Erro"]);
 export interface Configuracao {
   baseUrl: string;
+  perfil?: "portal" | "aplicativo";
   produto: string;
   obterToken: () => Promise<string | null>;
   prazoMs?: number;

@@ -106,6 +106,7 @@ export function criarCliente(config: Configuracao) {
         if (tentativa) requisicao = crypto.randomUUID();
         const headers = new Headers({
           "X-Request-Id": requisicao,
+          "X-Contexto": config.perfil ?? "aplicativo",
           Accept: "application/json",
         });
         const token = await Promise.race([obterToken(), fim]);
