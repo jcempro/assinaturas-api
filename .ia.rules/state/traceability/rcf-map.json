@@ -121,6 +121,21 @@
     },
     {
       "artifacts": [
+        "docs/integracao/terceiros.md",
+        "docs/operacao/seguranca.md",
+        "testes/inventario.test.ts"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "608c1affa82a50c93771de0e",
+      "line": 70,
+      "rcf": "_RCF/arquitetura.md",
+      "sentenceSha256": "9ac09cf479542ffa6c1d12ca229f9ada4f9ced4e77c35b91737fbd7c0eb5ab35",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "src/worker/http"
       ],
       "commit": "",
