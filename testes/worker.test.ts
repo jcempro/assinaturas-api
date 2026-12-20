@@ -17,6 +17,29 @@ import type { Evento } from "../src/aplicacao/eventos/efeitos";
 import { aniversario, custo } from "../src/dominio/vigencia";
 import { comprovar } from "../src/dominio/beneficios/prova";
 
+// Os ensaios de D1 não consultam Google. A validação real da biblioteca com
+// chave de teste independente é exercitada em identidade.test.ts.
+vi.mock("jose", () => ({
+  createRemoteJWKSet: () => null,
+  jwtVerify: async (
+    _token: string,
+    _chaves: unknown,
+    op: { audience: string },
+  ) => {
+    const agora = Math.floor(Date.now() / 1000);
+    return {
+      protectedHeader: { kid: "local" },
+      payload: {
+        sub: "usuario",
+        aud: op.audience,
+        iat: agora,
+        auth_time: agora,
+        exp: agora + 600,
+      },
+    };
+  },
+}));
+
 const inicio = "2026-01-01T00:00:00.000Z",
   fim = "2099-01-01T00:00:00.000Z";
 const origem = "https://app.example";

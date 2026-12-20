@@ -14,7 +14,9 @@ const chaves = createRemoteJWKSet(
   ),
   { timeoutDuration: 3000 },
 );
+/** Seleciona uma audiência independente, nunca um papel concedido pelo navegador. */
 export type Perfil = "portal" | "admin" | "aplicativo";
+/** Identidade vinculada pelo banco e prazo máximo de uso em milissegundos. */
 export type Sessao = {
   titular: string;
   papel: string;
@@ -35,29 +37,36 @@ export async function autenticar(
   const token = bearer.slice(7),
     projeto = perfil === "aplicativo" ? p.projeto : p[perfil];
   const emissor = "https://securetoken.google.com/" + projeto;
-  let sujeito: string | undefined;
-  if (perfil === "aplicativo" && e.AMBIENTE === "producao") {
-    try {
-      const { payload } = await jwtVerify(token, chaves, {
-        issuer: emissor,
-        audience: projeto,
-        algorithms: ["RS256"],
-        requiredClaims: ["sub", "exp", "iat", "auth_time"],
-      });
-      exige(
+  let sujeito: string, limiteToken: number;
+  // Nenhum ambiente ou perfil dispensa a assinatura. Somente a suíte local
+  // substitui o provedor de chaves por material efêmero de teste.
+  exige(e.IDENTIDADE, 503, "adaptador-ausente");
+  try {
+    const { payload, protectedHeader } = await jwtVerify(token, chaves, {
+      issuer: emissor,
+      audience: projeto,
+      algorithms: ["RS256"],
+      requiredClaims: ["sub", "exp", "iat", "auth_time"],
+    });
+    exige(
+      protectedHeader.kid &&
         payload.sub &&
-          payload.sub.length <= 128 &&
-          payload.aud === projeto &&
-          typeof payload.auth_time === "number" &&
-          payload.auth_time <= Date.now() / 1000 &&
-          payload.iat! <= Date.now() / 1000,
-        401,
-        "credencial",
-      );
-      sujeito = payload.sub;
-    } catch {
-      throw new Falha(401, "credencial");
-    }
+        payload.sub.length <= 128 &&
+        payload.aud === projeto &&
+        Number.isSafeInteger(payload.exp) &&
+        Number.isSafeInteger(payload.iat) &&
+        typeof payload.auth_time === "number" &&
+        Number.isSafeInteger(payload.auth_time) &&
+        payload.auth_time > 0 &&
+        payload.auth_time <= payload.iat! &&
+        payload.iat! <= Date.now() / 1000,
+      401,
+      "credencial",
+    );
+    sujeito = payload.sub;
+    limiteToken = payload.exp! * 1000;
+  } catch {
+    throw new Falha(401, "credencial");
   }
   const v = await chamar<{
     valido: boolean;
@@ -84,7 +93,8 @@ export async function autenticar(
       v.projeto === projeto &&
       typeof v.sub === "string" &&
       v.sub &&
-      (!sujeito || v.sub === sujeito) &&
+      v.sub === sujeito &&
+      limiteToken > agora &&
       Number.isSafeInteger(v.expira) &&
       v.expira > agora,
     401,
@@ -113,11 +123,13 @@ export async function autenticar(
     403,
     "sem-vinculo",
   );
+  const expira = Math.min(limiteToken, v.expira, v.verificado + 300000);
+  exige(expira > Date.now(), 401, "credencial");
   return {
     ...vinculo,
     emissor,
     perfil,
     forte: v.forte === true,
-    expira: Math.min(v.expira, v.verificado + 300000),
+    expira,
   };
 }
