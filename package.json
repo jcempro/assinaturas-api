@@ -155,7 +155,6 @@
   },
   "agentsGovernance": {
     "schema": 1,
-    "repositoryProfile": "consumer",
     "managedScriptPrefixes": [
       "agent:",
       "agents:",
@@ -178,7 +177,9 @@
       "test"
     ],
     "dependencies": [],
-    "optionalDependencies": []
+    "optionalDependencies": [],
+    "installedScripts": {},
+    "repositoryProfile": "consumer"
   },
   "engines": {
     "node": ">=24"
