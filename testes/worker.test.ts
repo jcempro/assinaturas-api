@@ -1,5 +1,9 @@
 /* assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente */
 import { Miniflare } from "miniflare";
+import { createHmac } from "node:crypto";
+import mp from "../src/worker/pagamentos/mercadopago";
+import { origemMP } from "../src/worker/pagamentos/perfil";
+import { conciliarAvulsos } from "../src/worker/pagamentos/avulsos";
 import { it, expect, beforeAll, afterAll, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { atender } from "../src/worker";
@@ -116,6 +120,8 @@ const retorno = vi.fn(async (req: Request) =>
 let mf: Miniflare, e: Ambiente;
 beforeAll(async () => {
   mf = new Miniflare({
+    // O ensaio não compartilha bindings com Workers de outros projetos da máquina.
+    unsafeDevRegistryPath: process.cwd() + "/.wrangler/registro-" + process.pid,
     workers: [
       {
         config: {
@@ -180,7 +186,7 @@ beforeAll(async () => {
       },
     },
   };
-  const sql = ["0001-gestor", "0002-controle"]
+  const sql = ["0001-gestor", "0002-controle", "0003-avulsos"]
     .map((nome) => readFileSync("migracoes/d1/" + nome + ".sql", "utf8"))
     .join("\n")
     .replace(/^--.*$/gm, "")
@@ -658,6 +664,9 @@ it("reagendamento respeita produto, limite, chave e ambiente sem conceder direit
       .first("n");
   expect(await contagem("delta")).toBe(1);
   expect(await contagem("gama")).toBe(11);
+  // A referência persistida devolve o registro incompleto à revisão sem travar a fila.
+  await processar(e);
+  expect(await contagem("delta")).toBe(11);
   expect(
     await e.DB.prepare(
       "SELECT COUNT(*) AS n FROM direitos WHERE produto='delta'",
@@ -667,3 +676,217 @@ it("reagendamento respeita produto, limite, chave e ambiente sem conceder direit
     (await pedir("admin/painel", undefined, undefined, "delta")).body.auditoria,
   ).toHaveLength(1);
 });
+
+/** MP1–3. Só a borda HTTP do provedor é fictícia. O binding, o verificador e D1 são exercitados. */
+it.each(["pix", "cartao"])(
+  "Checkout Pro %s, vigência manual, deduplicação e estorno",
+  async (meio) => {
+    const produto = "mp-" + meio;
+    const politica = {
+      ...p,
+      provedor: "mercadopago",
+      conta: "123",
+      checkout: origemMP,
+      tarifas: { pix: tarifa, cartao: tarifa },
+    };
+    const cofre = {
+      AMBIENTE: "teste",
+      MP_ACCESS_TOKEN_TESTE: "TEST-ficticio",
+      MP_WEBHOOK_SECRET_TESTE: "somente-ensaio-local",
+      MP_VENDEDOR_TESTE: "123",
+    };
+    await e.DB.prepare("INSERT INTO produtos VALUES(?,1,?,1)")
+      .bind(produto, JSON.stringify(politica))
+      .run();
+    await e.DB.prepare(
+      "INSERT INTO vinculos SELECT ?,emissor,sujeito,titular,papel FROM vinculos WHERE produto='alfa'",
+    )
+      .bind(produto)
+      .run();
+    const periodo = meio === "pix" ? "anual" : "mensal";
+    await e.DB.prepare("INSERT INTO ofertas VALUES(?,'pro',?,1,?,?,NULL)")
+      .bind(
+        produto,
+        periodo,
+        JSON.stringify({ ...oferta, oferta: periodo, periodo, meios: [meio] }),
+        inicio,
+      )
+      .run();
+    const servico = e.PAGAMENTOS;
+    e.PAGAMENTOS = { fetch: (req) => mp.fetch(req, cofre) };
+    const pref = "123-" + crypto.randomUUID();
+    const url = origemMP + "/checkout/v1/redirect?pref_id=" + pref;
+    let chamadas = 0;
+    const pg = {
+      id: 555,
+      collector_id: 123,
+      live_mode: false,
+      external_reference: "",
+      transaction_amount: 50,
+      transaction_amount_refunded: 0,
+      currency_id: "BRL",
+      payment_type_id: meio === "pix" ? "bank_transfer" : "credit_card",
+      payment_method_id: meio === "pix" ? "pix" : "visa",
+      installments: 1,
+      date_approved: "",
+      status: "approved",
+    };
+    if (meio === "cartao") pg.id = 556;
+    const rede = vi.fn(async (u: string, op: RequestInit) => {
+      expect(new URL(u).origin).toBe("https://api.mercadopago.com");
+      expect(op.redirect).toBe("error");
+      if (u.endsWith("/payment_methods"))
+        return Response.json([
+          { id: "pix", payment_type_id: "bank_transfer", status: "active" },
+          { id: "visa", payment_type_id: "credit_card", status: "active" },
+        ]);
+      if (u.endsWith("/checkout/preferences")) {
+        chamadas++;
+        const corpo = JSON.parse(String(op.body));
+        expect(corpo.items[0]).toMatchObject({
+          unit_price: 50,
+          currency_id: "BRL",
+          quantity: 1,
+        });
+        expect(corpo.payment_methods.excluded_payment_types).toEqual([
+          { id: meio === "pix" ? "credit_card" : "bank_transfer" },
+        ]);
+        pg.external_reference = corpo.external_reference;
+        pg.date_approved = new Date().toISOString();
+        return Response.json(
+          {
+            id: pref,
+            collector_id: 123,
+            init_point: url,
+            external_reference: pg.external_reference,
+          },
+          { status: 201 },
+        );
+      }
+      if (u.includes("/payments/search?"))
+        return Response.json({ paging: { total: 1 }, results: [pg] });
+      expect(u.endsWith("/v1/payments/" + pg.id)).toBe(true);
+      return Response.json(pg);
+    });
+    vi.stubGlobal("fetch", rede);
+    try {
+      const chave = crypto.randomUUID(),
+        entrada = { ...compra, oferta: periodo, meio };
+      const criar = () => pedir("contratacoes", entrada, chave, produto);
+      expect(await criar()).toMatchObject({
+        status: 201,
+        body: { checkout: url },
+      });
+      expect((await criar()).body.checkout).toBe(url);
+      expect(chamadas).toBe(1);
+      const reqid = crypto.randomUUID(),
+        ts = Date.now();
+      const assinatura = createHmac("sha256", cofre.MP_WEBHOOK_SECRET_TESTE)
+        .update("id:" + pg.id + ";request-id:" + reqid + ";ts:" + ts + ";")
+        .digest("hex");
+      const avisar = (v = assinatura) =>
+        atender(
+          new Request(
+            "https://gestor.example/v1/produtos/" +
+              produto +
+              "/webhook/mercadopago?type=payment&data.id=" +
+              pg.id,
+            {
+              method: "POST",
+              headers: {
+                "content-type": "application/json",
+                "x-request-id": reqid,
+                "x-signature": "ts=" + ts + ",v1=" + v,
+              },
+              body: JSON.stringify({
+                data: { id: String(pg.id) },
+                live_mode: false,
+                type: "payment",
+              }),
+            },
+          ),
+          e,
+        );
+      const creditos = () =>
+        e.DB.prepare(
+          "SELECT COUNT(*) AS n FROM direitos WHERE produto=? AND revogado IS NULL",
+        )
+          .bind(produto)
+          .first<number>("n");
+      expect((await avisar("0".repeat(64))).status).toBe(403);
+      expect(rede).toHaveBeenCalledTimes(2);
+      pg.live_mode = true;
+      expect((await avisar()).status).toBe(403);
+      pg.live_mode = false;
+      pg.collector_id = 777;
+      expect((await avisar()).status).toBe(403);
+      pg.collector_id = 123;
+      pg.status = "rejected";
+      expect((await avisar()).status).toBe(200);
+      pg.status = "pending";
+      expect((await avisar()).status).toBe(200);
+      expect(
+        await e.DB.prepare(
+          "SELECT COUNT(*) AS n FROM avisos_avulsos WHERE produto=?",
+        )
+          .bind(produto)
+          .first("n"),
+      ).toBe(2);
+      pg.status = "approved";
+      pg.transaction_amount = 49.99;
+      expect((await avisar()).status).toBe(409);
+      pg.transaction_amount = 50;
+      expect(await creditos()).toBe(0);
+      if (meio === "pix") {
+        // Primeira entrega perdida. A consulta por referência recupera a confirmação.
+        await e.DB.prepare("UPDATE avulsos SET proxima=? WHERE produto=?")
+          .bind(inicio, produto)
+          .run();
+        await conciliarAvulsos(e, politica, produto, (v) =>
+          registrar(e, politica, produto, v),
+        );
+        await processar(e);
+        expect(await creditos()).toBe(1);
+      }
+      expect((await avisar()).status).toBe(200);
+      expect((await avisar()).status).toBe(200);
+      await processar(e);
+      expect(await creditos()).toBe(1);
+      expect(
+        await e.DB.prepare("SELECT fim FROM direitos WHERE produto=?")
+          .bind(produto)
+          .first("fim"),
+      ).toBe(
+        aniversario(pg.date_approved, periodo === "mensal" ? 1 : 12, p.fuso),
+      );
+      expect((await criar()).status).toBe(409);
+      pg.transaction_amount_refunded = 1;
+      expect((await avisar()).status).toBe(503);
+      const cancelar = await pedir(
+        "assinaturas/" + pg.external_reference + "/cancelamento",
+        { confirmar: true },
+        undefined,
+        produto,
+      );
+      expect(cancelar.body.situacao).toBe("agendado");
+      expect(await creditos()).toBe(1);
+      expect(
+        (await pedir("contratacoes", entrada, undefined, produto)).status,
+      ).toBe(409);
+      pg.status = "refunded";
+      pg.transaction_amount_refunded = 50;
+      expect((await avisar()).status).toBe(200);
+      await processar(e);
+      expect(await creditos()).toBe(0);
+      pg.status = "approved";
+      pg.transaction_amount_refunded = 0;
+      await avisar();
+      await processar(e);
+      expect(await creditos()).toBe(0);
+    } finally {
+      e.PAGAMENTOS = servico;
+      vi.unstubAllGlobals();
+    }
+  },
+  30000,
+);

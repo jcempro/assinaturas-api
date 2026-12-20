@@ -11,6 +11,7 @@ import {
   politica,
 } from "../ambiente";
 import { validar } from "../../sdk/validacao";
+import { notificar, conciliarAvulsos } from "./avulsos";
 
 /** Somente o adaptador privado autentica e normaliza a mensagem original. */
 export async function receber(
@@ -25,10 +26,15 @@ export async function receber(
   exige(
     !req.headers.has("Authorization") &&
       !req.headers.has("Cookie") &&
-      !new URL(req.url).search,
+      (p.provedor === "mercadopago" || !new URL(req.url).search),
     403,
     "origem",
   );
+  if (p.provedor === "mercadopago") {
+    const evento = await notificar(e, p, produto, req);
+    if (evento) await registrar(e, p, produto, evento);
+    return;
+  }
   const headers = new Headers();
   for (const nome of [
     "Content-Type",
@@ -215,7 +221,10 @@ export async function aplicar(e: Ambiente, v: Evento) {
       );
     }
   }
-  if (v.tipo === "cancelado")
+  if (
+    v.tipo === "cancelado" ||
+    (v.provedor === "mercadopago" && v.tipo === "estornado")
+  )
     lista.push(
       db
         .prepare(
@@ -244,25 +253,44 @@ export async function aplicar(e: Ambiente, v: Evento) {
 export async function processar(e: Ambiente) {
   const agora = Date.now();
   const fila = await e.DB.prepare(
-    "SELECT dados,tentativas FROM eventos WHERE estado='pendente' AND proxima_tentativa<=? ORDER BY proxima_tentativa,evento LIMIT 10",
+    "SELECT ambiente,provedor,conta,evento,dados,tentativas FROM eventos WHERE estado='pendente' AND proxima_tentativa<=? ORDER BY proxima_tentativa,evento LIMIT 10",
   )
     .bind(iso(agora))
-    .all<{ dados: string; tentativas: number }>();
+    .all<
+      Pick<Evento, "ambiente" | "provedor" | "conta" | "evento"> & {
+        dados: string;
+        tentativas: number;
+      }
+    >();
   for (const r of fila.results) {
-    const v: Evento = JSON.parse(r.dados);
+    // Uma entrada incompleta não pode interromper a fila nem alterar outra entrega.
+    let integro = false;
     try {
+      const v: Evento = JSON.parse(r.dados);
+      exige(
+        v.ambiente === e.AMBIENTE &&
+          v.ambiente === r.ambiente &&
+          v.provedor === r.provedor &&
+          v.conta === r.conta &&
+          v.evento === r.evento &&
+          v.contrato &&
+          v.produto &&
+          v.cobranca,
+        409,
+      );
+      integro = true;
       await aplicar(e, v);
     } catch {
       await e.DB.prepare(
         "UPDATE eventos SET estado=?,tentativas=tentativas+1,proxima_tentativa=? WHERE ambiente=? AND provedor=? AND conta=? AND evento=? AND estado='pendente'",
       )
         .bind(
-          r.tentativas >= 5 ? "revisao" : "pendente",
+          !integro || r.tentativas >= 5 ? "revisao" : "pendente",
           iso(agora + 60000 * 2 ** r.tentativas),
-          v.ambiente,
-          v.provedor,
-          v.conta,
-          v.evento,
+          r.ambiente,
+          r.provedor,
+          r.conta,
+          r.evento,
         )
         .run();
     }
@@ -283,6 +311,15 @@ export async function reconciliar(e: Ambiente) {
   for (const l of linhas.results) {
     const p = politica(JSON.parse(l.configuracao), e.AMBIENTE);
     const instante = iso(Date.now());
+    if (p.provedor === "mercadopago") {
+      await conciliarAvulsos(e, p, l.produto, (v) =>
+        registrar(e, p, l.produto, v),
+      );
+      await e.DB.prepare("INSERT OR REPLACE INTO conciliacao VALUES(?,?,?)")
+        .bind(l.produto, null, instante)
+        .run();
+      continue;
+    }
     const pagina = await chamar<{ eventos: Evento[]; proximo: string | null }>(
       e.PAGAMENTOS,
       "conciliar",

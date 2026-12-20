@@ -2,6 +2,7 @@
 import { custo, decidir, type Concessao } from "../../dominio/vigencia";
 import { projetar } from "../../dominio/perfis/livrame";
 import { conversaoValida } from "../ptax";
+import { permiteMP } from "../pagamentos/perfil";
 import { validar } from "../../sdk/validacao";
 import type { Direitos, Oferta } from "../../sdk/tipos";
 import { type Ambiente, type Politica, digest, exige, iso } from "../ambiente";
@@ -26,7 +27,9 @@ export function ofertaAtiva(o: Oferta, p: Politica, t: number) {
   );
   if (!conversaoValida(o, p, t)) return { ...o, meios: [], elegivel: false };
   const meios = o.meios.filter(
-    (m) => custo(o.valorMenor, o.moeda, p.tarifas[m], t)?.permitido,
+    (m) =>
+      (p.provedor !== "mercadopago" || permiteMP(p, o, m)) &&
+      custo(o.valorMenor, o.moeda, p.tarifas[m], t)?.permitido,
   );
   return {
     ...o,

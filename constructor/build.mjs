@@ -4,6 +4,13 @@ import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 const sdk = "dist/sdk";
+// MP2. Serviço sem rota pública, distribuído separadamente do SDK e da amostra.
+await build({
+  entryPoints: ["src/worker/pagamentos/mercadopago.ts"],
+  bundle: true, platform: "browser", format: "esm", minify: true,
+  outfile: "dist/worker/mercadopago.mjs", target: "es2022",
+  banner: { js: "/* assinaturas-api · RCF.md · FT-002 · licença pendente */" }
+});
 await build({entryPoints:['src/worker/teste.ts'],bundle:true,platform:'browser',format:'esm',minify:true,outfile:'dist/worker/teste.mjs',target:'es2022'})
 await build({
   entryPoints: ["src/worker/index.ts"],

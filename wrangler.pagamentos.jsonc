@@ -1,0 +1,10 @@
+/* assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · FT-002 · licença pendente */
+{
+  "name": "assinaturas-pagamentos-teste",
+  "main": "dist/worker/mercadopago.mjs",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "vars": { "AMBIENTE": "teste" }
+}
