@@ -1,0 +1,67 @@
+<!-- jcempro/assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · autoria e licença do produto não declaradas -->
+<!-- Redação assistida por IA · FT-001 · revisão humana pendente -->
+# Integração com um aplicativo
+
+[Guia](../README.md) / Integração / HTTP v1
+
+O aplicativo faz a consulta pelo titular com sessão válida. O servidor decide o produto autorizado. Enviar preço, identificador de outro titular ou um campo local chamado “pago” não substitui essa verificação.
+
+## Primeira consulta
+
+Exemplo de mensagem, sem credencial utilizável. O domínio reservado ilustra a montagem da URL. O serviço ainda não está publicado.
+
+```http
+GET /v1/produtos/livrame/direitos HTTP/1.1
+Host: gestor.example
+Authorization: Bearer <token-de-identidade-da-sessao>
+X-Request-Id: 8b8f2530-14a7-4b86-84cb-743be32370ac
+Accept: application/json
+```
+
+A [resposta completa em L3–L4](../../RCF.md#8-perfil-inicial-do-livrame) ilustra uma assinatura anual e um bônus ausente. A revisão 7 serve para ordenar alterações. A decisão foi verificada às 16h UTC e vale, no máximo, até 16h01. Mesmo com um ano contratado, às 16h01 a prova perdeu a atualidade. Uma nova resolução paga requer nova consulta online.
+
+| Entrada | Origem e valor | Consequência |
+|---|---|---|
+| baseUrl | origem HTTPS aprovada por ambiente, obrigatória | rejeitar outra origem antes de obter o token |
+| produto | ID de catálogo, obrigatório | seleciona o contexto. Conferir coincidência na resposta |
+| obterToken | função assíncrona da sessão corrente | erro de autenticação interrompe operação privada |
+| prazoMs | inteiro de 1 a 10000, padrão 10000 | orçamento total, incluindo eventual repetição |
+| sinal | cancelamento opcional da chamada | ignorar entrega tardia. Encerrar o cliente na troca de conta |
+| Idempotency-Key | UUID novo por intenção de escrita | conservar quando o resultado se perde. Trocar X-Request-Id em cada tentativa |
+| limite e cursor | 20 por padrão, máximo 100, cursor opaco | continuar até faltar proximoCursor. Em conflito de revisão, reiniciar a lista |
+
+## Como ler o resultado
+
+```mermaid
+sequenceDiagram
+  participant A as Aplicativo
+  participant S as SDK
+  participant W as Worker
+  participant D as D1
+  A->>S: Consultar recurso da sessão
+  S->>W: GET direitos com token e correlação
+  W->>W: Conferir identidade, escopo e vínculo
+  W->>D: Ler origens do titular e produto
+  D-->>W: Coberturas e revisão
+  W-->>S: Estado calculado no instante da leitura
+  S->>S: Validar estrutura, contexto e validade
+  S-->>A: Decisão ou motivo de indisponibilidade
+```
+
+A união do SDK proposto separa sucesso, pendência e erro. Um sucesso de transporte não indica que o recurso está ativo. Em estado futuro, aguardar o início e consultar de novo. Em expirado, revogado ou ausente, mostrar as opções elegíveis. Em nao_confirmado, permitir tentar novamente ou escolher o gratuito sem débito silencioso.
+
+## Exemplo de contratação
+
+Para uma oferta fictícia do Caderno, a chamada autenticada ao caminho `/v1/produtos/caderno/contratacoes` usa POST e as duas chaves descritas acima. O servidor resolve o valor a partir da oferta aceita.
+
+```json
+{"plano":"completo","oferta":"anual","versaoOferta":3,"meio":"pix"}
+```
+
+Com 201, conferir a URL e o prazo do checkout. Com 202, conservar a operação e consultar assinaturas. Em 409, comparar oferta e intenção antes de nova ação. Não repetir POST automaticamente. Um GET com 429 ou 503 só admite nova tentativa dentro do prazo e sob HTTP5.
+
+## Migração
+
+O leitor de Livra.me aceita a resposta inicial com assinatura e bônus sem a lista de recursos. A compatibilidade é restrita a esse perfil. Outros produtos exigem a lista. Ao receber valores contraditórios, versão desconhecida ou corpo incompleto, encerrar a decisão sem conceder acesso. Antes de alterar o leitor, testar os dois formatos e o caso de divergência.
+
+[Contrato das sete operações](../../contratos/http/v1/openapi.json) · [Transporte e SDK](../../_RCF/consumo.md) · [Arquivos e leitores](../../_RCF/arquitetura.md)

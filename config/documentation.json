@@ -1,0 +1,8 @@
+{
+  "repositoryUrl": "https://github.com/jcempro/assinaturas-api",
+  "documents": ["README.md", "docs"],
+  "rcf": {
+    "entry": "RCF.md",
+    "directory": "_RCF"
+  }
+}

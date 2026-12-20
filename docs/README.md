@@ -1,0 +1,31 @@
+<!-- jcempro/assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · autoria e licença do produto não declaradas -->
+<!-- Redação assistida por IA · FT-001 · revisão humana pendente -->
+# Guia do gestor
+
+O gestor reúne assinaturas de produtos diferentes. **Pagamento** é o registro de que um valor foi recebido. **Direito** é a permissão de usar um recurso em certo período. Às vezes o direito vem de um bônus e não envolve dinheiro.
+
+Estes guias descrevem o funcionamento previsto para a primeira versão. Os exemplos usam dados inventados e não realizam transações.
+
+| Para entender | Começar por |
+|---|---|
+| O que está ativo e como cancelar | [Planos, recibos e benefícios](titular/assinaturas.md) |
+| Como um aplicativo pede uma decisão | [Integração HTTP e SDK planejado](integracao/consumo.md) |
+| Como evitar crédito duplicado e recuperar pendências | [Operação e conciliação](operacao/conciliacao.md) |
+| Quais campos e respostas cada chamada admite | [OpenAPI v1](../contratos/http/v1/openapi.json) e [regras de leitura](../_RCF/consumo.md) |
+
+## Quem faz o quê
+
+```mermaid
+flowchart LR
+  A[Pessoa escolhe uma oferta] --> B[Provedor recebe o pagamento]
+  B --> C[Gestor confere o evento]
+  C --> D{Confirmação suficiente?}
+  D -->|Sim| E[Registrar o direito uma vez]
+  D -->|Ainda não| F[Reconciliar a pendência]
+  F --> C
+  E --> G[Aplicativo consulta e entrega o recurso]
+```
+
+A tela do provedor indica que o fluxo de pagamento terminou. O gestor ainda precisa confirmar valor, conta e período. Enquanto a confirmação não chega, o aplicativo preserva as opções já disponíveis e informa a pendência.
+
+[Especificação completa](../RCF.md)
