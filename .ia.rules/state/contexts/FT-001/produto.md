@@ -26,6 +26,10 @@ Base aprovada FT-001, estado b961e14. Solicitação do titular no chat em 2026-1
 1/2 FT-003, antes do código. 1/2 fechar seleção em P1, preservar P2.1 e meios futuros. 2/2 concentrar perfil em _RCF para integradores e operação, conferir referências, mapa e estados.
 2/2 FT-002 etapas 2 e 3, após norma. 1/3 adaptador privado PF único, Pix e crédito em BRL, pagamento avulso por período. 2/3 verificar origem, pagamento, efeito único, estorno, reconciliação, vencimento, regressão de outros adaptadores e build. 3/3 homologar só com vendedor fictício e serviços isolados. Registrar impeditivos e evidências. Sem produção, débito automático ou segundo conector.
 
+## FT-002 · credencial de teste e cofre
+
+[Adendo 01 de FT-003](../../requests/FT-003/adendo-01.md), titular via chat em 2026-12-20, SHA-256 0fcb77037d457efd245c78bba342bbc511b8fe9736470029a96b1eb18e579c17. Continuação de MP2 e MP3. A documentação de Checkout Pro confirma prefixo compartilhado com produção. Preservar a exigência de credencial e conta fictícias. 1/3 validar a identidade brasileira de teste antes da operação e ensaiar rejeições. 2/3 conferir conta Cloudflare, isolamento, build e configuração sem segredos. 3/3 orientar o cadastro no painel e conferir apenas presença dos nomes no serviço privado. Sem pagamento real, alteração de amostra, conta pessoal no Git ou acesso ao segredo pelo agente.
+
 ## Próximas unidades
 
 1. Obter alvos efetivos de Firebase para aplicativo, portal e administração. A referência de Livra.me consultada documenta configuração pendente. Integrar servidor de sessão e serviço privado de identidade, testar posse, revogação e acessos indevidos sem reutilizar credenciais. Validar separadamente o provedor financeiro, a conta de teste, tarifas e o calendário autorizado de publicação da PTAX. O BCB fornece cotação, não processa cobranças.
