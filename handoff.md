@@ -3,4 +3,4 @@
 
 Resumo operacional gerado de `.ia.rules/continue.ia`.
 
-- **FT-002** — Construção e integração. Implementar SDK, Worker e portais conforme o RCF aprovado. Em andamento.
+- **FT-002** — Construção e integração. Integrar SDK, Worker e portais. Catálogo fictício em homologação. Identidade, pagamentos, provas e distribuição aguardam validação.
