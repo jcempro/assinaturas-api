@@ -255,6 +255,8 @@ test-results/
 !/.ia.rules/state/requests/
 !/.ia.rules/state/requests/FT-004/
 !/.ia.rules/state/requests/FT-004/request.md
+!/.ia.rules/state/requests/FT-004/adendo-01.md
+!/.ia.rules/state/requests/FT-004/adendo-02.md
 !/.ia.rules/state/contexts/
 !/.ia.rules/state/contexts/FT-004/
 !/.ia.rules/state/contexts/FT-004/mestre.md

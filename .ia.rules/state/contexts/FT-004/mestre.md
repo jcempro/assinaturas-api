@@ -1,5 +1,7 @@
 # Auditoria mensal · FT-004 e FT-005
 
+FT-005 autorizada em 20/12/2026 após 5012ba5 pelo [adendo 1](../../requests/FT-004/adendo-01.md) (SHA-256 6b1716b7667a45b992e93e82d8c060f2d84093e381ece3f5f39f1c9b530225f5). [Adendo 2](../../requests/FT-004/adendo-02.md) (SHA-256 a2d260769d24190ec3744bf98dcb75e9a23e933c0caebae21201826735a9f0ef) confirma Node 24+ de AUD7. Acervo de recusas vazio. Executar conforme etapas 1 e 2 da FT-005 sem promover dev.
+
 Origem em 20/12/2026, usuário do Codex, [solicitação integral](../../requests/FT-004/request.md), SHA-256 d8c3bc7a6bfceed651c4bdda25b4ca86ae6f405268bb47947007829bf78aaf99. Triagem sem acervo de recusas. Escopo técnico, prioridade preventiva. LocalWorker em leitura para inventário de provedores. Preservar FT-002, seus testes, arquivos e publicação.
 
 1. FT-004 nesta fase. Comparar GitHub nativo, custos e fontes. Adicionar ao índice RCF.md um módulo _RCF/auditoria.md para operadores e executores, sem reescrever módulos existentes. Base vigente d131803, última alteração do índice em 4fbfe30. Aceite por cobertura do pedido, referências, marcadores e limites explícitos.

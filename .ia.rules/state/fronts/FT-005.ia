@@ -1,3 +1,3 @@
-FT-005|tipo=implementacao_codigo|criado_em=2026-12-20T19:22:01-03:00|status=pendente|nome=Automação da auditoria mensal|objetivo=Implementar e testar auditoria e publicação de Issues após autorização.|depende=FT-004|detalhe=.ia.rules/state/contexts/FT-004/mestre.md
-1/2 Implementar coleta, análise e agenda | pendente
+FT-005|tipo=implementacao_codigo|criado_em=2026-12-20T19:22:01-03:00|status=em andamento|nome=Automação da auditoria mensal|objetivo=Implementar e testar auditoria e publicação de Issues com Node.js 24+.|depende=FT-004|detalhe=.ia.rules/state/contexts/FT-004/mestre.md
+1/2 Implementar coleta, análise e agenda | em andamento
 2/2 Verificar isolamento, duplicações e falhas | pendente

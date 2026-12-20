@@ -1,0 +1,1 @@
+Sim, implementar e testar a FT-005
