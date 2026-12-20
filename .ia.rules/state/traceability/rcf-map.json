@@ -139,13 +139,13 @@
         "src/worker/pagamentos/eventos.ts",
         "src/worker/pagamentos/mercadopago.ts"
       ],
-      "commit": "",
+      "commit": "e5a4be966e9d604d67a7baba9a50d25f2c6e3cb2",
       "ft": "FT-002",
       "id": "56b9bb23050b711fab94edf3",
       "line": 74,
       "rcf": "_RCF/arquitetura.md",
       "sentenceSha256": "2a789063e1694b27c97a8156a46acd77f011f5533eeb2d8ac1455c93568b50c7",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -153,13 +153,13 @@
         "src/worker/pagamentos/eventos.ts",
         "src/worker/pagamentos/mercadopago.ts"
       ],
-      "commit": "",
+      "commit": "e5a4be966e9d604d67a7baba9a50d25f2c6e3cb2",
       "ft": "FT-002",
       "id": "a168b08029c3cae20bfb29df",
       "line": 76,
       "rcf": "_RCF/arquitetura.md",
       "sentenceSha256": "b3c61aee84bf34f4549e36ae1a8058e2050ac714759a6d1b5bf4e0fcbaa3b745",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
