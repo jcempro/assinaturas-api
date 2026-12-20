@@ -1,0 +1,1142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" viewBox="0 0 390 844">
+<!-- jcempro/assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · autoria e licença do produto não declaradas -->
+<title>Compasso · demonstração navegável</title>
+<style> .view{display:none} .view:target{display:inline} #inicio{display:inline} .view:target ~ #inicio{display:none} a{cursor:pointer} a:hover{opacity:.8} a:focus-visible{outline:3px solid #BB442B} @media(prefers-reduced-motion:no-preference){.view:target{animation:entrar 220ms ease-out} a{transition:opacity 160ms ease}} @keyframes entrar{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}} </style>
+<g class="view" id="acessos">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">MINHA CONTA   /   HELENA</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Meus acessos</text>
+<text x="26" y="257" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Dois produtos vinculados. Cada plano</text>
+<text x="26" y="282" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >tem seu próprio período de acesso.</text>
+<a href="#detalhe" xlink:href="#detalhe"><rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Ateliê  ·  Mensal</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="end" text-decoration="underline">Ativo</text>
+</a><rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Renova em 14 jan</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 24,90</text>
+<a href="#planos" xlink:href="#planos"><rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Caderno  ·  Básico</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="end" text-decoration="underline">Gratuito</text>
+</a><a href="#bonus" xlink:href="#bonus"><rect x="26" y="553" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Bônus disponível</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="end" text-decoration="underline">Ver regras</text>
+</a><rect x="26" y="601" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#detalhe" xlink:href="#detalhe"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Gerenciar Ateliê</text>
+</a><a href="#planos" xlink:href="#planos"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Ver planos do Caderno</text>
+<path d="M119.39999999999999 733h151.20000000000002" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><a href="#conta" xlink:href="#conta"><rect x="26" y="752" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="781" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Conta e privacidade</text>
+<path d="M126.6 786h136.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="detalhe">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   ASSINATURA</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">14 de janeiro</text>
+<text x="26" y="257" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Próxima cobrança de R$ 24,90 no cartão</text>
+<text x="26" y="282" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >cadastrado. Renovação automática.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Plano</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Mensal</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Acesso</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#1A6755" text-anchor="end">Ativo</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Início do ciclo</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">14 dez 2026</text>
+<rect x="26" y="553" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Próxima cobrança</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">14 jan 2027</text>
+<rect x="26" y="601" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#recibo" xlink:href="#recibo"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Ver histórico e recibos</text>
+</a><a href="#cancelar" xlink:href="#cancelar"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Cancelar renovação</text>
+<path d="M130.2 733h129.6" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><a href="#acessos" xlink:href="#acessos"><rect x="26" y="752" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="781" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Todos os acessos</text>
+<path d="M137.4 786h115.2" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="recibo">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   HISTÓRICO</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Recibo do mês</text>
+<text x="26" y="257" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Pagamento confirmado pelo provedor. O</text>
+<text x="26" y="282" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >acesso vale por um ciclo mensal.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Data</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">14 dez 2026</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Valor recebido</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 24,90</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Meio</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Cartão</text>
+<rect x="26" y="553" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Referência</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">AT-1412</text>
+<rect x="26" y="601" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#detalhe" xlink:href="#detalhe"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Voltar à assinatura</text>
+</a><a href="#acessos" xlink:href="#acessos"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Consultar outro acesso</text>
+<path d="M115.8 733h158.4" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="cancelar">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   REVISÃO</text>
+<circle cx="345" cy="186" r="18" fill="#9D3926"/>
+<text x="342" y="194" font-family="Georgia" font-size="23" font-weight="700" fill="#F8F5EE" >!</text>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Parar a</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">renovação?</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Após a confirmação, o acesso permanece</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >até 14 jan 2027 às 09h de Brasília. Não</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >haverá nova cobrança mensal.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Hoje</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 0,00</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Acesso do Caderno</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Sem alteração</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Fim previsto</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">14 jan 2027</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#solicitado" xlink:href="#solicitado"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Confirmar cancelamento</text>
+</a><a href="#detalhe" xlink:href="#detalhe"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Manter renovação</text>
+<path d="M137.4 733h115.2" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><a href="#acessos" xlink:href="#acessos"><rect x="26" y="752" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="781" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar aos acessos</text>
+<path d="M130.2 786h129.6" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="solicitado">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   PEDIDO RECEBIDO</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Aguardando</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">retorno</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >O pedido já foi registrado. A renovação</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >só muda após o retorno do provedor.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Protocolo</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">AT-5038</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Acesso atual</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#1A6755" text-anchor="end">Ativo</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Situação</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Em análise</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#fim" xlink:href="#fim"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Consultar situação</text>
+</a><a href="#falha" xlink:href="#falha"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Simular falha de rede</text>
+<path d="M119.39999999999999 733h151.20000000000002" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><a href="#inicio" xlink:href="#inicio"><rect x="26" y="752" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="781" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Encerrar demonstração</text>
+<path d="M119.39999999999999 786h151.20000000000002" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="fim">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   CONFIRMADO</text>
+<circle cx="345" cy="186" r="18" fill="#1A6755"/>
+<path d="M336 185l6 7 12-13" stroke="#F8F5EE" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Renovação</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">cancelada</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >O período pago continua disponível até</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >14 jan 2027 às 09h de Brasília.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Próxima cobrança</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Nenhuma</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Protocolo</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">AT-5038</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Caderno</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Sem alteração</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#inicio" xlink:href="#inicio"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Concluir demonstração</text>
+</a><a href="#reciboFim" xlink:href="#reciboFim"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Ver comprovante do ciclo</text>
+<path d="M108.6 733h172.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="reciboFim">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   ÚLTIMO CICLO</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Pagamento</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">recebido</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >O pagamento deste ciclo continua válido</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >após o cancelamento da renovação.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Data</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">14 dez 2026</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Valor</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 24,90</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Referência</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">AT-1412</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#fim" xlink:href="#fim"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Voltar à confirmação</text>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="falha">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   SEM CONEXÃO</text>
+<circle cx="345" cy="186" r="18" fill="#9D3926"/>
+<text x="342" y="194" font-family="Georgia" font-size="23" font-weight="700" fill="#F8F5EE" >!</text>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Consulta</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">falhou</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >A consulta falhou. O pedido AT-5038</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >continua registrado. Não é preciso</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >enviar outro.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Última consulta</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">20 dez · 15h</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Renovação</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">A confirmar</text>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#fim" xlink:href="#fim"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Tentar consultar novamente</text>
+</a><a href="#solicitado" xlink:href="#solicitado"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar ao pedido</text>
+<path d="M137.4 733h115.2" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="planos">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">CADERNO   /   COMPARAÇÃO</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Escolher um</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">plano</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >O plano gratuito continua disponível. O</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >plano anual também libera exportações.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Básico  ·  atual</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Gratuito</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Completo  ·  1 ano</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 96,00</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Meio disponível</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Pix</text>
+<rect x="26" y="553" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Renovação</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Manual</text>
+<rect x="26" y="601" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#revisar" xlink:href="#revisar"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Revisar plano anual</text>
+</a><a href="#acessos" xlink:href="#acessos"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Continuar no gratuito</text>
+<path d="M119.39999999999999 733h151.20000000000002" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><a href="#bonus" xlink:href="#bonus"><rect x="26" y="752" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="781" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Conhecer o bônus</text>
+<path d="M137.4 786h115.2" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="revisar">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">CADERNO   /   ANUAL</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">R$ 96,00 por</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">ano</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Pagamento único via Pix. O período</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >começa após a confirmação. Ao fim de um</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >ano, o acesso volta ao básico.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Renovação</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Manual</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Débito automático</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Nenhum</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Total de hoje</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 96,00</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#checkout" xlink:href="#checkout"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Aceitar e simular checkout</text>
+</a><a href="#planos" xlink:href="#planos"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar aos planos</text>
+<path d="M133.8 733h122.4" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><a href="#acessos" xlink:href="#acessos"><rect x="26" y="752" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="781" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Cancelar compra</text>
+<path d="M141 786h108" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="checkout">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">PAGAMENTO   /   SIMULAÇÃO</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Pagamento</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">externo</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >O Pix é feito no ambiente do provedor.</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Esta prévia não recebe dados nem</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >movimenta dinheiro.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Produto</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Caderno</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Total</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 96,00</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Referência</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">CA-2309</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#pago" xlink:href="#pago"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Simular retorno do provedor</text>
+</a><a href="#planos" xlink:href="#planos"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Sair sem pagar</text>
+<path d="M144.6 733h100.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="pago">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">CADERNO   /   EM ANÁLISE</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Verificando o</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Pix</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >A volta do checkout não confirma o</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >pagamento. O plano gratuito continua</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >disponível.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Pedido</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">CA-2309</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Plano anual</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">A confirmar</text>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#ativo" xlink:href="#ativo"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Atualizar situação</text>
+</a><a href="#inicio" xlink:href="#inicio"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar ao início da prévia</text>
+<path d="M101.39999999999999 733h187.20000000000002" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="ativo">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">CADERNO   /   CONFIRMADO</text>
+<circle cx="345" cy="186" r="18" fill="#1A6755"/>
+<path d="M336 185l6 7 12-13" stroke="#F8F5EE" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Acesso</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">liberado</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Exportações disponíveis até 20 dez 2027</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >às 15h de Brasília. A renovação é</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >manual.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Plano</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Completo</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Valor pago</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 96,00</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Pedido</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">CA-2309</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#inicio" xlink:href="#inicio"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Concluir demonstração</text>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="bonus">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">CADERNO   /   BENEFÍCIO</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Um dia de</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">acesso</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Nesta simulação, concluir a oficina</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >libera exportações por 24 horas.</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Participar é opcional.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Custo</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Gratuito</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Limite</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Uma vez</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Evidência</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Conclusão</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#prova" xlink:href="#prova"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Simular conclusão da oficina</text>
+</a><a href="#acessos" xlink:href="#acessos"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar sem participar</text>
+<path d="M119.39999999999999 733h151.20000000000002" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="prova">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">CADERNO   /   OFICINA</text>
+<circle cx="345" cy="186" r="18" fill="#1A6755"/>
+<path d="M336 185l6 7 12-13" stroke="#F8F5EE" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Bônus</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">confirmado</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >A oficina confirmou a conclusão. O</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >acesso às exportações termina em 21 dez</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >às 15h de Brasília.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Recibo</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">OF-2048</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Cobrança</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Nenhuma</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Duração</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">24 horas</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#inicio" xlink:href="#inicio"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Concluir demonstração</text>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="conta">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">MINHA CONTA   /   PRIVACIDADE</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Minha conta</text>
+<text x="26" y="257" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Desvincular um acesso não cancela uma</text>
+<text x="26" y="282" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >assinatura. Alterações exigem nova</text>
+<text x="26" y="307" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >autenticação.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Produtos vinculados</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">2</text>
+<a href="#escuro" xlink:href="#escuro"><rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Preferência</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="end" text-decoration="underline">Tema claro</text>
+</a><a href="#dados" xlink:href="#dados"><rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Solicitações</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="end" text-decoration="underline">Ver opções</text>
+</a><rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#vinculo" xlink:href="#vinculo"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Vincular outro produto</text>
+</a><a href="#dados" xlink:href="#dados"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Consultar meus dados</text>
+<path d="M123 733h144" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><a href="#acessos" xlink:href="#acessos"><rect x="26" y="752" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="781" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar aos acessos</text>
+<path d="M130.2 786h129.6" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="vinculo">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">MINHA CONTA   /   VÍNCULO</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Conectar o</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Arquivo</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Confirmar os dois acessos associa a</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >conta do Arquivo ao portal. Nenhuma</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >senha é compartilhada.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Portal</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Confirmado</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Arquivo</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Pendente</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Validade do pedido</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">5 minutos</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#vinculado" xlink:href="#vinculado"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Simular segunda confirmação</text>
+</a><a href="#conta" xlink:href="#conta"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Cancelar vínculo</text>
+<path d="M137.4 733h115.2" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="vinculado">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">MINHA CONTA   /   VÍNCULO</text>
+<circle cx="345" cy="186" r="18" fill="#1A6755"/>
+<path d="M336 185l6 7 12-13" stroke="#F8F5EE" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Arquivo</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">conectado</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >As duas contas foram confirmadas.</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Nenhuma assinatura foi criada.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Produto</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Arquivo</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Acesso</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Gratuito</text>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#inicio" xlink:href="#inicio"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Concluir demonstração</text>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="dados">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">MINHA CONTA   /   DADOS</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Cópia dos</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">dados</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >O relatório reúne vínculos, vigências e</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >recibos. A entrega exige confirmação da</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >identidade.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Conteúdo</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">2 produtos</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Destino</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Área privada</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Cobranças</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Sem alteração</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#pedidoDados" xlink:href="#pedidoDados"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Simular pedido de cópia</text>
+</a><a href="#conta" xlink:href="#conta"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar sem solicitar</text>
+<path d="M123 733h144" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="pedidoDados">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">MINHA CONTA   /   DADOS</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Pedido</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">registrado</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >O relatório ficará disponível na área</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >privada após verificação de identidade.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Protocolo</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">PD-0204</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Situação</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Em análise</text>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#inicio" xlink:href="#inicio"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Concluir demonstração</text>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="escuro">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#241921"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#FFF2E4" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#FFA78C"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#FFF2E4" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#D5C3BD" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#594650"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#FFA78C" letter-spacing="1.6">MINHA CONTA   /   HELENA</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#FFF2E4" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#FFA78C"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#FFF2E4" letter-spacing="-0.9">Meus acessos</text>
+<text x="26" y="257" font-family="Segoe UI" font-size="17" font-weight="400" fill="#D5C3BD" >Dois produtos vinculados. Cada plano</text>
+<text x="26" y="282" font-family="Segoe UI" font-size="17" font-weight="400" fill="#D5C3BD" >tem seu próprio período de acesso.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#241921"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#594650"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#FFF2E4" >Ateliê  ·  Mensal</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#A8E8CE" text-anchor="end">Ativo</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#241921"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#594650"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#FFF2E4" >Renova em 14 jan</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#FFF2E4" text-anchor="end">R$ 24,90</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#241921"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#594650"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#FFF2E4" >Caderno  ·  Básico</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#FFF2E4" text-anchor="end">Gratuito</text>
+<rect x="26" y="553" width="338" height="48" rx="0" fill="#241921"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#594650"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#FFF2E4" >Bônus de oficina</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#FFF2E4" text-anchor="end">Disponível</text>
+<rect x="26" y="601" width="338" height="1" rx="0" fill="#594650"/>
+<a href="#acessos" xlink:href="#acessos"><rect x="26" y="632" width="338" height="52" rx="9" fill="#FFF2E4"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#241921" text-anchor="middle">Voltar ao tema claro</text>
+</a><a href="#conta" xlink:href="#conta"><rect x="26" y="699" width="338" height="46" rx="8" fill="#241921"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#FFF2E4" text-anchor="middle">Voltar à conta</text>
+<path d="M144.6 733h100.8" stroke="#FFA78C" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#594650"/>
+</g>
+<g class="view" id="guia">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">DOCUMENTAÇÃO   /   HTTP V1</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Consultar</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">acesso</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >O aplicativo envia o token da sessão. A</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >resposta informa a origem e a duração</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >de cada direito.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Método</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">GET</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Rota</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">/direitos</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >200</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Validar vigência</text>
+<rect x="26" y="553" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >503</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Não confirmado</text>
+<rect x="26" y="601" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#exemplo" xlink:href="#exemplo"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Ver exemplo de resposta</text>
+</a><a href="#inicio" xlink:href="#inicio"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar ao site</text>
+<path d="M144.6 733h100.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="exemplo">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">DOCUMENTAÇÃO   /   EXEMPLO</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Ler a resposta</text>
+<text x="26" y="257" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Trecho ilustrativo. Conferir produto,</text>
+<text x="26" y="282" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >correlação, revisão e validade antes de</text>
+<text x="26" y="307" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >usar o recurso.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >produto</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">atelie</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >revisao</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">7</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >recurso</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">exportacao</text>
+<rect x="26" y="553" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >estado</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">ativo</text>
+<rect x="26" y="601" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#guia" xlink:href="#guia"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Voltar à referência</text>
+</a><a href="#inicio" xlink:href="#inicio"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar ao site</text>
+<path d="M144.6 733h100.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="admin">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">OPERAÇÃO   /   TESTE</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Ateliê</text>
+<text x="26" y="257" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Uma cobrança aguarda conciliação. As</text>
+<text x="26" y="282" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >ações neste ambiente não afetam</text>
+<text x="26" y="307" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >clientes reais.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Ambiente</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Teste</text>
+<a href="#evento" xlink:href="#evento"><rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Pendências</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="end" text-decoration="underline">1 evento</text>
+</a><a href="#catalogo" xlink:href="#catalogo"><rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Catálogo</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="end" text-decoration="underline">Versão 3</text>
+</a><rect x="26" y="553" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Cota de leituras</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">18% usada</text>
+<rect x="26" y="601" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#evento" xlink:href="#evento"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Revisar divergência</text>
+</a><a href="#catalogo" xlink:href="#catalogo"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Simular oferta</text>
+<path d="M144.6 733h100.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><a href="#inicio" xlink:href="#inicio"><rect x="26" y="752" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="781" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar ao site</text>
+<path d="M144.6 786h100.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="evento">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   TESTE</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Revisar</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">cobrança</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >A confirmação e a liquidação têm a</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >mesma origem. Conferir o registro antes</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >de concluir.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Cobrança</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">AT-1412</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Notificações</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">2</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Créditos aplicados</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">1</text>
+<rect x="26" y="553" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Valor</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 24,90</text>
+<rect x="26" y="601" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#trilha" xlink:href="#trilha"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Ver trilha de auditoria</text>
+</a><a href="#admin" xlink:href="#admin"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar à operação</text>
+<path d="M133.8 733h122.4" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="trilha">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   TESTE</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Trilha do</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">evento</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >A segunda notificação não prorrogou o</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >acesso. O histórico preserva as duas</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >entregas.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >15h02</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Confirmado</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >15h05</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Liquidado</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Resultado</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Um crédito</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#admin" xlink:href="#admin"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Voltar à operação</text>
+</a><a href="#evento" xlink:href="#evento"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Rever cobrança</text>
+<path d="M144.6 733h100.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="catalogo">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   TESTE</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Simular oferta</text>
+<text x="26" y="257" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Comparação do plano mensal. A nova</text>
+<text x="26" y="282" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >versão afeta apenas contratações</text>
+<text x="26" y="307" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >futuras.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Versão 3</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 24,90</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Versão 4</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 26,90</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Vigência proposta</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">1 fev 2027</text>
+<rect x="26" y="553" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="584" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Contratos atuais</text>
+<text x="364" y="584" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Preservados</text>
+<rect x="26" y="601" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#publicar" xlink:href="#publicar"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Revisar publicação de teste</text>
+</a><a href="#admin" xlink:href="#admin"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Descartar simulação</text>
+<path d="M126.6 733h136.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="publicar">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   TESTE</text>
+<g transform="translate(338 186) scale(0.24782608695652175)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Publicar a</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">versão 4?</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Após a confirmação, a oferta ficará</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >agendada apenas no ambiente de teste.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Preço mensal</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 26,90</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Início</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">1 fev 2027</text>
+<rect x="26" y="505" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="536" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Responsável</text>
+<text x="364" y="536" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Operação</text>
+<rect x="26" y="553" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#agendado" xlink:href="#agendado"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Confirmar em teste</text>
+</a><a href="#catalogo" xlink:href="#catalogo"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Voltar ao rascunho</text>
+<path d="M130.2 733h129.6" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="agendado">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="132" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ATELIÊ   /   TESTE</text>
+<circle cx="345" cy="186" r="18" fill="#1A6755"/>
+<path d="M336 185l6 7 12-13" stroke="#F8F5EE" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="26" y="200" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">Oferta</text>
+<text x="26" y="243" font-family="Georgia" font-size="34" font-weight="400" fill="#501E34" letter-spacing="-0.9">agendada</text>
+<text x="26" y="290" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >A versão 4 entra em vigor em 1 fev</text>
+<text x="26" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >2027. A operação foi registrada na</text>
+<text x="26" y="340" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >auditoria de teste.</text>
+<rect x="26" y="409" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="409" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="440" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Referência</text>
+<text x="364" y="440" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">OP-7741</text>
+<rect x="26" y="457" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="457" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="488" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Efeito em produção</text>
+<text x="364" y="488" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">Nenhum</text>
+<rect x="26" y="505" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#inicio" xlink:href="#inicio"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Encerrar demonstração</text>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+<g class="view" id="inicio">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F8F5EE"/>
+<a href="#inicio" xlink:href="#inicio"><g transform="translate(26 28) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#9D3926"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+</a><text x="297" y="51" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">PRÉVIA</text>
+<rect x="26" y="85" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<g transform="translate(193 217) scale(0.9565217391304348)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#9D3926"/>
+</g>
+<text x="26" y="362" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ASSINATURAS E BENEFÍCIOS</text>
+<text x="26" y="422" font-family="Georgia" font-size="40" font-weight="400" fill="#501E34" >O que está ativo?</text>
+<text x="26" y="462" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Confira os acessos, as datas de</text>
+<text x="26" y="487" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >renovação e o valor de cada plano.</text>
+<rect x="26" y="527" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="527" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="558" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Ateliê</text>
+<text x="364" y="558" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">14 jan</text>
+<rect x="26" y="575" width="338" height="48" rx="0" fill="#F8F5EE"/>
+<rect x="26" y="575" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<text x="26" y="606" font-family="Segoe UI" font-size="16" font-weight="400" fill="#281F24" >Renovação mensal</text>
+<text x="364" y="606" font-family="Segoe UI" font-size="16" font-weight="600" fill="#281F24" text-anchor="end">R$ 24,90</text>
+<rect x="26" y="623" width="338" height="1" rx="0" fill="#D9CEC5"/>
+<a href="#acessos" xlink:href="#acessos"><rect x="26" y="632" width="338" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="664" font-family="Segoe UI" font-size="16" font-weight="600" fill="#F8F5EE" text-anchor="middle">Ver meus acessos</text>
+</a><a href="#guia" xlink:href="#guia"><rect x="26" y="699" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="728" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Como integrar um produto</text>
+<path d="M108.6 733h172.8" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><a href="#admin" xlink:href="#admin"><rect x="26" y="752" width="338" height="46" rx="8" fill="#F8F5EE"/>
+<text x="195" y="781" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Área de operação</text>
+<path d="M137.4 786h115.2" stroke="#9D3926" stroke-width="1" stroke-linecap="round" fill="none"/>
+</a><rect x="164" y="819" width="62" height="3" rx="1" fill="#D9CEC5"/>
+</g>
+</svg>

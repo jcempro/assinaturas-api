@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1430" height="2836" viewBox="0 0 1430 2836">
+<!-- jcempro/assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · autoria e licença do produto não declaradas -->
+<title>Compasso · da apresentação à integração</title>
+<rect x="0" y="0" width="1430" height="2836" rx="0" fill="#E5DED6"/>
+<g transform="translate(50 68) scale(1)">
+<text x="0" y="-20" font-family="Segoe UI" font-size="12" font-weight="700" fill="#501E34" letter-spacing="1.6">01    /    SITE</text>
+<rect x="0" y="0" width="1330" height="842" rx="0" fill="#F8F5EE"/>
+<g transform="translate(70 39) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#BB442B"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+<text x="680" y="63" font-family="Segoe UI" font-size="17" font-weight="400" fill="#281F24" >Como funciona</text>
+<text x="862" y="63" font-family="Segoe UI" font-size="17" font-weight="400" fill="#281F24" >Documentação</text>
+<rect x="1070" y="28" width="190" height="52" rx="9" fill="#501E34"/>
+<text x="1165" y="60" font-family="Segoe UI" font-size="16" font-weight="600" fill="white" text-anchor="middle">Acessar portal</text>
+<rect x="70" y="108" width="1190" height="1" rx="0" fill="#D9CEC5"/>
+<text x="70" y="231" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">ASSINATURAS E BENEFÍCIOS</text>
+<text x="66" y="337" font-family="Georgia" font-size="77" font-weight="400" fill="#501E34" letter-spacing="-3">O que está ativo</text>
+<text x="66" y="424" font-family="Georgia" font-size="77" font-weight="400" fill="#501E34" letter-spacing="-3" font-style="italic">e até quando?</text>
+<text x="72" y="495" font-family="Segoe UI" font-size="22" font-weight="400" fill="#6E6163" >Consulte cada plano, confira a próxima cobrança</text>
+<text x="72" y="529" font-family="Segoe UI" font-size="22" font-weight="400" fill="#6E6163" >e escolha o que continua no próximo ciclo.</text>
+<rect x="72" y="594" width="221" height="52" rx="9" fill="#501E34"/>
+<text x="182.5" y="626" font-family="Segoe UI" font-size="16" font-weight="600" fill="white" text-anchor="middle">Ver meus acessos</text>
+<text x="332" y="627" font-family="Segoe UI" font-size="18" font-weight="600" fill="#501E34" >Guia de integração</text>
+<path d="M333 635h152" stroke="#BB442B" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<g transform="translate(981 398) scale(2.360869565217391)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#BB442B"/>
+</g>
+<rect x="70" y="735" width="1190" height="1" rx="0" fill="#D9CEC5"/>
+<text x="70" y="789" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">EXEMPLO DE RENOVAÇÃO</text>
+<text x="474" y="790" font-family="Segoe UI" font-size="20" font-weight="400" fill="#501E34" >Ateliê   /   Mensal</text>
+<text x="843" y="790" font-family="Segoe UI" font-size="20" font-weight="400" fill="#501E34" >14 jan 2027</text>
+<text x="1148" y="790" font-family="Segoe UI" font-size="20" font-weight="600" fill="#501E34" >R$ 24,90</text>
+</g>
+<g transform="translate(50 998) scale(1)">
+<text x="0" y="-20" font-family="Segoe UI" font-size="12" font-weight="700" fill="#501E34" letter-spacing="1.6">02    /    PORTAL</text>
+<rect x="0" y="0" width="1330" height="842" rx="0" fill="#F8F5EE"/>
+<g transform="translate(70 39) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#BB442B"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+<text x="489" y="64" font-family="Segoe UI" font-size="17" font-weight="600" fill="#501E34" >Meus acessos</text>
+<rect x="489" y="104" width="108" height="4" rx="0" fill="#BB442B"/>
+<text x="670" y="64" font-family="Segoe UI" font-size="17" font-weight="400" fill="#281F24" >Recibos</text>
+<text x="814" y="64" font-family="Segoe UI" font-size="17" font-weight="400" fill="#281F24" >Privacidade</text>
+<circle cx="1164" cy="57" r="21" fill="#501E34"/>
+<text x="1152" y="63" font-family="Segoe UI" font-size="16" font-weight="400" fill="white" >HS</text>
+<text x="1198" y="63" font-family="Segoe UI" font-size="17" font-weight="400" fill="#281F24" >Helena</text>
+<rect x="70" y="108" width="1190" height="1" rx="0" fill="#D9CEC5"/>
+<text x="70" y="193" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">PORTAL DO TITULAR</text>
+<text x="68" y="265" font-family="Georgia" font-size="58" font-weight="400" fill="#501E34" >Meus acessos</text>
+<text x="72" y="312" font-family="Segoe UI" font-size="19" font-weight="400" fill="#6E6163" >Dois produtos vinculados à conta.</text>
+<rect x="70" y="376" width="735" height="1" rx="0" fill="#D9CEC5"/>
+<rect x="70" y="533" width="735" height="1" rx="0" fill="#D9CEC5"/>
+<rect x="70" y="690" width="735" height="1" rx="0" fill="#D9CEC5"/>
+<rect x="865" y="178" width="395" height="548" rx="15" fill="#501E34"/>
+<g transform="translate(1064 314) scale(1.008695652173913)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#F5DAD0" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#FF926E"/>
+</g>
+<text x="904" y="475" font-family="Segoe UI" font-size="12" font-weight="700" fill="#FFB093" letter-spacing="1.6">PRÓXIMA RENOVAÇÃO</text>
+<text x="904" y="537" font-family="Georgia" font-size="43" font-weight="400" fill="#F8F5EE" >14 de janeiro</text>
+<text x="904" y="581" font-family="Segoe UI" font-size="18" font-weight="400" fill="#F8F5EE" >Ateliê   ·   R$ 24,90 no cartão</text>
+<rect x="904" y="626" width="314" height="52" rx="9" fill="#F8F5EE"/>
+<text x="1061" y="658" font-family="Segoe UI" font-size="16" font-weight="600" fill="#501E34" text-anchor="middle">Revisar renovação</text>
+<g transform="translate(70 376) scale(1)">
+<text x="0" y="79" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">01</text>
+<text x="62" y="69" font-family="Georgia" font-size="32" font-weight="400" fill="#501E34" >Ateliê</text>
+<text x="62" y="103" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Mensal    /    R$ 24,90</text>
+<circle cx="407" cy="79" r="5" fill="#1A6755"/>
+<text x="424" y="85" font-family="Segoe UI" font-size="17" font-weight="600" fill="#1A6755" >Ativo</text>
+<text x="624" y="85" font-family="Segoe UI" font-size="17" font-weight="600" fill="#501E34" >Gerenciar</text>
+<rect x="624" y="93" width="80" height="1" rx="0" fill="#BB442B"/>
+</g>
+<g transform="translate(70 533) scale(1)">
+<text x="0" y="79" font-family="Segoe UI" font-size="12" font-weight="700" fill="#6E6163" letter-spacing="1.6">02</text>
+<text x="62" y="69" font-family="Georgia" font-size="32" font-weight="400" fill="#501E34" >Caderno</text>
+<text x="62" y="103" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Básico    /    Sem cobrança</text>
+<circle cx="407" cy="79" r="5" fill="#1A6755"/>
+<text x="424" y="85" font-family="Segoe UI" font-size="17" font-weight="600" fill="#1A6755" >Gratuito</text>
+<text x="624" y="85" font-family="Segoe UI" font-size="17" font-weight="600" fill="#501E34" >Ver planos</text>
+<rect x="624" y="93" width="80" height="1" rx="0" fill="#BB442B"/>
+</g>
+</g>
+<g transform="translate(50 1928) scale(1)">
+<text x="0" y="-20" font-family="Segoe UI" font-size="12" font-weight="700" fill="#501E34" letter-spacing="1.6">03    /    DOCUMENTAÇÃO</text>
+<rect x="0" y="0" width="1330" height="842" rx="0" fill="#F8F5EE"/>
+<g transform="translate(70 39) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#BB442B"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+<text x="680" y="63" font-family="Segoe UI" font-size="17" font-weight="400" fill="#281F24" >Como funciona</text>
+<text x="862" y="63" font-family="Segoe UI" font-size="17" font-weight="400" fill="#281F24" >Documentação</text>
+<rect x="1070" y="28" width="190" height="52" rx="9" fill="#501E34"/>
+<text x="1165" y="60" font-family="Segoe UI" font-size="16" font-weight="600" fill="white" text-anchor="middle">Acessar portal</text>
+<rect x="70" y="108" width="1190" height="1" rx="0" fill="#D9CEC5"/>
+<text x="70" y="196" font-family="Segoe UI" font-size="12" font-weight="700" fill="#501E34" letter-spacing="1.6">GUIA   /   HTTP V1</text>
+<text x="82" y="263" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Primeiros passos</text>
+<text x="82" y="315" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Autenticação</text>
+<text x="82" y="367" font-family="Segoe UI" font-size="17" font-weight="700" fill="#501E34" >Consultar direitos</text>
+<text x="82" y="419" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Planos e ofertas</text>
+<text x="82" y="471" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Erros e repetição</text>
+<text x="82" y="523" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >Migração</text>
+<rect x="69" y="348" width="3" height="26" rx="0" fill="#BB442B"/>
+<rect x="320" y="180" width="1" height="580" rx="0" fill="#D9CEC5"/>
+<text x="382" y="225" font-family="Georgia" font-size="52" font-weight="400" fill="#501E34" >Consultar direitos</text>
+<text x="384" y="282" font-family="Segoe UI" font-size="20" font-weight="400" fill="#6E6163" >A consulta mostra quais recursos estão disponíveis para a conta autenticada.</text>
+<rect x="384" y="326" width="860" height="94" rx="8" fill="#501E34"/>
+<text x="414" y="382" font-family="Consolas" font-size="21" font-weight="700" fill="#FFB093" >GET</text>
+<text x="485" y="382" font-family="Consolas" font-size="21" font-weight="400" fill="#F8F5EE" >/v1/produtos/{produto}/direitos</text>
+<text x="386" y="490" font-family="Segoe UI" font-size="12" font-weight="700" fill="#9D3926" letter-spacing="1.6">O QUE FAZER COM A RESPOSTA</text>
+<g transform="translate(384 529) scale(1)">
+<rect x="0" y="0" width="860" height="1" rx="0" fill="#D9CEC5"/>
+<text x="2" y="44" font-family="Consolas" font-size="20" font-weight="700" fill="#501E34" >200</text>
+<text x="121" y="44" font-family="Segoe UI" font-size="18" font-weight="400" fill="#281F24" >Conferir revisão e vigência antes de liberar o recurso.</text>
+</g>
+<g transform="translate(384 603) scale(1)">
+<rect x="0" y="0" width="860" height="1" rx="0" fill="#D9CEC5"/>
+<text x="2" y="44" font-family="Consolas" font-size="20" font-weight="700" fill="#501E34" >401</text>
+<text x="121" y="44" font-family="Segoe UI" font-size="18" font-weight="400" fill="#281F24" >Restaurar a sessão e iniciar outra consulta.</text>
+</g>
+<g transform="translate(384 677) scale(1)">
+<rect x="0" y="0" width="860" height="1" rx="0" fill="#D9CEC5"/>
+<text x="2" y="44" font-family="Consolas" font-size="20" font-weight="700" fill="#501E34" >503</text>
+<text x="121" y="44" font-family="Segoe UI" font-size="18" font-weight="400" fill="#281F24" >Mostrar “Direito não confirmado” e oferecer nova tentativa.</text>
+</g>
+</g>
+</svg>

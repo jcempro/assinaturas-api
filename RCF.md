@@ -11,6 +11,7 @@ Este repositório contém a especificação do gestor. O marcador `[PENDENTE-COD
 
 - Para desenho técnico, persistência, arquivos e leitores, aplicar [Arquitetura](_RCF/arquitetura.md) com §§1–7 e 10.
 - Para integrar um aplicativo, aplicar [Consumo](_RCF/consumo.md) e [OpenAPI v1](contratos/http/v1/openapi.json) com §§3, 7 e o perfil selecionado.
+- Para projetar interfaces, aplicar [Experiência](_RCF/experiencia.md) com §9 e as restrições do perfil.
 - Para lançamentos e conteúdo, aplicar [Distribuição](_RCF/distribuicao.md) com §§9–11.
 
 Regras de negócio residem nesta raiz. Módulos especializam por cenário. Contratos de máquina fixam estrutura e tipos. Divergência bloqueia a operação afetada até conciliação. Exemplos não criam políticas.

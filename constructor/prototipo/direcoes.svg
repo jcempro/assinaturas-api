@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1380" height="852" viewBox="0 0 1380 852">
+<!-- jcempro/assinaturas-api · https://github.com/jcempro/assinaturas-api · RCF.md · autoria e licença do produto não declaradas -->
+<title>Direções de arte para gestão de assinaturas</title>
+<rect x="0" y="0" width="1380" height="852" rx="0" fill="#E8E3DB"/>
+<text x="52" y="65" font-family="Georgia" font-size="35" font-weight="400" fill="#281F24" >Três leituras de um mesmo ciclo</text>
+<g transform="translate(52 116) scale(1)">
+<rect x="0" y="0" width="390" height="650" rx="0" fill="#F8F5EE"/>
+<g transform="translate(28 26) scale(1)">
+<path d="M29 10 A14 14 0 1 0 29 24 M22 13 A7.5 7.5 0 1 0 22 21" stroke="#501E34" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<circle cx="29" cy="10" r="4" fill="#BB442B"/>
+<text x="42" y="25" font-family="Georgia" font-size="26" font-weight="600" fill="#501E34" letter-spacing="-1">Compasso</text>
+</g>
+<g transform="translate(196 189) scale(0.908695652173913)">
+<ellipse cx="0" cy="0" rx="100" ry="42" transform="rotate(-32)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-1.65" rx="98.35" ry="43.3" transform="rotate(-26.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-3.3" rx="96.7" ry="44.6" transform="rotate(-20.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-4.949999999999999" rx="95.05" ry="45.9" transform="rotate(-14.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-6.6" rx="93.4" ry="47.2" transform="rotate(-8.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-8.25" rx="91.75" ry="48.5" transform="rotate(-3)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-9.899999999999999" rx="90.1" ry="49.8" transform="rotate(2.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-11.549999999999999" rx="88.45" ry="51.1" transform="rotate(8.600000000000001)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-13.2" rx="86.8" ry="52.4" transform="rotate(14.399999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-14.85" rx="85.15" ry="53.7" transform="rotate(20.199999999999996)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-16.5" rx="83.5" ry="55" transform="rotate(26)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-18.15" rx="81.85" ry="56.3" transform="rotate(31.799999999999997)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-19.799999999999997" rx="80.2" ry="57.6" transform="rotate(37.599999999999994)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-21.45" rx="78.55" ry="58.900000000000006" transform="rotate(43.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-23.099999999999998" rx="76.9" ry="60.2" transform="rotate(49.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-24.75" rx="75.25" ry="61.5" transform="rotate(55)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-26.4" rx="73.6" ry="62.8" transform="rotate(60.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-28.049999999999997" rx="71.95" ry="64.1" transform="rotate(66.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-29.7" rx="70.3" ry="65.4" transform="rotate(72.39999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-31.349999999999998" rx="68.65" ry="66.7" transform="rotate(78.2)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-33" rx="67" ry="68" transform="rotate(84)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-34.65" rx="65.35" ry="69.3" transform="rotate(89.8)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-36.3" rx="63.7" ry="70.6" transform="rotate(95.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-37.949999999999996" rx="62.050000000000004" ry="71.9" transform="rotate(101.4)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-39.599999999999994" rx="60.400000000000006" ry="73.2" transform="rotate(107.19999999999999)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-41.25" rx="58.75" ry="74.5" transform="rotate(113)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-42.9" rx="57.1" ry="75.80000000000001" transform="rotate(118.79999999999998)" fill="none" stroke="#501E34" stroke-width="1.15"/><ellipse cx="0" cy="-44.55" rx="55.45" ry="77.1" transform="rotate(124.6)" fill="none" stroke="#501E34" stroke-width="1.15"/><circle cx="78" cy="-67" r="11" fill="#BB442B"/>
+</g>
+<text x="28" y="330" font-family="Segoe UI" font-size="12" font-weight="700" fill="#BB442B" letter-spacing="1.6">01   /   PRÓXIMA RENOVAÇÃO</text>
+<text x="28" y="394" font-family="Georgia" font-size="47" font-weight="400" fill="#501E34" >14 de janeiro</text>
+<text x="28" y="443" font-family="Segoe UI" font-size="20" font-weight="600" fill="#281F24" >Ateliê  ·  Plano mensal</text>
+<text x="28" y="479" font-family="Segoe UI" font-size="17" font-weight="400" fill="#6E6163" >R$ 24,90 no cartão cadastrado.</text>
+<rect x="28" y="550" width="334" height="52" rx="9" fill="#501E34"/>
+<text x="195" y="582" font-family="Segoe UI" font-size="16" font-weight="600" fill="white" text-anchor="middle">Gerenciar assinatura</text>
+<text x="0" y="694" font-family="Segoe UI" font-size="12" font-weight="700" fill="#281F24" letter-spacing="1.6">A    COMPASSO   /   EDITORIAL</text>
+</g>
+<g transform="translate(496 116) scale(1)">
+<rect x="0" y="0" width="390" height="650" rx="0" fill="#112F30"/>
+<text x="28" y="54" font-family="Consolas" font-size="21" font-weight="700" fill="#D1F58C" letter-spacing="4">VÉRTICE</text>
+<text x="28" y="136" font-family="Segoe UI" font-size="12" font-weight="700" fill="#AED5CF" letter-spacing="1.6">JANEIRO    /    2027</text>
+<text x="21" y="276" font-family="Segoe UI" font-size="173" font-weight="700" fill="#D1F58C" letter-spacing="-10">14</text>
+<text x="220" y="268" font-family="Consolas" font-size="22" font-weight="400" fill="#D1F58C" >QUI</text>
+<rect x="28" y="309" width="3" height="28" rx="0" fill="#739A92"/>
+<rect x="39" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="50" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="61" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="72" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="83" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="94" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="105" y="309" width="3" height="28" rx="0" fill="#739A92"/>
+<rect x="116" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="127" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="138" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="149" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="160" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="171" y="309" width="3" height="47" rx="0" fill="#D1F58C"/>
+<rect x="182" y="309" width="3" height="28" rx="0" fill="#739A92"/>
+<rect x="193" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="204" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="215" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="226" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="237" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="248" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="259" y="309" width="3" height="28" rx="0" fill="#739A92"/>
+<rect x="270" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="281" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="292" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="303" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="314" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="325" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="336" y="309" width="3" height="28" rx="0" fill="#739A92"/>
+<rect x="347" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<rect x="358" y="309" width="3" height="14" rx="0" fill="#739A92"/>
+<text x="28" y="416" font-family="Segoe UI" font-size="24" font-weight="600" fill="white" >Renovação automática</text>
+<text x="28" y="457" font-family="Segoe UI" font-size="18" font-weight="400" fill="#B9D3CF" >Ateliê  /  Mensal</text>
+<text x="28" y="495" font-family="Consolas" font-size="22" font-weight="400" fill="white" >R$ 24,90</text>
+<rect x="28" y="550" width="334" height="52" rx="9" fill="#D1F58C"/>
+<text x="195" y="582" font-family="Segoe UI" font-size="16" font-weight="600" fill="#112F30" text-anchor="middle">Ver cobrança</text>
+<text x="0" y="694" font-family="Segoe UI" font-size="12" font-weight="700" fill="#281F24" letter-spacing="1.6">B    VÉRTICE   /   CALENDÁRIO</text>
+</g>
+<g transform="translate(940 116) scale(1)">
+<rect x="0" y="0" width="390" height="650" rx="0" fill="#FFEAD7"/>
+<text x="28" y="57" font-family="Segoe UI" font-size="34" font-weight="700" fill="#3A2727" >orla.</text>
+<path d="M30 175 C114 20 226 307 357 130" stroke="#E06A43" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path d="M30 193 C114 38 226 325 357 148" stroke="#E9955D" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path d="M30 211 C114 56 226 343 357 166" stroke="#F4B562" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path d="M30 229 C114 74 226 361 357 184" stroke="#A44935" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path d="M30 247 C114 92 226 379 357 202" stroke="#653A33" stroke-width="16" stroke-linecap="round" fill="none"/>
+<text x="28" y="347" font-family="Segoe UI" font-size="39" font-weight="700" fill="#3A2727" >O mês segue</text>
+<text x="28" y="393" font-family="Segoe UI" font-size="39" font-weight="700" fill="#3A2727" >com Ateliê.</text>
+<text x="28" y="454" font-family="Segoe UI" font-size="17" font-weight="400" fill="#59382F" >O plano mensal renova em 14 jan.</text>
+<text x="28" y="484" font-family="Segoe UI" font-size="17" font-weight="400" fill="#59382F" >Próximo valor de R$ 24,90.</text>
+<rect x="28" y="550" width="334" height="52" rx="9" fill="#67332B"/>
+<text x="195" y="582" font-family="Segoe UI" font-size="16" font-weight="600" fill="white" text-anchor="middle">Revisar plano</text>
+<text x="0" y="694" font-family="Segoe UI" font-size="12" font-weight="700" fill="#281F24" letter-spacing="1.6">C    ORLA   /   ORGÂNICA</text>
+</g>
+</svg>
