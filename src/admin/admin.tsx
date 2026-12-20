@@ -3,6 +3,7 @@ import { useEffect, useState } from "preact/hooks";
 import { css, dinheiro, Mensagem } from "../ui/componentes";
 import type { Oferta } from "../sdk/tipos";
 import { privado, type SessaoWeb } from "../ui/sessao";
+/** Dados restritos ao produto, ambiente e papel devolvidos pela consulta administrativa. */
 interface Painel {
   produto: string;
   ambiente: string;
@@ -46,6 +47,7 @@ const demo: Painel = {
   antes: null,
   leituras: 12,
 };
+/** Separa a demonstração do painel autenticado. Mudanças exigem confirmação e motivo. */
 export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
   const [produto, escolher] = useState(s?.produtos[0].id ?? demo.produto);
   const [painel, atualizar] = useState<Painel | undefined>(
@@ -59,6 +61,7 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
     [ocupado, aguardar] = useState(false),
     [busca, filtrar] = useState("");
   const ambiente = s?.ambiente ?? "teste";
+  /** Lê o painel e recusa a troca de produto ou ambiente na resposta. */
   const pagina = async (antes?: number) => {
     if (!s) return;
     const r = await privado<Painel>(
@@ -71,7 +74,9 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
       throw Error("Ambiente divergente.");
     atualizar(r);
   };
+  /** Sinaliza trabalho e descarta mensagens da operação anterior. */
   async function executar(fn: () => Promise<void>) {
+    if (ocupado) return;
     aguardar(true);
     falha("");
     informar("");
@@ -88,9 +93,12 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
       atualizar(undefined);
       editar(undefined);
       mostrar(undefined);
+      explicar("");
+      filtrar("");
       void executar(pagina);
     }
   }, [produto]);
+  /** Submete a oferta sem persistir alterações no catálogo. */
   async function simular() {
     if (!oferta) return;
     mostrar(
@@ -99,6 +107,58 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
         : oferta,
     );
   }
+  /** Recoloca até dez eventos já recebidos na fila. Nenhum crédito é autorizado por esta tela. */
+  async function reconciliar() {
+    if (
+      !painel ||
+      !pode ||
+      !confirm(
+        "Reagendar até 10 eventos de " +
+          produto +
+          " em " +
+          ambiente +
+          "? O gestor voltará a conferir cada evento antes de aplicar qualquer efeito.",
+      )
+    )
+      return;
+    await executar(async () => {
+      let total = 0;
+      if (s) {
+        const resposta = await privado<{ reagendados: number }>(
+          s,
+          produto,
+          "admin",
+          "reconciliar",
+          { ambiente, confirmar: true, motivo },
+        );
+        total = resposta.reagendados;
+        await pagina();
+      } else {
+        total = 1;
+        atualizar({
+          ...painel,
+          divergencias: [{ estado: "pendente", quantidade: 1 }],
+          auditoria: [
+            {
+              acao: "Reagendamento",
+              motivo,
+              instante: new Date().toISOString(),
+            },
+            ...painel.auditoria,
+          ],
+        });
+      }
+      explicar("");
+      informar(
+        "Eventos reagendados em " +
+          produto +
+          " · " +
+          total +
+          ". Nenhuma cobrança foi criada.",
+      );
+    });
+  }
+  /** Confirma produto e ambiente antes de enviar uma intenção de manutenção de oferta. */
   async function aplicar(acao: string, o: Oferta) {
     if (
       !painel ||
@@ -198,7 +258,8 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
             </label>
             {painel.papel === "admin" && (
               <label>
-                Justificativa para alterações · mínimo de 5 caracteres
+                Justificativa para alterações · mínimo de 5 caracteres. Omita
+                nomes e credenciais.
                 <input
                   maxLength={120}
                   value={motivo}
@@ -311,6 +372,20 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
               </p>
             ))}
             {!painel.divergencias.length && <p>Nenhum evento pendente.</p>}
+            {painel.papel === "admin" &&
+              painel.divergencias.some(
+                (x) => x.estado === "revisao" && x.quantidade > 0,
+              ) && (
+                <>
+                  <p>
+                    Informe o motivo para devolver até dez eventos à fila. O
+                    gestor verificará os dados de cada um.
+                  </p>
+                  <button disabled={!pode} onClick={() => void reconciliar()}>
+                    Reagendar verificação
+                  </button>
+                </>
+              )}
             <p>{painel.leituras} linhas lidas nesta consulta</p>
             <h3>Trilha de auditoria</h3>
             {painel.auditoria.map((x) => (
@@ -326,6 +401,7 @@ export function Admin({ sessao: s }: { sessao?: SessaoWeb }) {
             ))}
             {painel.antes && (
               <button
+                disabled={ocupado}
                 onClick={() => void executar(() => pagina(painel.antes!))}
               >
                 Anteriores

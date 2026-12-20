@@ -42,6 +42,15 @@ test("administração isolada", async ({ page }) => {
   await page.getByText("Salvar rascunho").click();
   await page.getByText("Publicar", { exact: true }).click();
   await expect(page.getByText("Publicada", { exact: false })).toHaveCount(1);
+  await page.getByLabel(/Justificativa/).fill("Revisão do lote recebido");
+  await page.getByRole("button", { name: "Reagendar verificação" }).click();
+  await expect(page.getByRole("status")).toContainText(
+    "Eventos reagendados em caderno · 1",
+  );
+  await expect(page.getByText(/Em processamento/)).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Reagendar verificação" }),
+  ).toHaveCount(0);
 });
 test("leitura sem JavaScript", async ({ browser }) => {
   const page = await browser.newPage({ javaScriptEnabled: false });

@@ -26,6 +26,8 @@ O identificador do evento evita processar o mesmo aviso duas vezes. A chave do e
 
 ## Recuperação
 
+No painel de administração, confira **produto e ambiente**. Se houver eventos em revisão, descreva o motivo sem dados pessoais e selecione **Reagendar verificação**. O servidor exige papel administrativo, autenticação forte e confirmação do ambiente. Até dez entregas já registradas voltam à fila. A ação registra o motivo e informa a quantidade. Uma pendência em processamento ainda precisa ser conferida. Na demonstração o efeito é local e desaparece ao recarregar.
+
 - **Timeout de criação** — localizar a intenção pelo protocolo antes de iniciar outra chamada externa. Sem resposta conclusiva, manter pendência e registrar revisão.
 - **Cota próxima do limite** — reduzir relatórios, preservar capacidade de receber eventos, acompanhar atrasos. Se a persistência falhar, não enviar confirmação de recebimento.
 - **Restauração** — isolar o ambiente, verificar a cópia, comparar contagens e chaves, reconciliar eventos posteriores ao ponto restaurado e conferir direitos antes de reabrir.

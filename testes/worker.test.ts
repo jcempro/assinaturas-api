@@ -529,3 +529,46 @@ it("publica rascunho sob audiência administrativa e preserva versões", async (
   ).toEqual([2]);
   expect((await pedir("admin/painel")).body.auditoria).toHaveLength(2);
 });
+it("reagendamento respeita produto, limite, chave e ambiente sem conceder direitos", async () => {
+  const motivo = {
+    ambiente: "teste",
+    confirmar: true,
+    motivo: "Conferir registros",
+  };
+  // Os registros ficam em revisão, sem simular confirmação do provedor.
+  for (const produto of ["delta", "gama"]) {
+    await e.DB.batch(
+      Array.from({ length: 11 }, (_, i) =>
+        e.DB.prepare(
+          "INSERT INTO eventos VALUES('teste','teste','t',?,?,?,'revisao',?,3)",
+        ).bind(produto + i, JSON.stringify({ produto }), inicio, inicio),
+      ),
+    );
+  }
+  const rota = "admin/reconciliar";
+  expect(
+    (await pedir(rota, { ...motivo, ambiente: "producao" }, undefined, "delta"))
+      .status,
+  ).toBe(400);
+  const chave = crypto.randomUUID();
+  for (let i = 0; i < 2; i++)
+    expect((await pedir(rota, motivo, chave, "delta")).body.reagendados).toBe(
+      10,
+    );
+  const contagem = async (produto: string) =>
+    e.DB.prepare(
+      "SELECT COUNT(*) AS n FROM eventos WHERE json_extract(dados,'$.produto')=? AND estado='revisao'",
+    )
+      .bind(produto)
+      .first("n");
+  expect(await contagem("delta")).toBe(1);
+  expect(await contagem("gama")).toBe(11);
+  expect(
+    await e.DB.prepare(
+      "SELECT COUNT(*) AS n FROM direitos WHERE produto='delta'",
+    ).first("n"),
+  ).toBe(0);
+  expect(
+    (await pedir("admin/painel", undefined, undefined, "delta")).body.auditoria,
+  ).toHaveLength(1);
+});
