@@ -1,3 +1,13 @@
 # https://github.com/jcempro/assinaturas-api · RCF.md · diagnóstico local
 /.ia.rules/cache/
 /agents-governance-backups/
+node_modules/
+dist/
+src/sdk/gerado/
+.wrangler/
+.env
+.env.*
+.dev.vars*
+playwright-report/
+test-results/
+*.tsbuildinfo
