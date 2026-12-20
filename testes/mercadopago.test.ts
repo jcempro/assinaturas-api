@@ -41,7 +41,7 @@ afterEach(() => vi.unstubAllGlobals());
 
 it.each([
   { AMBIENTE: "producao" },
-  { MP_ACCESS_TOKEN_TESTE: "APP_USR-falso" },
+  { MP_ACCESS_TOKEN_TESTE: "formato-invalido" },
   { MP_VENDEDOR_TESTE: "124" },
   { MP_WEBHOOK_SECRET_TESTE: "" },
 ])("bloqueia escopo inválido antes da rede %#", async (invalido) => {
@@ -52,6 +52,38 @@ it.each([
   expect(await r.text()).toBe("");
   expect(rede).not.toHaveBeenCalled();
 });
+const vendedor = {
+  id: 123,
+  site_id: "MLB",
+  country_id: "BR",
+  tags: ["test_user"],
+};
+const atual = { ...credenciais, MP_ACCESS_TOKEN_TESTE: "APP_USR-ficticio" };
+it.each([
+  { tags: ["normal"] },
+  { tags: undefined },
+  { tags: "test_user" },
+  { id: 124 },
+  { site_id: "MLA" },
+  { country_id: "AR" },
+])(
+  "bloqueia APP_USR sem prova de vendedor de teste brasileiro %#",
+  async (perfil) => {
+    const rede = vi.fn(async () => Response.json({ ...vendedor, ...perfil }));
+    vi.stubGlobal("fetch", rede);
+    const r = await mp.fetch(pedido("checkout"), atual);
+    expect(r.status).toBe(403);
+    expect(rede).toHaveBeenCalledExactlyOnceWith(
+      "https://api.mercadolibre.com/users/me",
+      expect.objectContaining({
+        method: "GET",
+        redirect: "error",
+        cache: "no-store",
+      }),
+    );
+    expect(await r.text()).toBe("");
+  },
+);
 it("recusa assinatura legítima fora da janela e identificadores repetidos", async () => {
   const rede = vi.fn();
   vi.stubGlobal("fetch", rede);
@@ -100,17 +132,20 @@ it("mantém ambiguidade de duas cobranças em revisão sem selecionar a primeira
     external_reference: dados.contratacao,
     currency_id: "BRL",
   };
-  vi.stubGlobal("fetch", async () =>
-    Response.json({
-      paging: { total: 2 },
-      results: [item, { ...item, id: 2 }],
-    }),
+  vi.stubGlobal("fetch", async (url: string) =>
+    url.endsWith("/users/me")
+      ? Response.json(vendedor)
+      : Response.json({
+          paging: { total: 2 },
+          results: [item, { ...item, id: 2 }],
+        }),
   );
   expect((await mp.fetch(pedido("consultar"), credenciais)).status).toBe(409);
 });
 it("recusa uma preferência com origem alterada sem devolver a resposta externa", async () => {
   const rede = vi
     .fn()
+    .mockResolvedValueOnce(Response.json(vendedor))
     .mockResolvedValueOnce(
       Response.json([
         { id: "pix", status: "active", payment_type_id: "bank_transfer" },
@@ -128,8 +163,8 @@ it("recusa uma preferência com origem alterada sem devolver a resposta externa"
       ),
     );
   vi.stubGlobal("fetch", rede);
-  const r = await mp.fetch(pedido("checkout"), credenciais);
+  const r = await mp.fetch(pedido("checkout"), atual);
   expect(r.status).toBe(503);
   expect(await r.text()).toBe("");
-  expect(rede).toHaveBeenCalledTimes(2);
+  expect(rede).toHaveBeenCalledTimes(3);
 });

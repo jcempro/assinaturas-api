@@ -36,7 +36,12 @@ async function api<T>(
   caminho: string,
   corpo?: object,
 ): Promise<T> {
-  const r = await fetch("https://api.mercadopago.com" + caminho, {
+  // Identidade e processamento têm destinos fixos. Nunca encaminhar o token por redirecionamento.
+  const destino =
+    caminho === "/users/me"
+      ? "https://api.mercadolibre.com/users/me"
+      : "https://api.mercadopago.com" + caminho;
+  const r = await fetch(destino, {
     method: corpo ? "POST" : "GET",
     redirect: "error",
     cache: "no-store",
@@ -49,6 +54,29 @@ async function api<T>(
   });
   exige(r.status === (corpo ? 201 : 200), 503, "provedor");
   return (await lerCorpo(r, 65536)) as T;
+}
+
+/** MP2. APP_USR também identifica credenciais de teste no Checkout Pro.
+ * Só o titular autenticado marcado como usuário de teste brasileiro autoriza a integração.
+ * Descartar o restante do perfil sem log, persistência ou resposta ao chamador.
+ */
+async function conferirVendedor(e: Cofre, signal: AbortSignal) {
+  const perfil = await api<{
+    id: number;
+    site_id: string;
+    country_id: string;
+    tags: unknown;
+  }>(e, signal, "/users/me");
+  exige(
+    Number.isSafeInteger(perfil.id) &&
+      String(perfil.id) === e.MP_VENDEDOR_TESTE &&
+      perfil.site_id === "MLB" &&
+      perfil.country_id === "BR" &&
+      Array.isArray(perfil.tags) &&
+      perfil.tags.includes("test_user"),
+    403,
+    "vendedor",
+  );
 }
 
 /** MP2. Seleciona os meios pela lista da conta. Impede parcelas e exclui alternativas do mesmo tipo. */
@@ -65,6 +93,7 @@ async function preferencia(e: Cofre, d: Pedido, signal: AbortSignal) {
       o.valorMenor > 0 &&
       o.valorMenor <= 99999999999,
   );
+  await conferirVendedor(e, signal);
   const meios = await api<
     { id: string; payment_type_id: string; status: string }[]
   >(e, signal, "/v1/payment_methods");
@@ -185,13 +214,15 @@ async function consultar(
   notificacao: boolean,
 ) {
   let pagamentos: Pagamento[];
+  // Um pedido forjado não deve disparar nem a consulta de identidade.
+  if (notificacao) await autenticar(d, e.MP_WEBHOOK_SECRET_TESTE);
+  else exige(uuid.test(d.contratacao));
+  await conferirVendedor(e, signal);
   if (notificacao) {
-    await autenticar(d, e.MP_WEBHOOK_SECRET_TESTE);
     const item = await api<Pagamento>(e, signal, "/v1/payments/" + d.pagamento);
     exige(String(item.id) === d.pagamento, 403);
     pagamentos = [item];
   } else {
-    exige(uuid.test(d.contratacao));
     const busca = await api<{
       results: Pagamento[];
       paging: { total: number };
@@ -288,7 +319,7 @@ export default {
           d.conta === e.MP_VENDEDOR_TESTE &&
           /^[1-9]\d{0,17}$/.test(d.conta) &&
           identificador.test(d.produto) &&
-          /^TEST-[\w-]+$/.test(e.MP_ACCESS_TOKEN_TESTE) &&
+          /^(?:TEST|APP_USR)-[\w-]{1,512}$/.test(e.MP_ACCESS_TOKEN_TESTE) &&
           e.MP_WEBHOOK_SECRET_TESTE?.length >= 16,
         503,
       );

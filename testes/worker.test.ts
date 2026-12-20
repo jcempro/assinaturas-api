@@ -691,7 +691,8 @@ it.each(["pix", "cartao"])(
     };
     const cofre = {
       AMBIENTE: "teste",
-      MP_ACCESS_TOKEN_TESTE: "TEST-ficticio",
+      MP_ACCESS_TOKEN_TESTE:
+        meio === "pix" ? "APP_USR-ficticio" : "TEST-ficticio",
       MP_WEBHOOK_SECRET_TESTE: "somente-ensaio-local",
       MP_VENDEDOR_TESTE: "123",
     };
@@ -733,6 +734,16 @@ it.each(["pix", "cartao"])(
     };
     if (meio === "cartao") pg.id = 556;
     const rede = vi.fn(async (u: string, op: RequestInit) => {
+      if (u === "https://api.mercadolibre.com/users/me") {
+        expect(op.method).toBe("GET");
+        expect(op.redirect).toBe("error");
+        return Response.json({
+          id: 123,
+          site_id: "MLB",
+          country_id: "BR",
+          tags: ["test_user"],
+        });
+      }
       expect(new URL(u).origin).toBe("https://api.mercadopago.com");
       expect(op.redirect).toBe("error");
       if (u.endsWith("/payment_methods"))
@@ -814,7 +825,7 @@ it.each(["pix", "cartao"])(
           .bind(produto)
           .first<number>("n");
       expect((await avisar("0".repeat(64))).status).toBe(403);
-      expect(rede).toHaveBeenCalledTimes(2);
+      expect(rede).toHaveBeenCalledTimes(3);
       pg.live_mode = true;
       expect((await avisar()).status).toBe(403);
       pg.live_mode = false;
