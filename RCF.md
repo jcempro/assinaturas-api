@@ -63,11 +63,11 @@ Regras de negócio residem nesta raiz. Módulos especializam por cenário. Contr
 
 ## 4. Pagamentos e custo por oferta
 
-**P1.** O gestor DEVE separar meios e provedores por adaptadores com capacidades declaradas por país, moeda, conta, canal e periodicidade. Prever cartão de crédito, Pix, Pix Automático e boleto. Habilitar somente combinações testadas e permitidas. O provedor processa o pagamento. A API cria a contratação autorizada, correlaciona os eventos, acompanha a vigência e oferece gestão segura. A seleção do fornecedor permanece aberta. [PENDENTE-CODIGO]
+**P1.** O gestor DEVE separar meios e provedores por adaptadores com capacidades declaradas por país, moeda, conta, canal e periodicidade. Prever cartão de crédito, Pix, Pix Automático e boleto. Habilitar somente combinações testadas e permitidas. O provedor processa o pagamento. A API cria a contratação autorizada, correlaciona os eventos, acompanha a vigência e oferece gestão segura. Na primeira fase, aplicar [MP1–MP3](_RCF/arquitetura.md#checkout-pro). [PENDENTE-CODIGO]
 
 | Meio | Comportamento a validar | Preferência inicial para ofertas de baixo valor |
 |---|---|---|
-| Cartão de crédito | Cobrança recorrente autorizada e tentativas controladas pelo provedor | Avaliar primeiro para mensal e anual |
+| Cartão de crédito | À vista por período. Recorrência autorizada e retentativas em fase futura | Avaliar primeiro para mensal e anual |
 | Pix comum | Nova confirmação pelo pagador a cada cobrança | Avaliar primeiro no anual |
 | Pix Automático | Autorização bancária, elegibilidade, limites e confirmação de cada débito | Avaliar no anual e liberar outros ciclos se sustentáveis |
 | Boleto | Emissão periódica possível, quitação pelo pagador e confirmação posterior | Avaliar prazos e custo antes de oferecer |
@@ -78,7 +78,7 @@ Exemplo hipotético, sem representar tarifa real. A taxa fixa de R$ 2 sobre R$ 1
 
 **P3.** A autorização de cada meio DEVE depender do custo máximo ou líquido mínimo aprovado para a oferta, considerando também prazo de recebimento, risco e conveniência. Permitir, por exemplo, Pix apenas no plano anual. Sem dados suficientes ou tarifa válida, manter a combinação em avaliação. Explicar indisponibilidade antes do aceite e preservar contratos anteriores. Não impor preço, percentual, fornecedor ou restrição de Pix universais. [PENDENTE-CODIGO]
 
-**P4.** Preferir checkout hospedado e recorrência nativa. O gestor DEVE distinguir autorização, criação da cobrança, pagamento, disponibilidade do saldo e encerramento. Mapear por provedor qual evento e estado efetivam cada direito. Validar conta receptora, ambiente, referência da contratação, cobrança, valor, moeda, produto e período contra dados sob controle do serviço. Um comprovante enviado pelo cliente, uma URL de sucesso ou uma autorização de Pix Automático nunca libera acesso. [PENDENTE-CODIGO]
+**P4.** Preferir checkout hospedado e, em fase futura de débito automático, recorrência nativa. O gestor DEVE distinguir autorização, criação da cobrança, pagamento, disponibilidade do saldo e encerramento. Mapear por provedor qual evento e estado efetivam cada direito. Validar conta receptora, ambiente, referência da contratação, cobrança, valor, moeda, produto e período contra dados sob controle do serviço. Um comprovante enviado pelo cliente, uma URL de sucesso ou uma autorização de Pix Automático nunca libera acesso. [PENDENTE-CODIGO]
 
 ## 5. Atualização por eventos
 

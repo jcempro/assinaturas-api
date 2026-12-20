@@ -136,6 +136,48 @@
     },
     {
       "artifacts": [
+        "src/worker/pagamentos/eventos.ts",
+        "src/worker/pagamentos/mercadopago.ts"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "56b9bb23050b711fab94edf3",
+      "line": 74,
+      "rcf": "_RCF/arquitetura.md",
+      "sentenceSha256": "2a789063e1694b27c97a8156a46acd77f011f5533eeb2d8ac1455c93568b50c7",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "src/worker/pagamentos/eventos.ts",
+        "src/worker/pagamentos/mercadopago.ts"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "a168b08029c3cae20bfb29df",
+      "line": 76,
+      "rcf": "_RCF/arquitetura.md",
+      "sentenceSha256": "b3c61aee84bf34f4549e36ae1a8058e2050ac714759a6d1b5bf4e0fcbaa3b745",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "src/worker/pagamentos/eventos.ts",
+        "src/worker/pagamentos/mercadopago.ts"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "0a3ed89b8edf1958263aa373",
+      "line": 78,
+      "rcf": "_RCF/arquitetura.md",
+      "sentenceSha256": "8890227f001d017fb26fa780bf23ce4e6b1a4e407cc351bb6259f0ed6676f822",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "src/worker/http"
       ],
       "commit": "",
@@ -654,14 +696,15 @@
     },
     {
       "artifacts": [
-        "src/worker/pagamentos"
+        "src/worker/pagamentos/eventos.ts",
+        "src/worker/pagamentos/mercadopago.ts"
       ],
       "commit": "",
       "ft": "FT-002",
-      "id": "8b08c878261207d234ccf7fa",
+      "id": "9fd7ccf6e2954992aa5851f9",
       "line": 66,
       "rcf": "RCF.md",
-      "sentenceSha256": "777ec28668b7a7b81f748088fd1f9ecae0c9d166548a22571536ec78f6a3c5fd",
+      "sentenceSha256": "651766af1a0b4f6db56c008fae66d60418bafb1681d0da645f8d649e5f4ffd55",
       "state": "pending",
       "syncCommit": ""
     },
@@ -693,14 +736,15 @@
     },
     {
       "artifacts": [
-        "src/worker/pagamentos"
+        "src/worker/pagamentos/eventos.ts",
+        "src/worker/pagamentos/mercadopago.ts"
       ],
       "commit": "",
       "ft": "FT-002",
-      "id": "addd4ec954f25ff03b4948a1",
+      "id": "25306db7c8bf00bf31a58d44",
       "line": 81,
       "rcf": "RCF.md",
-      "sentenceSha256": "fbdef2b86ccaf0488bd14fd97935b066adfdfac2e89ee2ad02d9f5613c624d15",
+      "sentenceSha256": "dd66a00c9bdafba0b3187216d26c1084af455c112bc414bcbeee539e96b5671d",
       "state": "pending",
       "syncCommit": ""
     },
