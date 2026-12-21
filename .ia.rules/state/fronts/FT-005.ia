@@ -1,5 +1,5 @@
-FT-005|tipo=implementacao_codigo|criado_em=2026-12-20T19:22:01-03:00|status=pendente|nome=Automação da auditoria mensal|objetivo=Inventário conferido e auditoria validada localmente. Aguardar integração em main para simular no GitHub.|depende=FT-004|detalhe=.ia.rules/state/contexts/FT-004/mestre.md
+FT-005|tipo=implementacao_codigo|criado_em=2026-12-20T19:22:01-03:00|status=concluído|nome=Automação da auditoria mensal|objetivo=Auditoria mensal integrada em main e validada em simulação no GitHub Actions.|depende=FT-004|detalhe=.ia.rules/state/contexts/FT-004/mestre.md
 1/4 Implementar coleta, análise e agenda | concluído
 2/4 Verificar isolamento, duplicações e falhas | concluído
 3/4 Conferir inventário e corrigir classificação dos avisos | concluído
-4/4 Simular no GitHub após integração em main | pendente
+4/4 Simular no GitHub após integração em main | concluído

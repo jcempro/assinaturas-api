@@ -1,5 +1,11 @@
 # Auditoria mensal · FT-004 e FT-005
 
+## Promoção autorizada
+
+FT-005 concluída em 21/12/2026. O workflow auditoria-mensal.yml foi registrado como ativo (462103739). A [simulação manual em main](https://github.com/jcempro/assinaturas-api/actions/runs/50739353371) passou em 7877d24 com Node 24.22.3. Calendário, análise e simulação concluídos, sem falha de cobertura. Apenas leitura de Issues na simulação e etapa de publicação ignorada. Não houve criação de Issues reais. O primeiro disparo de calendário e eventuais gravações futuras são distintos deste teste.
+
+Em 21/12/2026, o [adendo 3](../../requests/FT-004/adendo-03.md) do usuário (SHA-256 20af421fa359fc39ff4fc4faab7f7e34f80d602567a99ea9d62716eea57a5cf6) substituiu a restrição anterior de aguardar a promoção. A branch principal avançou de 20c581d até 7877d24 por fast-forward. Node 24.24.0, geração do SDK, TypeScript, 15 testes da auditoria, 53 testes do produto e 91 unidades do RCF validados antes da promoção. O escopo não inclui release, deploy dos Workers nem homologação da FT-002.
+
 ## Validação técnica
 
 Em 20/12/2026, [operação](../../../../constructor/auditoria/operacao.md) e implementação em 4c28a25. Node 24.24.0, YAML lido, hashes conferidos, 13 testes do auditor e 53 do produto aprovados. Geração do SDK e TypeScript sem emissão sobre cópia temporária de 7c708a4. O sandbox bloqueou Git Bash e o loopback do Miniflare. Reexecução autorizada fora do sandbox passou. npm ci com scripts inativos, cache e instalação isolados, 173 pacotes. Sem alteração das dependências compartilhadas.

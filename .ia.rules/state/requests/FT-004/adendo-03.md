@@ -1,0 +1,1 @@
+Já não há chat paralelo em processamento atualmente: ele está parado. Prossiga e promova.
